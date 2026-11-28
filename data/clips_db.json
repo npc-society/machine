@@ -144,26 +144,6 @@
   "proposed_at": "2026-11-18T19:32:26Z",
   "flash_fait_en": true
  },
- "AmusedFancyShieldAMPEnergy-XOFv5AE7x6kpFJX3": {
-  "id": "AmusedFancyShieldAMPEnergy-XOFv5AE7x6kpFJX3",
-  "lang": "en",
-  "title": "yo cuando suena:",
-  "url": "https://www.twitch.tv/quackity/clip/AmusedFancyShieldAMPEnergy-XOFv5AE7x6kpFJX3",
-  "created_at": "2026-11-18T14:17:34Z",
-  "streamer": "Quackity",
-  "streamer_id": "48526626",
-  "tier": "petit",
-  "viewers": null,
-  "views": 964,
-  "duration": 13.5,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c815fc5a-e38e-48f3-9cc1-b53dbe3edb31/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1572696116892537070",
-  "proposed_at": "2026-11-18T19:32:26Z"
- },
  "ShySnappyShingleYouWHY-vW__zYusz_5ijA9L": {
   "id": "ShySnappyShingleYouWHY-vW__zYusz_5ijA9L",
   "lang": "en",
@@ -229,27 +209,6 @@
   "proposed_at": "2026-11-18T19:46:31Z",
   "flash_fait_fr": true
  },
- "BrainyPlayfulSpindleEleGiggle-KbjsWVZ1rsFiwc99": {
-  "id": "BrainyPlayfulSpindleEleGiggle-KbjsWVZ1rsFiwc99",
-  "lang": "fr",
-  "title": "couurs",
-  "url": "https://www.twitch.tv/skyrroztv/clip/BrainyPlayfulSpindleEleGiggle-KbjsWVZ1rsFiwc99",
-  "created_at": "2026-11-18T14:07:55Z",
-  "streamer": "SkyrrozTV",
-  "streamer_id": "52349411",
-  "tier": "gros",
-  "viewers": 3125,
-  "views": 358,
-  "duration": 30,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b811d363-7fb2-4ad2-964f-0f32764074e7/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689952393666580",
-  "message_id": "1572699599024693401",
-  "proposed_at": "2026-11-18T19:46:31Z",
-  "flash_fait_fr": true
- },
  "EphemeralSwissBillBigBrother-tceU4oP5P7z_fYqI": {
   "id": "EphemeralSwissBillBigBrother-tceU4oP5P7z_fYqI",
   "lang": "fr",
@@ -272,26 +231,6 @@
   "rendered": [
    "fr"
   ]
- },
- "ChillySmallQuailBCouch-_i2HmcIkY8fFRBsX": {
-  "id": "ChillySmallQuailBCouch-_i2HmcIkY8fFRBsX",
-  "lang": "fr",
-  "title": "RP GOTA",
-  "url": "https://www.twitch.tv/low4n/clip/ChillySmallQuailBCouch-_i2HmcIkY8fFRBsX",
-  "created_at": "2026-11-18T14:48:15Z",
-  "streamer": "Low4n",
-  "streamer_id": "35828637",
-  "tier": "petit",
-  "viewers": null,
-  "views": 47,
-  "duration": 13.3,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c2cf96e9-cb2e-45eb-9eb9-66f4472079c7/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689952393666580",
-  "message_id": "1572699619316596830",
-  "proposed_at": "2026-11-18T19:46:31Z"
  },
  "AwkwardColdbloodedBunnyKappaWealth-jwq_HEi8HgaRlves": {
   "id": "AwkwardColdbloodedBunnyKappaWealth-jwq_HEi8HgaRlves",
@@ -460,29 +399,6 @@
   "status": "jete",
   "channel": "1572689952393666580",
   "message_id": "1572713587594494185",
-  "proposed_at": "2026-11-18T20:42:04Z",
-  "rendered": [
-   "fr"
-  ]
- },
- "BlindingInterestingCheesecakeThunBeast-wYO93RRS4HieiSwv": {
-  "id": "BlindingInterestingCheesecakeThunBeast-wYO93RRS4HieiSwv",
-  "lang": "fr",
-  "title": "1er vol en Jet",
-  "url": "https://www.twitch.tv/chowh1/clip/BlindingInterestingCheesecakeThunBeast-wYO93RRS4HieiSwv",
-  "created_at": "2026-11-18T14:47:45Z",
-  "streamer": "chowh1",
-  "streamer_id": "117168642",
-  "tier": "petit",
-  "viewers": null,
-  "views": 45,
-  "duration": 60,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/25d7b3ed-c690-4321-b168-50d6f2a6ed32/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "traite",
-  "channel": "1572689952393666580",
-  "message_id": "1572713598688567447",
   "proposed_at": "2026-11-18T20:42:04Z",
   "rendered": [
    "fr"
