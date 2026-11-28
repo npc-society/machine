@@ -276,29 +276,6 @@
   "message_id": "1572713634088493290",
   "proposed_at": "2026-11-18T20:42:04Z"
  },
- "FilthyBelovedChipmunkEagleEye-FB4IOpbQMhvhtvgk": {
-  "id": "FilthyBelovedChipmunkEagleEye-FB4IOpbQMhvhtvgk",
-  "lang": "en",
-  "title": "clip of the day",
-  "url": "https://www.twitch.tv/tfue/clip/FilthyBelovedChipmunkEagleEye-FB4IOpbQMhvhtvgk",
-  "created_at": "2026-11-18T16:25:16Z",
-  "streamer": "Tfue",
-  "streamer_id": "60056333",
-  "tier": "petit",
-  "viewers": null,
-  "views": 153,
-  "duration": 24.2,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/6486bd99-4283-4326-a145-96fc9c7a68b8/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "traite",
-  "channel": "1572689984186753136",
-  "message_id": "1572713654090997871",
-  "proposed_at": "2026-11-18T20:42:04Z",
-  "rendered": [
-   "en"
-  ]
- },
  "ImportantTallWaterTBTacoLeft-ENVrIQfZIlTG7qx6": {
   "id": "ImportantTallWaterTBTacoLeft-ENVrIQfZIlTG7qx6",
   "lang": "fr",
@@ -974,47 +951,6 @@
   "rendered": [
    "es"
   ]
- },
- "HungryResoluteGazelleRlyTho-jECTTPaujGbB3Xyf": {
-  "id": "HungryResoluteGazelleRlyTho-jECTTPaujGbB3Xyf",
-  "lang": "es",
-  "title": "GTA 6",
-  "url": "https://www.twitch.tv/rubius/clip/HungryResoluteGazelleRlyTho-jECTTPaujGbB3Xyf",
-  "created_at": "2026-11-18T16:27:01Z",
-  "streamer": "Rubius",
-  "streamer_id": "39276140",
-  "tier": "gros",
-  "viewers": 274833,
-  "views": 597,
-  "duration": 30,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/775602ca-e0ca-4f9a-b483-ad98ebb7e2c2/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572694526538022942",
-  "message_id": "1572734712022311035",
-  "proposed_at": "2026-11-18T22:05:32Z"
- },
- "ModernIntelligentCrabTTours-Et_YyFhxMeXiL5ZR": {
-  "id": "ModernIntelligentCrabTTours-Et_YyFhxMeXiL5ZR",
-  "lang": "es",
-  "title": "del 1 al 10?",
-  "url": "https://www.twitch.tv/bystaxx/clip/ModernIntelligentCrabTTours-Et_YyFhxMeXiL5ZR",
-  "created_at": "2026-11-18T16:26:09Z",
-  "streamer": "bysTaXx",
-  "streamer_id": "25690271",
-  "tier": "petit",
-  "viewers": null,
-  "views": 237,
-  "duration": 60,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/1d0fddd8-e34b-4824-9fe4-0d5b503ad8a5/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572694526538022942",
-  "message_id": "1572734731282419804",
-  "proposed_at": "2026-11-18T22:05:32Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Les images montrent bien GTA en cours de jeu : un avion orange est pilote et heurte un immeuble de grande hauteur au bord de la plage, suivi d'une sequence d'explosion au ralenti avec un effet visuel rouge puis noir et blanc. Le streamer est visible en incrustation mais ne parle pas clairement. L'action est spectaculaire et absurde, sans contexte sonore.)"
  },
  "FaintSmilingSoymilkTwitchRaid-YLZu4l5CayBynV4G": {
   "id": "FaintSmilingSoymilkTwitchRaid-YLZu4l5CayBynV4G",
@@ -25272,5 +25208,49 @@
   "message_id": "1576221475688415254",
   "proposed_at": "2026-11-28T13:01:13Z",
   "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Gameplay GTA-like en ville : le personnage cherche des objets dans des poubelles, examine un animal au sol et tire dessus ; la moitié du clip est exploration sans enjeu, et la phrase « I love » est masquée par des astérisques, donc peu lisible sans le son.)"
+ },
+ "AnimatedTriumphantMonkeyTwitchRPG-ChAhSNxiNA4_wa9D": {
+  "id": "AnimatedTriumphantMonkeyTwitchRPG-ChAhSNxiNA4_wa9D",
+  "lang": "en",
+  "title": "Set influencer on fire and threw her off xD",
+  "url": "https://www.twitch.tv/ohnepixel/clip/AnimatedTriumphantMonkeyTwitchRPG-ChAhSNxiNA4_wa9D",
+  "created_at": "2026-11-28T15:59:06Z",
+  "streamer": "ohnePixel",
+  "streamer_id": "43683025",
+  "tier": "gros",
+  "viewers": 71532,
+  "views": 271,
+  "duration": 60,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11d5e0d4-7090-4ac0-8bb4-8e69500c3ccd/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1576281870574817341",
+  "proposed_at": "2026-11-28T17:01:16Z",
+  "rendered": [
+   "en"
+  ]
+ },
+ "FaithfulRefinedAnteaterCurseLit-mlE3hLPIconBXi6n": {
+  "id": "FaithfulRefinedAnteaterCurseLit-mlE3hLPIconBXi6n",
+  "lang": "en",
+  "title": "GTA6 Cop car glitch",
+  "url": "https://www.twitch.tv/banksatkin/clip/FaithfulRefinedAnteaterCurseLit-mlE3hLPIconBXi6n",
+  "created_at": "2026-11-28T16:08:30Z",
+  "streamer": "BanksAtkin",
+  "streamer_id": "190861339",
+  "tier": "petit",
+  "viewers": 46,
+  "views": 1021,
+  "duration": 24.1,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/46846db1-6f87-45a7-8e5f-a12204aff200/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "fail",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1576281887385591950",
+  "proposed_at": "2026-11-28T17:01:16Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Le jeu GTA est bien visible : le personnage est armé, des voitures de police apparaissent et une voiture semble coincée ou déformée dans un 'glitch'. L'action est lisible mais assez courte et sans réaction forte du streamer, qui reste face caméra. Intérêt correct pour le scroll, surtout pour le côté bug.)"
  }
 }
