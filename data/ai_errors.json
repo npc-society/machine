@@ -33,5 +33,10 @@
   "quand": "2026-11-20T18:02:54Z",
   "où": "describe",
   "erreur": "pas de JSON dans la réponse : \"Je ne peux pas vérifier le contenu des images ici, donc je ne peux pas produire une analyse fiable du clip. Voici ce que je peux dire d'après les seules informations fournies :\\n\\n- Le titre Twitch « ex\""
+ },
+ {
+  "quand": "2026-11-29T17:04:07Z",
+  "où": "describe",
+  "erreur": "pas de JSON dans la réponse : 'Je ne peux pas analyser ces images comme demandé : elles ne me permettent pas de voir un contenu clair. Je ne peux pas vérifier ce qui se passe, et je préfère ne pas inventer une action, un score ou d'"
  }
 ]
