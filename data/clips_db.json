@@ -757,26 +757,6 @@
   "message_id": "1573428129605877912",
   "proposed_at": "2026-11-20T20:01:10Z"
  },
- "InventiveLaconicLegPeteZarollTie-22txB3OzNCyrygcR": {
-  "id": "InventiveLaconicLegPeteZarollTie-22txB3OzNCyrygcR",
-  "lang": "en",
-  "title": "shower",
-  "url": "https://www.twitch.tv/donacs/clip/InventiveLaconicLegPeteZarollTie-22txB3OzNCyrygcR",
-  "created_at": "2026-11-20T16:05:14Z",
-  "streamer": "donaCS",
-  "streamer_id": "77955892",
-  "tier": "petit",
-  "viewers": 217,
-  "views": 53,
-  "duration": 60,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b7b8cfd7-cf7e-4236-97f3-37e2e53212c2/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1573428158915412151",
-  "proposed_at": "2026-11-20T20:01:10Z"
- },
  "DifferentScrumptiousOkapiCharlietheUnicorn-E0tPFm5VVfkJNMag": {
   "id": "DifferentScrumptiousOkapiCharlietheUnicorn-E0tPFm5VVfkJNMag",
   "lang": "fr",
@@ -963,27 +943,6 @@
   "proposed_at": "2026-11-20T21:01:11Z",
   "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le clip montre un personnage nu dans le jeu, avec des gros plans de nudité et une scène à caractère sexuel suggestif (action de frotter), ce qui n'est pas adapté à une page de diffusion grand public. Le contenu n'est pas drôle au point de justifier sa diffusion.)",
   "flash_fait_es": true
- },
- "GorgeousPlumpBadgerBlargNaut-kbFcJ7Cup2wJvrfL": {
-  "id": "GorgeousPlumpBadgerBlargNaut-kbFcJ7Cup2wJvrfL",
-  "lang": "fr",
-  "title": "x",
-  "url": "https://www.twitch.tv/gotaga/clip/GorgeousPlumpBadgerBlargNaut-kbFcJ7Cup2wJvrfL",
-  "created_at": "2026-11-20T16:01:48Z",
-  "streamer": "Gotaga",
-  "streamer_id": "24147592",
-  "tier": "gros",
-  "viewers": 15137,
-  "views": 150,
-  "duration": 20.7,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/96343db8-e531-45ff-80e6-24d8d7a19687/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689952393666580",
-  "message_id": "1573458245492932769",
-  "proposed_at": "2026-11-20T22:01:11Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Gameplay GTA en voiture rouge sur des chemins de terre, avec un streamer en incrustation qui réagit. On voit surtout une mission de recherche de crystal meth, des dialogues et de la conduite sans véritable chaos ni événement marquant.)"
  },
  "FragileTardySquidAMPEnergyCherry-sWGYVnxAPuBi_y1v": {
   "id": "FragileTardySquidAMPEnergyCherry-sWGYVnxAPuBi_y1v",
@@ -18274,5 +18233,26 @@
   "message_id": "1576991575970676920",
   "proposed_at": "2026-11-30T16:01:20Z",
   "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le streamer joue à GTA : une voiture prend feu sur la route, une femme se tient à côté, puis une explosion et un écran « wasted ». Les réactions du chat sont drôles mais le contenu reste banal, sans contexte clair sur ce qui a provoqué l'incident.)"
+ },
+ "CrowdedBoredPuppyKappaRoss-_HiQWnSJ96vpNgFD": {
+  "id": "CrowdedBoredPuppyKappaRoss-_HiQWnSJ96vpNgFD",
+  "lang": "en",
+  "title": "SHHHH IM NOT LIVE| DUKE TUCKER | ACT 2 | HEADLINER RP OWNER",
+  "url": "https://www.twitch.tv/dgthe99/clip/CrowdedBoredPuppyKappaRoss-_HiQWnSJ96vpNgFD",
+  "created_at": "2026-11-30T11:53:58Z",
+  "streamer": "DGthe99",
+  "streamer_id": "217629686",
+  "tier": "moyen",
+  "viewers": 1662,
+  "views": 153,
+  "duration": 30,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/dacd6596-898b-4a08-81e1-67e6dec292db/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1577006664739979365",
+  "proposed_at": "2026-11-30T17:01:18Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Gameplay GTA RP : le personnage entre dans une boutique de vêtements avec une arme, interpelle les employés, puis fuit sous la pluie. Action lisible mais sans vrai chaos ni exploit ; le streamer réagit en face caméra, le contexte sonore n'est pas clair.)"
  }
 }
