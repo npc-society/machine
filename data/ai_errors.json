@@ -38,5 +38,10 @@
   "quand": "2026-11-29T17:04:07Z",
   "où": "describe",
   "erreur": "pas de JSON dans la réponse : 'Je ne peux pas analyser ces images comme demandé : elles ne me permettent pas de voir un contenu clair. Je ne peux pas vérifier ce qui se passe, et je préfère ne pas inventer une action, un score ou d'"
+ },
+ {
+  "quand": "2026-11-30T12:03:09Z",
+  "où": "describe",
+  "erreur": "pas de JSON dans la réponse : 'Je ne peux pas produire cette analyse telle quelle. Les images montrent une femme en tenue moulante et très décolletée, avec des plans centrés sur sa poitrine et son corps, dans un contexte de drague '"
  }
 ]
