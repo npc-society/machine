@@ -578,27 +578,6 @@
   "compil": true,
   "compil_fait_en": true
  },
- "HonorableFriendlyDolphinWutFace-BYrgqZ2J3N9MfDxh": {
-  "id": "HonorableFriendlyDolphinWutFace-BYrgqZ2J3N9MfDxh",
-  "lang": "en",
-  "title": "I think the game is working",
-  "url": "https://www.twitch.tv/chiblee/clip/HonorableFriendlyDolphinWutFace-BYrgqZ2J3N9MfDxh",
-  "created_at": "2026-11-21T07:22:37Z",
-  "streamer": "chiblee",
-  "streamer_id": "37650924",
-  "tier": "gros",
-  "viewers": 5067,
-  "views": 255,
-  "duration": 16.5,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/79aa4d18-0aee-425e-821f-eb582fd02b43/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1573609240772214865",
-  "proposed_at": "2026-11-21T08:01:08Z",
-  "auto_ecarte": "nudité repérée, pas de facecam pour la version censurée (Le clip montre le jeu GTA en train d'être joué : le personnage féminin fait des tirages à la poulie (lat pulldown) dans une salle de sport, avec un chat en surimpression. La nudité est présente : le personnage est torse nu (dos nu, sans haut), donc le contenu est signalé sur toutes les images. Peu d'action réelle : c'est une répétition d'exercice, banale, sans chaos ni exploit, seul le commentaire du chat (« game is working », « real life this ») donne un peu de sel. Pas de contenu sexuel explicite ni de propos problématiques.)"
- },
  "DistinctReliableChowderBCouch-PUUYSqjaldNsYPSE": {
   "id": "DistinctReliableChowderBCouch-PUUYSqjaldNsYPSE",
   "lang": "en",
@@ -16650,5 +16629,26 @@
   "message_id": "1577218091346174025",
   "proposed_at": "2026-12-01T07:01:27Z",
   "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Le clip montre un joueur dans GTA qui réagit à une scène de jeu (un personnage nu de dos à l'image 6, puis une scène dans un bureau et un bar à néons). La réaction est expressive (surprise, rires), mais il ne se passe pas beaucoup d'action concrète et le contexte n'est pas clair sans le son. Nudité présente dans le jeu sur l'image 6 uniquement, sans contenu sexuel explicite.)"
+ },
+ "BovineHelpfulPandaYouWHY-6RNsaq1PQ-i3GzXk": {
+  "id": "BovineHelpfulPandaYouWHY-6RNsaq1PQ-i3GzXk",
+  "lang": "en",
+  "title": "FEMALE NICKEH30 🔴CHAPTER 2 🔴GTA VI🔴 BRO THINKS SHES LUCIA 🔴  DROPS ON 🔴LUCIA COSPLAY🔴!socials",
+  "url": "https://www.twitch.tv/jacque/clip/BovineHelpfulPandaYouWHY-6RNsaq1PQ-i3GzXk",
+  "created_at": "2026-12-01T03:54:00Z",
+  "streamer": "Jacque",
+  "streamer_id": "499959658",
+  "tier": "petit",
+  "viewers": 292,
+  "views": 25,
+  "duration": 30,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9dedbcbc-bebf-429b-9314-070cf6ebcfd6/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1577233127179296871",
+  "proposed_at": "2026-12-01T08:01:14Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Gameplay GTA en nuit : un personnage semble accroché à l'arrière d'une voiture pendant une course-poursuite avec des bikers, sur fond de réaction très expressive de la streameuse. Le clip est drôle et l'action est lisible, sans contenu problématique.)"
  }
 }
