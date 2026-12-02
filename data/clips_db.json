@@ -600,26 +600,6 @@
   "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le clip montre TheBurntPeanut en train de jouer à GTA sur ce qui semble être un scooter ou un engin léger de nuit dans une ville. On le voit passer devant un restaurant TORO, longer des terrasses, puis monter un escalier. Il y a quelques passants et une voiture, mais peu d'action réelle ; le sous-titre est incompréhensible sans le son, et aucune réaction ou chaos clair n'apparaît.)",
   "flash_fait_en": true
  },
- "HumbleAlertTireKreygasm-GYLDtKCVKOLSM8Ip": {
-  "id": "HumbleAlertTireKreygasm-GYLDtKCVKOLSM8Ip",
-  "lang": "en",
-  "title": "xQc loses 2.5 hours of GTA 6 progress after his game crashes",
-  "url": "https://www.twitch.tv/xqc/clip/HumbleAlertTireKreygasm-GYLDtKCVKOLSM8Ip",
-  "created_at": "2026-11-22T09:53:36Z",
-  "streamer": "xQc",
-  "streamer_id": "71092938",
-  "tier": "gros",
-  "viewers": 60634,
-  "views": 192,
-  "duration": 28.5,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a10afaa2-acf7-4b0b-9734-d3970517890b/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1574032048568401951",
-  "proposed_at": "2026-11-22T12:01:10Z"
- },
  "MotionlessQuaintUdonKappa-suImVpWegfa7s2ED": {
   "id": "MotionlessQuaintUdonKappa-suImVpWegfa7s2ED",
   "lang": "en",
@@ -14476,5 +14456,26 @@
   "message_id": "1577610659380858922",
   "proposed_at": "2026-12-02T09:01:22Z",
   "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le clip montre du gameplay GTA (une voiture, un personnage penché hors d'un véhicule, des menus), mais l'action reste peu lisible : on voit surtout un personnage qui se fait traîner ou se trouve dans une position comique, puis de longs moments sur les menus. Le streamer réagit à un événement dont le contexte n'est pas clair, et le chat parle de 'called it', ce qui suggère une prédiction plutôt qu'une action spectaculaire.)"
+ },
+ "ExpensiveEncouragingStorkEagleEye-FlEe5GyLi0rRZa3w": {
+  "id": "ExpensiveEncouragingStorkEagleEye-FlEe5GyLi0rRZa3w",
+  "lang": "en",
+  "title": "☀️chaos goblin☀️ | RE Challenge and sum GTA |  !challenge !discord",
+  "url": "https://www.twitch.tv/daelzjr/clip/ExpensiveEncouragingStorkEagleEye-FlEe5GyLi0rRZa3w",
+  "created_at": "2026-12-02T06:41:32Z",
+  "streamer": "daELZjr",
+  "streamer_id": "481065031",
+  "tier": "petit",
+  "viewers": 63,
+  "views": 28,
+  "duration": 30,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/81e33e68-4de2-4fa3-8072-8689654d3ea8/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1577625724997599235",
+  "proposed_at": "2026-12-02T10:01:15Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le clip montre un téléphone dans GTA dont l'écran affiche une photo de nudité (image « My Photos » en gros plan), ce qui rend le contenu non safe pour une diffusion publique. Il n'y a pas d'action marquante : le joueur reste dans les menus du téléphone, la discussion est inaudible et il ne se passe rien de drôle ou d'intéressant.)"
  }
 }
