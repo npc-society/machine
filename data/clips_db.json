@@ -578,27 +578,6 @@
   "compil": true,
   "compil_fait_en": true
  },
- "ImpartialSeductiveOrangeEleGiggle-UMDD_bE-Q7q3rN3X": {
-  "id": "ImpartialSeductiveOrangeEleGiggle-UMDD_bE-Q7q3rN3X",
-  "lang": "en",
-  "title": "Reggie folds",
-  "url": "https://www.twitch.tv/woolieversus/clip/ImpartialSeductiveOrangeEleGiggle-UMDD_bE-Q7q3rN3X",
-  "created_at": "2026-11-22T08:09:56Z",
-  "streamer": "WoolieVersus",
-  "streamer_id": "142132586",
-  "tier": "moyen",
-  "viewers": 783,
-  "views": 311,
-  "duration": 60,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d9be0fbd-b280-40f5-8a89-1012ef372f0b/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1573986719907324026",
-  "proposed_at": "2026-11-22T09:01:07Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le clip montre le jeu GTA au début (un personnage suit Mandy dans un couloir de maison de nuit, avec dialogue sur un évier et la cuisine), puis le streamer ouvre le menu pause et reste bloqué sur l'écran Chapitre 1 « Pipework » pendant la majorité du clip. Aucune action forte ni chaos visible, et le titre « Reggie folds » n'est pas illustré par les images, donc peu d'intérêt pour un scroll.)"
- },
  "HotGoldenMangetoutRaccAttack-0M_rh-o1jF1VgT4R": {
   "id": "HotGoldenMangetoutRaccAttack-0M_rh-o1jF1VgT4R",
   "lang": "en",
@@ -14453,5 +14432,49 @@
   "message_id": "1577595564177104948",
   "proposed_at": "2026-12-02T08:01:17Z",
   "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le clip montre le jeu GTA en train d'être joué : le personnage conduit une Porsche rose, fait des dérapages, percute des éléments du décor et se fait poursuivre par la police. Il se passe une petite course-poursuite avec un peu de chaos, sans réaction forte ni contexte clair.)"
+ },
+ "StrangeFantasticOstrichBCWarrior-58tnfHZhHqlbJftC": {
+  "id": "StrangeFantasticOstrichBCWarrior-58tnfHZhHqlbJftC",
+  "lang": "en",
+  "title": "Ryv's Favorite Quote",
+  "url": "https://www.twitch.tv/ryvandal/clip/StrangeFantasticOstrichBCWarrior-58tnfHZhHqlbJftC",
+  "created_at": "2026-12-02T07:36:12Z",
+  "streamer": "Ryvandal",
+  "streamer_id": "55505921",
+  "tier": "petit",
+  "viewers": 91,
+  "views": 115,
+  "duration": 33.4,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/20e1cfa8-14e1-47cc-85b0-efcf3c0f9ec0/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1577610647494197299",
+  "proposed_at": "2026-12-02T09:01:22Z",
+  "rendered": [
+   "en"
+  ]
+ },
+ "FilthyShinyHumanM4xHeh-3GiXSwlKol0tNE4P": {
+  "id": "FilthyShinyHumanM4xHeh-3GiXSwlKol0tNE4P",
+  "lang": "en",
+  "title": "she called this way ahead",
+  "url": "https://www.twitch.tv/anniepants02/clip/FilthyShinyHumanM4xHeh-3GiXSwlKol0tNE4P",
+  "created_at": "2026-12-02T03:33:25Z",
+  "streamer": "AnniePants02",
+  "streamer_id": "487994108",
+  "tier": "petit",
+  "viewers": 208,
+  "views": 26,
+  "duration": 58.5,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d6923278-3cf9-42ca-9038-762336fbb91c/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1577610659380858922",
+  "proposed_at": "2026-12-02T09:01:22Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le clip montre du gameplay GTA (une voiture, un personnage penché hors d'un véhicule, des menus), mais l'action reste peu lisible : on voit surtout un personnage qui se fait traîner ou se trouve dans une position comique, puis de longs moments sur les menus. Le streamer réagit à un événement dont le contexte n'est pas clair, et le chat parle de 'called it', ce qui suggère une prédiction plutôt qu'une action spectaculaire.)"
  }
 }
