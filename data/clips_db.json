@@ -11069,7 +11069,8 @@
   "status": "propose",
   "channel": "1572689984186753136",
   "message_id": "1577882449269227561",
-  "proposed_at": "2026-12-03T03:01:19Z"
+  "proposed_at": "2026-12-03T03:01:19Z",
+  "flash_fait_en": true
  },
  "GiantSlickAirGuitarPanicVis-4AW8y_nNki8Iu9S0": {
   "id": "GiantSlickAirGuitarPanicVis-4AW8y_nNki8Iu9S0",
@@ -11803,7 +11804,8 @@
   "channel": "1572689984186753136",
   "message_id": "1578154213115175014",
   "proposed_at": "2026-12-03T21:01:13Z",
-  "auto_ecarte": "pas du gameplay GTA (Le clip montre une streameuse en incrustation face caméra et, à l'écran, un personnage shirtless qui marche dans une rue, sans action marquante ni interaction notable. Le titre « Dayum » et les sous-titres « Damn » / « God damn » suggèrent une réaction à la vue du personnage, mais le contenu visible reste banal et peu compréhensible sans contexte. Pas de gameplay clairement identifiable comme tel.)"
+  "auto_ecarte": "pas du gameplay GTA (Le clip montre une streameuse en incrustation face caméra et, à l'écran, un personnage shirtless qui marche dans une rue, sans action marquante ni interaction notable. Le titre « Dayum » et les sous-titres « Damn » / « God damn » suggèrent une réaction à la vue du personnage, mais le contenu visible reste banal et peu compréhensible sans contexte. Pas de gameplay clairement identifiable comme tel.)",
+  "flash_fait_en": true
  },
  "BusyEvilLlamaBudBlast-2Iufekcus4wmFbEu": {
   "id": "BusyEvilLlamaBudBlast-2Iufekcus4wmFbEu",
@@ -12033,7 +12035,8 @@
   "channel": "1572689984186753136",
   "message_id": "1578229695416373331",
   "proposed_at": "2026-12-04T02:01:13Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le streamer, en GTA, conduit une voiture renversée sur l'autoroute puis court derrière une femme en robe bleue (image 6), avec un chat qui réagit. Le clip est assez absurde et drôle, mais l'action reste modeste et le son est peu clair, donc le contexte manque.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le streamer, en GTA, conduit une voiture renversée sur l'autoroute puis court derrière une femme en robe bleue (image 6), avec un chat qui réagit. Le clip est assez absurde et drôle, mais l'action reste modeste et le son est peu clair, donc le contexte manque.)",
+  "flash_fait_en": true
  },
  "RelentlessTawdryBibimbapRlyTho-c3qLpvTdrr951wkF": {
   "id": "RelentlessTawdryBibimbapRlyTho-c3qLpvTdrr951wkF",
