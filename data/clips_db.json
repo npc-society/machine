@@ -691,26 +691,6 @@
   "compil": true,
   "compil_fait_en": true
  },
- "KawaiiEnthusiasticSoymilkVoteYea-dtFeXLyneXFyz00w": {
-  "id": "KawaiiEnthusiasticSoymilkVoteYea-dtFeXLyneXFyz00w",
-  "lang": "en",
-  "title": "DEJA VU",
-  "url": "https://www.twitch.tv/draqu_/clip/KawaiiEnthusiasticSoymilkVoteYea-dtFeXLyneXFyz00w",
-  "created_at": "2026-11-24T19:53:56Z",
-  "streamer": "DraQu_",
-  "streamer_id": "67020267",
-  "tier": "petit",
-  "viewers": 212,
-  "views": 40,
-  "duration": 22.8,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7866778d-c86e-4b00-9b38-301f4712620b/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1574892781413998714",
-  "proposed_at": "2026-11-24T21:01:13Z"
- },
  "MistyFastChickpeaBatChest-1l50Cnz_nbghKxmh": {
   "id": "MistyFastChickpeaBatChest-1l50Cnz_nbghKxmh",
   "lang": "en",
@@ -12201,5 +12181,49 @@
   "message_id": "1578486399206695048",
   "proposed_at": "2026-12-04T19:01:13Z",
   "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le streamer, sur une moto dans GTA, percute violemment un poteau puis chute en pleine rue. On voit la moto couchée et le personnage au sol, avec un dialogue sur des ninjas ou cambrioleurs qui semblent surgir de nulle part. Le moment est drôle mais le contexte sonore reste peu clair.)"
+ },
+ "ShortHonestGuanacoItsBoshyTime-oOlVWmBtFmuvtJLu": {
+  "id": "ShortHonestGuanacoItsBoshyTime-oOlVWmBtFmuvtJLu",
+  "lang": "en",
+  "title": "Thanks Kumasi",
+  "url": "https://www.twitch.tv/dahlia/clip/ShortHonestGuanacoItsBoshyTime-oOlVWmBtFmuvtJLu",
+  "created_at": "2026-12-04T15:49:14Z",
+  "streamer": "Dahlia",
+  "streamer_id": "160561400",
+  "tier": "moyen",
+  "viewers": 343,
+  "views": 165,
+  "duration": 30,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/052fba8c-d9dd-4e17-9767-506afc9ea834/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1578501483027239094",
+  "proposed_at": "2026-12-04T20:01:09Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le clip montre un motard en pleine course sur une autoroute de GTA, suivi d'une collision spectaculaire contre une barrière jaune, puis une chute violente et un écran « Wasted ». La streameuse commente en réaction, son audio est peu clair, mais l'enchaînement de l'accident et du game over donne un moment drôle et lisible.)"
+ },
+ "OpenPuzzledSowPrimeMe-P3fyzXwmOY3JOfbW": {
+  "id": "OpenPuzzledSowPrimeMe-P3fyzXwmOY3JOfbW",
+  "lang": "en",
+  "title": "There be sharks in the water",
+  "url": "https://www.twitch.tv/magicmagytv/clip/OpenPuzzledSowPrimeMe-P3fyzXwmOY3JOfbW",
+  "created_at": "2026-12-04T15:56:17Z",
+  "streamer": "MagicMagyTv",
+  "streamer_id": "963252739",
+  "tier": "petit",
+  "viewers": 226,
+  "views": 30,
+  "duration": 24.3,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/184e7963-1fc1-40a9-abd0-dea4cb01f28b/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1578501498541973707",
+  "proposed_at": "2026-12-04T20:01:09Z",
+  "rendered": [
+   "en"
+  ]
  }
 }
