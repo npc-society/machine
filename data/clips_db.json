@@ -669,50 +669,6 @@
   "flash_fait_en": true,
   "compil_fait_en": true
  },
- "SavoryEnchantingCarabeefBCWarrior-XRRfYMaqn-QSOcQ4": {
-  "id": "SavoryEnchantingCarabeefBCWarrior-XRRfYMaqn-QSOcQ4",
-  "lang": "en",
-  "title": "GTA 6 issue",
-  "url": "https://www.twitch.tv/pokelawls/clip/SavoryEnchantingCarabeefBCWarrior-XRRfYMaqn-QSOcQ4",
-  "created_at": "2026-11-24T07:42:32Z",
-  "streamer": "pokelawls",
-  "streamer_id": "12943173",
-  "tier": "gros",
-  "viewers": 5279,
-  "views": 306,
-  "duration": 23.5,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/edcf26b4-e253-4260-8ff0-659466b970df/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1574711534494683172",
-  "proposed_at": "2026-11-24T09:01:17Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le clip montre un personnage se cachant dans des buissons et des arbres sur une plage nocturne dans le jeu, avec un chat qui réagit sur le sujet de Brian et Cal. Il ne se passe pas grand-chose d'autre que se cacher et des discussions en chat, donc peu d'action et un contexte peu clair sans le son.)"
- },
- "HelplessExuberantBottleWOOP-ztLikYjmKwdOH4ZR": {
-  "id": "HelplessExuberantBottleWOOP-ztLikYjmKwdOH4ZR",
-  "lang": "en",
-  "title": "w tbone",
-  "url": "https://www.twitch.tv/stiner/clip/HelplessExuberantBottleWOOP-ztLikYjmKwdOH4ZR",
-  "created_at": "2026-11-24T07:05:55Z",
-  "streamer": "Stiner",
-  "streamer_id": "216738488",
-  "tier": "petit",
-  "viewers": 291,
-  "views": 26,
-  "duration": 36.1,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0de8cf18-05f6-42c2-92e9-245d1d2bd801/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1574771907084157031",
-  "proposed_at": "2026-11-24T13:01:14Z",
-  "rendered": [
-   "en"
-  ]
- },
  "FineHelplessSwordFloof-ZljlVQd7GopiyUDf": {
   "id": "FineHelplessSwordFloof-ZljlVQd7GopiyUDf",
   "lang": "en",
@@ -12625,5 +12581,26 @@
   "channel": "1572689984186753136",
   "message_id": "1578290138101063702",
   "proposed_at": "2026-12-04T06:01:17Z"
+ },
+ "SpunkyFilthyBisonPeoplesChamp-i_QGDHklmfbScFvE": {
+  "id": "SpunkyFilthyBisonPeoplesChamp-i_QGDHklmfbScFvE",
+  "lang": "en",
+  "title": "thumb in thumb out",
+  "url": "https://www.twitch.tv/kolonelkatt/clip/SpunkyFilthyBisonPeoplesChamp-i_QGDHklmfbScFvE",
+  "created_at": "2026-12-04T06:56:25Z",
+  "streamer": "kolonelkatt",
+  "streamer_id": "119100050",
+  "tier": "petit",
+  "viewers": 7,
+  "views": 25,
+  "duration": 37.9,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e73f7793-f3ab-4514-892f-23358060baed/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1578320280558768260",
+  "proposed_at": "2026-12-04T08:01:12Z",
+  "auto_ecarte": "nudité repérée, pas de facecam pour la version censurée (Le clip montre du gameplay GTA (personnages dansant autour d'un véhicule, scène de café), mais les images 3 et 4 contiennent des danseuses en tenues très révélatrices et des paroles à contenu sexuel explicite affichées en sous-titres (« finger in my booty hole », « make me cum »). Le contenu est sexuel explicite, donc non publiable en l'état. La scène du café (images 5-6) est banale et le sujet reste peu clair sans le son.)"
  }
 }
