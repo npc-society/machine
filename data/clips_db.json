@@ -736,28 +736,6 @@
   "compil": true,
   "compil_fait_en": true
  },
- "GloriousShortRamenANELE-1Bn-506RuvLm-UJb": {
-  "id": "GloriousShortRamenANELE-1Bn-506RuvLm-UJb",
-  "lang": "en",
-  "title": "Did Lucia Get In?",
-  "url": "https://www.twitch.tv/theburntpeanut/clip/GloriousShortRamenANELE-1Bn-506RuvLm-UJb",
-  "created_at": "2026-11-25T06:49:56Z",
-  "streamer": "TheBurntPeanut",
-  "streamer_id": "472066926",
-  "tier": "gros",
-  "viewers": 109290,
-  "views": 286,
-  "duration": 22.9,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/bcf0ae3d-b80d-4d18-803b-a03da0271e9e/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1575043691142324305",
-  "proposed_at": "2026-11-25T07:01:09Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Gameplay GTA de nuit sur un tarmac d'aéroport : le personnage s'accroche à un avion, puis une voiture de police et un pick-up poursuivent et percutent l'appareil, avec étincelles et lumières rouges/bleues. Action visible et un peu absurde, sans son ni réaction claire.)",
-  "flash_fait_en": true
- },
  "CulturedHomelyFungusKappaRoss-XxeD3WZ6AMZaF_zr": {
   "id": "CulturedHomelyFungusKappaRoss-XxeD3WZ6AMZaF_zr",
   "lang": "en",
@@ -11729,5 +11707,26 @@
   "message_id": "1578652489639534707",
   "proposed_at": "2026-12-05T06:01:13Z",
   "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Stormfall33 drives a car in GTA with on-screen chat; a passenger/companion suggests checking the glove compartment for a manual, then the character gets 'Wasted' after a crash. Mildly funny reaction moment but little happens beyond a crash and banter.)"
+ },
+ "SilkyLovelyLEDItsBoshyTime-6305cPUJ57MwTuTn": {
+  "id": "SilkyLovelyLEDItsBoshyTime-6305cPUJ57MwTuTn",
+  "lang": "en",
+  "title": "what the plane doing? + bike skils",
+  "url": "https://www.twitch.tv/loveabilities/clip/SilkyLovelyLEDItsBoshyTime-6305cPUJ57MwTuTn",
+  "created_at": "2026-12-05T01:34:45Z",
+  "streamer": "Loveabilities",
+  "streamer_id": "89336432",
+  "tier": "petit",
+  "viewers": 91,
+  "views": 25,
+  "duration": 30,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/121a2e62-8e58-4bc3-88f0-2de598aeafc1/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1578667577218039890",
+  "proposed_at": "2026-12-05T07:01:11Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le clip montre bien du gameplay GTA : un personnage fait du moto puis du vélo sur un pont et des routes très fréquentées, avec une caméra qui zigzague entre les voitures. Le titre évoque un avion et des figures à vélo, mais on ne voit pas d'avion dans les images. Il y a une part d'humour et de cascade mal maîtrisée, sans nudité ni contenu problématique. Le streamer, en face caméra, ne se voit pas dire grand-chose de clair, donc l'intérêt repose surtout sur l'action à l'écran.)"
  }
 }
