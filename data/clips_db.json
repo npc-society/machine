@@ -736,30 +736,6 @@
   "compil": true,
   "compil_fait_en": true
  },
- "KnottyClumsyPepperPogChamp-yMfYotTaJGHSMpt5": {
-  "id": "KnottyClumsyPepperPogChamp-yMfYotTaJGHSMpt5",
-  "lang": "es",
-  "title": "aplastado",
-  "url": "https://www.twitch.tv/rubius/clip/KnottyClumsyPepperPogChamp-yMfYotTaJGHSMpt5",
-  "created_at": "2026-11-25T18:49:50Z",
-  "streamer": "Rubius",
-  "streamer_id": "39276140",
-  "tier": "gros",
-  "viewers": 274833,
-  "views": 248,
-  "duration": 24,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/dbf27e33-de93-45d6-9754-220c446defef/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572694526538022942",
-  "message_id": "1575224966125846601",
-  "proposed_at": "2026-11-25T19:01:11Z",
-  "rendered": [
-   "es"
-  ],
-  "flash_fait_es": true
- },
  "CloudySoftAnacondaKreygasm-5ADDipgBhFJMEqU6": {
   "id": "CloudySoftAnacondaKreygasm-5ADDipgBhFJMEqU6",
   "lang": "en",
@@ -887,27 +863,6 @@
   "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Gameplay GTA clair : le personnage interagit avec un véhicule rouge, se fait interpeller par une passante puis un délinquant, avec des réactions du streamer et des sous-titres en espagnol. Action comique et lisible (vol ou tentative de vol de voiture raté, bagarre, fuite), sans nudité réelle ni contenu problématique.)",
   "flash_fait_es": true
  },
- "GorgeousThirstyMinkNinjaGrumpy-b6KcEIOouOAyLEd3": {
-  "id": "GorgeousThirstyMinkNinjaGrumpy-b6KcEIOouOAyLEd3",
-  "lang": "en",
-  "title": "Come Hustle With Us in Vice City🔥🌶️GTA 6 Pt. 8 Together🌶️🔥Road To Partner !fish !song",
-  "url": "https://www.twitch.tv/thablazingjalapeno/clip/GorgeousThirstyMinkNinjaGrumpy-b6KcEIOouOAyLEd3",
-  "created_at": "2026-11-25T18:33:16Z",
-  "streamer": "ThaBlazingJalapeno",
-  "streamer_id": "117509283",
-  "tier": "petit",
-  "viewers": 285,
-  "views": 30,
-  "duration": 30,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ea7f93f4-3ed1-42fe-91a2-b1836030adb7/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1575276257740853365",
-  "proposed_at": "2026-11-25T22:25:19Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Gameplay GTA: deux personnages dans un bureau et un appartement qui discutent, avec des répliques vulgaires/sexuelles et un moment de dialogue autour de préservatifs. Pas de nudité visible ni d'action marquante; le clip est surtout du dialogue et du scénario, peu compréhensible sans le son et sans contexte.)"
- },
  "TenuousIntelligentNightingaleGivePLZ-kiFzow7DoyMgZ0dU": {
   "id": "TenuousIntelligentNightingaleGivePLZ-kiFzow7DoyMgZ0dU",
   "lang": "en",
@@ -968,26 +923,6 @@
   "status": "propose",
   "channel": "1572689984186753136",
   "message_id": "1575300404164567061",
-  "proposed_at": "2026-11-26T00:01:08Z"
- },
- "RenownedUninterestedOrcaAMPEnergy-fyL5CkAsqUYjbW5-": {
-  "id": "RenownedUninterestedOrcaAMPEnergy-fyL5CkAsqUYjbW5-",
-  "lang": "en",
-  "title": "really nice car",
-  "url": "https://www.twitch.tv/cohhcarnage/clip/RenownedUninterestedOrcaAMPEnergy-fyL5CkAsqUYjbW5-",
-  "created_at": "2026-11-25T18:45:43Z",
-  "streamer": "CohhCarnage",
-  "streamer_id": "26610234",
-  "tier": "gros",
-  "viewers": 17400,
-  "views": 187,
-  "duration": 31.3,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ae934d31-d65c-4b53-8b00-2418c296b4b5/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1575300418463076364",
   "proposed_at": "2026-11-26T00:01:08Z"
  },
  "MoralStormyTroutWOOP-FoHQMCCuVgOV-SHU": {
