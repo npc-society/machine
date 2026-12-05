@@ -1,10 +1,5 @@
 [
  {
-  "quand": "2026-11-18T21:36:39Z",
-  "où": "describe",
-  "erreur": "min() iterable argument is empty"
- },
- {
   "quand": "2026-11-18T21:37:19Z",
   "où": "describe",
   "erreur": "min() iterable argument is empty"
@@ -48,5 +43,10 @@
   "quand": "2026-12-02T09:02:29Z",
   "où": "describe",
   "erreur": "pas de JSON dans la réponse : \"Je ne peux pas vous fournir ce JSON à partir de ce que je vois : les images jointes ne sont pas réellement accessibles dans cette conversation, je ne reçois que des descriptions d'images sans le conte\""
+ },
+ {
+  "quand": "2026-12-05T10:02:22Z",
+  "où": "describe",
+  "erreur": "int() argument must be a string, a bytes-like object or a real number, not 'NoneType'"
  }
 ]
