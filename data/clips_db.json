@@ -801,27 +801,6 @@
   "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le clip montre Squeezie dans GTA en train de conduire une Porsche argentée en ville, avec une scène dans la rue où un personnage semble monter dans une voiture. Il s'agit surtout de balade et de circulation, sans action marquante ni chaos clair, et le son n'est pas exploitable.)",
   "flash_fait_fr": true
  },
- "UninterestedAssiduousAniseNerfRedBlaster-pe50d8a_qlsCiXjK": {
-  "id": "UninterestedAssiduousAniseNerfRedBlaster-pe50d8a_qlsCiXjK",
-  "lang": "fr",
-  "title": "x",
-  "url": "https://www.twitch.tv/gotaga/clip/UninterestedAssiduousAniseNerfRedBlaster-pe50d8a_qlsCiXjK",
-  "created_at": "2026-11-25T14:00:09Z",
-  "streamer": "Gotaga",
-  "streamer_id": "24147592",
-  "tier": "gros",
-  "viewers": 15137,
-  "views": 269,
-  "duration": 16.6,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/72ae6d6e-79b7-4a52-8a7c-a9d74d188cd3/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689952393666580",
-  "message_id": "1575224901843812456",
-  "proposed_at": "2026-11-25T19:01:11Z",
-  "flash_fait_fr": true
- },
  "AgreeableAgitatedClintKappaClaus-rZ_pGFUqtrDWvV9N": {
   "id": "AgreeableAgitatedClintKappaClaus-rZ_pGFUqtrDWvV9N",
   "lang": "fr",
@@ -11773,5 +11752,26 @@
   "message_id": "1578758181579137127",
   "proposed_at": "2026-12-05T13:01:10Z",
   "auto_ecarte": "pas du gameplay GTA (Le clip montre une plage et des gens dans l'eau filmés en vidéo (probablement une vidéo de réaction ou un extrait IRL), avec le streamer en webcam qui réagit. Aucun gameplay GTA visible, pas de nudité ni de contenu problématique, et l'action est peu claire : quelques personnes dans les vagues, un oiseau, puis une réaction surprise sans événement net.)"
+ },
+ "ObservantFriendlyDragonflyTBTacoLeft-med0X354WtI0uMBu": {
+  "id": "ObservantFriendlyDragonflyTBTacoLeft-med0X354WtI0uMBu",
+  "lang": "en",
+  "title": "KATNISS EVERDEEN THE GIRL ON FIRE",
+  "url": "https://www.twitch.tv/saber2080/clip/ObservantFriendlyDragonflyTBTacoLeft-med0X354WtI0uMBu",
+  "created_at": "2026-12-05T08:51:06Z",
+  "streamer": "saber2080",
+  "streamer_id": "746793142",
+  "tier": "petit",
+  "viewers": 70,
+  "views": 56,
+  "duration": 26.7,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4787a46a-9e9c-46ad-b9a4-ac454f639da8/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1578773273280254015",
+  "proposed_at": "2026-12-05T14:01:10Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le streamer conduit une voiture dans GTA la nuit, puis une voiture explose, un personnage prend feu et un 'wasted' s'affiche. Le clip est un moment chaotique et drôle, avec une réaction du joueur face caméra, mais le contexte audio est peu clair.)"
  }
 }
