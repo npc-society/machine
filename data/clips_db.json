@@ -10345,7 +10345,8 @@
   "channel": "1572689984186753136",
   "message_id": "1579014866306596927",
   "proposed_at": "2026-12-06T06:01:08Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le streamer répare un vieux muscle car dans GTA en tripotant le moteur, et une VTuber en face caméra rit en buvant sa boisson ; rien de vraiment spectaculaire ne se produit, seul le titre annonce un pet en direct, mais on ne l'entend pas clairement.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le streamer répare un vieux muscle car dans GTA en tripotant le moteur, et une VTuber en face caméra rit en buvant sa boisson ; rien de vraiment spectaculaire ne se produit, seul le titre annonce un pet en direct, mais on ne l'entend pas clairement.)",
+  "flash_fait_en": true
  },
  "IgnorantImpartialAlfalfaFrankerZ-yitqkH2eVsDEdxny": {
   "id": "IgnorantImpartialAlfalfaFrankerZ-yitqkH2eVsDEdxny",
@@ -10428,7 +10429,8 @@
   "channel": "1572689984186753136",
   "message_id": "1579029975435186187",
   "proposed_at": "2026-12-06T07:01:12Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Gameplay of a diver exploring a dark underwater world in GTA-style setting; a character swims upside down, examines coral, and a subtitle says 'Oh sleeping fish'. Mildly amusing title pun ('Sleeping with the fishes') but little dramatic action overall.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Gameplay of a diver exploring a dark underwater world in GTA-style setting; a character swims upside down, examines coral, and a subtitle says 'Oh sleeping fish'. Mildly amusing title pun ('Sleeping with the fishes') but little dramatic action overall.)",
+  "flash_fait_en": true
  },
  "MiniatureConsiderateCroissantAMPEnergyCherry-7mWAEMjfvMoaQxXM": {
   "id": "MiniatureConsiderateCroissantAMPEnergyCherry-7mWAEMjfvMoaQxXM",
@@ -10618,7 +10620,8 @@
   "message_id": "1579120593767239731",
   "proposed_at": "2026-12-06T13:01:12Z",
   "compil": true,
-  "compil_fait_en": true
+  "compil_fait_en": true,
+  "flash_fait_en": true
  },
  "BelovedSleepyFoxNotLikeThis-oCKxdhtMN6DdjXUp": {
   "id": "BelovedSleepyFoxNotLikeThis-oCKxdhtMN6DdjXUp",
