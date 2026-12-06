@@ -801,29 +801,6 @@
   "proposed_at": "2026-11-26T18:01:10Z",
   "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Le streamer, face caméra et réagissant, joue à GTA : on voit un parachute accroché à un pylône, un personnage tomber dans la végétation, puis une tour de prison. Le clip est assez court et l'action reste modeste ; le sens dépend du titre et du rire du streamer.)"
  },
- "AntsySuccessfulCookiePMSTwin-th4fTSfUmD9rspF2": {
-  "id": "AntsySuccessfulCookiePMSTwin-th4fTSfUmD9rspF2",
-  "lang": "en",
-  "title": "Olympic diver",
-  "url": "https://www.twitch.tv/cohhcarnage/clip/AntsySuccessfulCookiePMSTwin-th4fTSfUmD9rspF2",
-  "created_at": "2026-11-26T14:24:39Z",
-  "streamer": "CohhCarnage",
-  "streamer_id": "26610234",
-  "tier": "gros",
-  "viewers": 17400,
-  "views": 200,
-  "duration": 30,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/35507d12-c86c-4b5f-a643-ffac69d66d5d/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1575587291684933662",
-  "proposed_at": "2026-11-26T19:01:11Z",
-  "rendered": [
-   "en"
-  ]
- },
  "IgnorantBoringMageNononoCat-3-gY2pQMrh0RBzhD": {
   "id": "IgnorantBoringMageNononoCat-3-gY2pQMrh0RBzhD",
   "lang": "en",
@@ -10844,5 +10821,47 @@
   "message_id": "1579135685892378665",
   "proposed_at": "2026-12-06T14:01:14Z",
   "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le personnage court dans une rue la nuit, puis monte dans une voiture garée près d'un panneau stop. Il ne se passe pas grand-chose de clair, la streameuse parle face caméra et le clip reste banal sans son ni contexte.)"
+ },
+ "AbrasiveEncouragingEggplantSSSsss-UIY3a71pDgGS_FBu": {
+  "id": "AbrasiveEncouragingEggplantSSSsss-UIY3a71pDgGS_FBu",
+  "lang": "en",
+  "title": "am55",
+  "url": "https://www.twitch.tv/goddesstota/clip/AbrasiveEncouragingEggplantSSSsss-UIY3a71pDgGS_FBu",
+  "created_at": "2026-12-06T11:54:43Z",
+  "streamer": "GoddessTota",
+  "streamer_id": "1479620691",
+  "tier": "petit",
+  "viewers": 52,
+  "views": 71,
+  "duration": 30,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/cfeaa726-aeae-43da-b73a-c324f98db502/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1579150783524376718",
+  "proposed_at": "2026-12-06T15:01:15Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le clip montre un personnage en GTA marchant de nuit dans des terrains vagues vers un depot ou une station, avec un sous-titre sur la recherche d'un homme. Le streamer est en incrustation face camera, mais la scene reste calme : peu d'action et aucun evenement marquant, donc peu d'interet sans contexte.)"
+ },
+ "NimbleJoyousBarracudaRalpherZ-S2gBrON5IlDap4lc": {
+  "id": "NimbleJoyousBarracudaRalpherZ-S2gBrON5IlDap4lc",
+  "lang": "en",
+  "title": "amm.9909",
+  "url": "https://www.twitch.tv/goddesstota/clip/NimbleJoyousBarracudaRalpherZ-S2gBrON5IlDap4lc",
+  "created_at": "2026-12-06T12:20:34Z",
+  "streamer": "GoddessTota",
+  "streamer_id": "1479620691",
+  "tier": "petit",
+  "viewers": 52,
+  "views": 69,
+  "duration": 30,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/38205603-886c-4965-b68f-032f791a16c7/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1579150801861869709",
+  "proposed_at": "2026-12-06T15:01:15Z",
+  "auto_ecarte": "pas du gameplay GTA (Le clip montre une streameuse face caméra qui se maquille devant un menu de jeu (GTA 6 / Map, Game, Store). Aucune action de jeu visible : c'est surtout de la discussion et du maquillage, et le chat est en arabe, sans contexte clair. Peu d'intérêt pour un scroll.)"
  }
 }
