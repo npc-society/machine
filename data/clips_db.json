@@ -994,27 +994,6 @@
   "proposed_at": "2026-11-27T00:01:17Z",
   "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le clip montre un joueur dans GTA qui semble agresser des conducteurs et des passants, avec une réaction du streamer face caméra et des incrustations de type « ??? ». Le titre évoque un personnage devenu « evil », mais l'action à l'écran reste assez courte et peu lisible sans le son.)"
  },
- "RespectfulAntediluvianWeaselMcaT-R7g4O-EwD4w9iLmy": {
-  "id": "RespectfulAntediluvianWeaselMcaT-R7g4O-EwD4w9iLmy",
-  "lang": "en",
-  "title": "Peak BFE gameplay",
-  "url": "https://www.twitch.tv/omi_vt/clip/RespectfulAntediluvianWeaselMcaT-R7g4O-EwD4w9iLmy",
-  "created_at": "2026-11-26T18:04:28Z",
-  "streamer": "omi_vt",
-  "streamer_id": "541802262",
-  "tier": "petit",
-  "viewers": 172,
-  "views": 29,
-  "duration": 54.7,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/122aca01-656e-4a48-b4bb-643844d5cfa3/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1575662837114609715",
-  "proposed_at": "2026-11-27T00:01:17Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le clip montre un personnage dans GTA en train de peindre et de bricoler dans une maison (perçage, rouleau à peinture, pots de peinture). Rien de spectaculaire ne se passe, et le chat, qui plaisante sur la facilité de construire une maison, ne donne pas de contexte clair. Action banale, peu d'intérêt pour un scroll rapide.)"
- },
  "CharmingShyVampireDxAbomb-6_UAd-H_bBFN59dY": {
   "id": "CharmingShyVampireDxAbomb-6_UAd-H_bBFN59dY",
   "lang": "es",
@@ -10832,5 +10811,26 @@
   "channel": "1572689984186753136",
   "message_id": "1579196096444502220",
   "proposed_at": "2026-12-06T18:01:11Z"
+ },
+ "BillowingEasyAlfalfaThunBeast-s7XNZM0S5IY4qYWS": {
+  "id": "BillowingEasyAlfalfaThunBeast-s7XNZM0S5IY4qYWS",
+  "lang": "en",
+  "title": "Serial killer hideout? Lemme take a selfie!",
+  "url": "https://www.twitch.tv/skydarc/clip/BillowingEasyAlfalfaThunBeast-s7XNZM0S5IY4qYWS",
+  "created_at": "2026-12-06T15:06:02Z",
+  "streamer": "Skydarc",
+  "streamer_id": "86427705",
+  "tier": "petit",
+  "viewers": 187,
+  "views": 27,
+  "duration": 42.1,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/6a2e45fc-0106-499d-ae8a-d7f51d2a6c99/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1579211185511735368",
+  "proposed_at": "2026-12-06T19:01:18Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Le streamer, dans GTA, s'approche d'un personnage du jeu au look de suspect (casquette, lunettes, moustache) et réclame un selfie, avec une autre figure en arrière-plan ; le titre du clip évoque une planque de tueur en série. C'est drôle par le décalage, mais il ne se passe pas grand-chose de spectaculaire et le contexte audio est inaudible.)"
  }
 }
