@@ -805,27 +805,6 @@
   "flash_fait_es": true,
   "compil_fait_es": true
  },
- "LightBoldDoveKippa-smlZZXW2QLoVu0e2": {
-  "id": "LightBoldDoveKippa-smlZZXW2QLoVu0e2",
-  "lang": "en",
-  "title": "sit yo ass down",
-  "url": "https://www.twitch.tv/mikedebeerr/clip/LightBoldDoveKippa-smlZZXW2QLoVu0e2",
-  "created_at": "2026-11-27T07:08:52Z",
-  "streamer": "mikedebeerr",
-  "streamer_id": "1095408175",
-  "tier": "petit",
-  "viewers": 230,
-  "views": 25,
-  "duration": 60,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/349b6404-bf25-4c39-bb35-b3d09ebfb893/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1575828875223760938",
-  "proposed_at": "2026-11-27T11:01:12Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Gameplay GTA clairement visible, mais le clip montre une personnage féminine en tenue de sport moulante et à demi-nue, avec des plans centrés sur le corps (contenu sexualisé), ce qui le rend non publiable tel quel. Peu d'action : une discussion au bord d'une piscine, puis une balade sans événement marquant. Le titre « sit yo ass down » et le chat « MKX sit down » n'éclairent rien de drôle à l'image.)"
- },
  "DeterminedCallousBeefRuleFive-uAjhvpsOLDOZccWY": {
   "id": "DeterminedCallousBeefRuleFive-uAjhvpsOLDOZccWY",
   "lang": "en",
@@ -10603,5 +10582,26 @@
   "message_id": "1579362189683462366",
   "proposed_at": "2026-12-07T05:01:10Z",
   "auto_ecarte": "pas du gameplay GTA (Les six images montrent le menu pause du chapitre 3 « Intimando con Boobie » (options Reiniciar, Abandonar la misión) avec un fond flou et sombre, sans action visible ni jeu identifiable en train d'être joué. Seule la petite vignette de webcam du streamer IlloJuan est nette. Rien de clair à comprendre sans son ni contexte.)"
+ },
+ "DrabCrunchySashimiDatBoi-85XzPs-feZlExI6n": {
+  "id": "DrabCrunchySashimiDatBoi-85XzPs-feZlExI6n",
+  "lang": "en",
+  "title": "ghbbte6",
+  "url": "https://www.twitch.tv/goddesstota/clip/DrabCrunchySashimiDatBoi-85XzPs-feZlExI6n",
+  "created_at": "2026-12-07T05:59:46Z",
+  "streamer": "GoddessTota",
+  "streamer_id": "1479620691",
+  "tier": "petit",
+  "viewers": 52,
+  "views": 31,
+  "duration": 30,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e6a89787-2920-45af-93be-1a63f484ef98/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1579407442591359028",
+  "proposed_at": "2026-12-07T08:01:09Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le clip montre une streameuse en incrustation face caméra qui réagit pendant qu'un personnage fouille un appartement dans le jeu : consultation d'une carte d'identité, observation de la pièce, déplacement dans un intérieur. Il ne se passe pas grand-chose d'action forte ; l'intérêt repose surtout sur sa réaction, et le titre et les propos restent incompréhensibles sans le son.)"
  }
 }
