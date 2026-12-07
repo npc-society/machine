@@ -953,27 +953,6 @@
   "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le streamer conduit une ambulance de nuit dans GTA, rencontre un virage en forêt, et l'ambulance finit renversée sur le toit au bord de la route. Le clip est court et lisible, avec une réaction face caméra qui ajoute un peu de drôlerie, mais l'action reste modeste.)",
   "flash_fait_fr": true
  },
- "ZealousVainHamburgerHassaanChop-EamZHaj4tLBryAQu": {
-  "id": "ZealousVainHamburgerHassaanChop-EamZHaj4tLBryAQu",
-  "lang": "en",
-  "title": "He didn't die...",
-  "url": "https://www.twitch.tv/insym/clip/ZealousVainHamburgerHassaanChop-EamZHaj4tLBryAQu",
-  "created_at": "2026-11-27T19:24:25Z",
-  "streamer": "Insym",
-  "streamer_id": "75738685",
-  "tier": "gros",
-  "viewers": 3926,
-  "views": 158,
-  "duration": 18.5,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7e4732eb-590c-454e-8ef9-20c974b80716/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1576040282871308349",
-  "proposed_at": "2026-11-28T01:01:09Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le clip montre Insym dans GTA en train de conduire un pick-up rouge puis de se garer près d'une station-service ; peu d'action marquante, l'humour repose surtout sur les réactions et le titre « He didn't die... », incompréhensible sans le son.)"
- },
  "FancyRealWombatBabyRage-PxCI_NA03zFYg5RX": {
   "id": "FancyRealWombatBabyRage-PxCI_NA03zFYg5RX",
   "lang": "en",
@@ -10602,5 +10581,26 @@
   "message_id": "1579528241419391090",
   "proposed_at": "2026-12-07T16:01:09Z",
   "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Gameplay GTA en exploration nocturne d'un quartier résidentiel avec des villas ; le personnage marche et regarde autour de lui, sans action marquante, et les sous-titres sont fragmentaires et incompréhensibles sans contexte. Pas de nudité ni de contenu problématique, mais peu d'action visible.)"
+ },
+ "BlindingSmilingBurritoOMGScoots-oNlItsL6hZDwCOW1": {
+  "id": "BlindingSmilingBurritoOMGScoots-oNlItsL6hZDwCOW1",
+  "lang": "en",
+  "title": "Cohh Finally Finds A Normal Thing In GTA VI",
+  "url": "https://www.twitch.tv/cohhcarnage/clip/BlindingSmilingBurritoOMGScoots-oNlItsL6hZDwCOW1",
+  "created_at": "2026-12-07T16:45:02Z",
+  "streamer": "CohhCarnage",
+  "streamer_id": "26610234",
+  "tier": "gros",
+  "viewers": 17400,
+  "views": 221,
+  "duration": 60,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/97dfa9b2-ca70-4c66-b2f0-aeb5dc78b7c0/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1579588638402945177",
+  "proposed_at": "2026-12-07T20:01:07Z",
+  "auto_ecarte": "pas du gameplay GTA (Les images montrent une scène cinématique du jeu (un personnage blessé traîné dans l'ombre, puis un homme allongé dans une pièce rouge avec « Man: Rise and shine! ») entrecoupée d'images du streamer face caméra, sans gameplay actif. Le sous-titre « Jesus Christ » est la seule réaction visible, le contexte reste peu clair et l'action limitée.)"
  }
 }
