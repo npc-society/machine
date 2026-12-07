@@ -782,27 +782,6 @@
   "flash_fait_en": true,
   "compil_fait_en": true
  },
- "PleasantDirtyWallabyDancingBanana-0knKCXLfB4Uw-FS0": {
-  "id": "PleasantDirtyWallabyDancingBanana-0knKCXLfB4Uw-FS0",
-  "lang": "en",
-  "title": "mayhem",
-  "url": "https://www.twitch.tv/nickeh30/clip/PleasantDirtyWallabyDancingBanana-0knKCXLfB4Uw-FS0",
-  "created_at": "2026-11-27T00:11:19Z",
-  "streamer": "NickEh30",
-  "streamer_id": "44424631",
-  "tier": "gros",
-  "viewers": 12391,
-  "views": 161,
-  "duration": 30,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/62a011cf-1efc-4de8-a8c6-0adfa0439b06/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1575677869315723415",
-  "proposed_at": "2026-11-27T01:01:06Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Le streamer conduit un véhicule blindé dans GTA sur une route de nuit au coucher du soleil, avec une course-poursuite ou une virée en ville ; l'action reste légère sans événement marquant ni réaction forte, et le son est incompréhensible (« (rien de clair) »).)"
- },
  "SoftImpartialWasabiTTours-HFRUk8bflxdp8lRz": {
   "id": "SoftImpartialWasabiTTours-HFRUk8bflxdp8lRz",
   "lang": "en",
@@ -10730,5 +10709,26 @@
   "message_id": "1579286665321644147",
   "proposed_at": "2026-12-07T00:01:14Z",
   "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le clip montre un personnage féminin entièrement nu dans une douche de GTA, avec plusieurs plans explicites de nudité. Le contenu est sexuel/nudité explicite, ce qui le rend inadapté à une publication sur une page grand public. Le gameplay est visible mais l'action est peu marquante : il s'agit surtout d'une douche et de réactions face caméra, sans chaos ni exploit notable.)"
+ },
+ "VibrantWanderingJayHumbleLife-4N8PwiRnGDTHY4ci": {
+  "id": "VibrantWanderingJayHumbleLife-4N8PwiRnGDTHY4ci",
+  "lang": "es",
+  "title": "SUERTE",
+  "url": "https://www.twitch.tv/illojuan/clip/VibrantWanderingJayHumbleLife-4N8PwiRnGDTHY4ci",
+  "created_at": "2026-12-07T00:51:12Z",
+  "streamer": "IlloJuan",
+  "streamer_id": "90075649",
+  "tier": "gros",
+  "viewers": 380461,
+  "views": 163,
+  "duration": 41.9,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2b6c006b-5cdf-43f2-af1c-12b51163eb68/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572694526538022942",
+  "message_id": "1579301759128436828",
+  "proposed_at": "2026-12-07T01:01:15Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le streamer IlloJuan pilote un hélicoptère dans GTA au coucher du soleil sur une grande ville, puis l'appareil percute le sol et prend feu, avant qu'il ne se retrouve à pied près d'un véhicule. Action claire et chute spectaculaire, mais pas de son ni de contexte pour savoir si c'est voulu.)"
  }
 }
