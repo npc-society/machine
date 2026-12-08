@@ -805,30 +805,6 @@
   "flash_fait_es": true,
   "compil_fait_es": true
  },
- "AnimatedTriumphantMonkeyTwitchRPG-ChAhSNxiNA4_wa9D": {
-  "id": "AnimatedTriumphantMonkeyTwitchRPG-ChAhSNxiNA4_wa9D",
-  "lang": "en",
-  "title": "Set influencer on fire and threw her off xD",
-  "url": "https://www.twitch.tv/ohnepixel/clip/AnimatedTriumphantMonkeyTwitchRPG-ChAhSNxiNA4_wa9D",
-  "created_at": "2026-11-28T15:59:06Z",
-  "streamer": "ohnePixel",
-  "streamer_id": "43683025",
-  "tier": "gros",
-  "viewers": 71532,
-  "views": 271,
-  "duration": 60,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11d5e0d4-7090-4ac0-8bb4-8e69500c3ccd/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1576281870574817341",
-  "proposed_at": "2026-11-28T17:01:16Z",
-  "rendered": [
-   "en"
-  ],
-  "flash_fait_en": true
- },
  "FaithfulRefinedAnteaterCurseLit-mlE3hLPIconBXi6n": {
   "id": "FaithfulRefinedAnteaterCurseLit-mlE3hLPIconBXi6n",
   "lang": "en",
@@ -10472,5 +10448,26 @@
   "message_id": "1579875584886968411",
   "proposed_at": "2026-12-08T15:01:23Z",
   "auto_ecarte": "pas du gameplay GTA (Le clip montre une vidéo de réaction face caméra à un contenu sexuel explicite (scènes intimes/nues dans un jeu de type GTA), avec du contenu érotique et un titre 18+ à connotation sexuelle. Pas de gameplay réel, rien de drôle ou d'intéressant au sens de l'action, et le contenu n'est pas adapté à une page grand public.)"
+ },
+ "CreativeWealthyWasabiWoofer-UPJU86e28XhBzIPD": {
+  "id": "CreativeWealthyWasabiWoofer-UPJU86e28XhBzIPD",
+  "lang": "en",
+  "title": "gvjh",
+  "url": "https://www.twitch.tv/kalei/clip/CreativeWealthyWasabiWoofer-UPJU86e28XhBzIPD",
+  "created_at": "2026-12-08T10:45:39Z",
+  "streamer": "Kalei",
+  "streamer_id": "69588825",
+  "tier": "moyen",
+  "viewers": 1330,
+  "views": 167,
+  "duration": 29.9,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ee50df24-a9d5-491d-99ba-84c7cd29379c/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1579890637103431791",
+  "proposed_at": "2026-12-08T16:01:12Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Gameplay GTA avec un personnage féminin en tenue légère (crop top, short) qui marche en ville, passe un appel avec Jason puis le raccroche. Pas de nudité explicite, pas de contenu sexuel. Il se passe peu d'action marquante, le clip est banal et son sens dépend du contexte oral inaudible.)"
  }
 }
