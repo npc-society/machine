@@ -827,29 +827,6 @@
   "compil": true,
   "compil_fait_en": true
  },
- "SwissBrainyMagePraiseIt--wagbmYxyKsU1_2S": {
-  "id": "SwissBrainyMagePraiseIt--wagbmYxyKsU1_2S",
-  "lang": "en",
-  "title": "oh god karma",
-  "url": "https://www.twitch.tv/saber2080/clip/SwissBrainyMagePraiseIt--wagbmYxyKsU1_2S",
-  "created_at": "2026-11-29T14:45:07Z",
-  "streamer": "saber2080",
-  "streamer_id": "746793142",
-  "tier": "petit",
-  "viewers": 46,
-  "views": 101,
-  "duration": 16.6,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/201fb598-da10-4e7b-90fc-704339d9204a/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1576614057153269814",
-  "proposed_at": "2026-11-29T15:01:12Z",
-  "rendered": [
-   "en"
-  ]
- },
  "DreamyResoluteGorillaRedCoat-TH28WEfI4l3FLM5C": {
   "id": "DreamyResoluteGorillaRedCoat-TH28WEfI4l3FLM5C",
   "lang": "en",
@@ -10556,5 +10533,26 @@
   "message_id": "1580222854488920236",
   "proposed_at": "2026-12-09T14:01:17Z",
   "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le clip montre un personnage féminin dans GTA jouant avec des chiens sur une plage (caresses, interaction 'PET', un chien qui suit, un jet-ski en arrière-plan). Pas de nudité ni de contenu sensible. L'action est douce et peu mouvementée ; le seul élément comique est un chien qui court et des interactions animalières répétitives, sans chaos réel. Sans son clair, l'intérêt reste limité.)"
+ },
+ "ShortImpossibleWolverineKeyboardCat-en7eFJbCWLmm6DiJ": {
+  "id": "ShortImpossibleWolverineKeyboardCat-en7eFJbCWLmm6DiJ",
+  "lang": "en",
+  "title": "It is worth it?",
+  "url": "https://www.twitch.tv/cohhcarnage/clip/ShortImpossibleWolverineKeyboardCat-en7eFJbCWLmm6DiJ",
+  "created_at": "2026-12-09T14:05:27Z",
+  "streamer": "CohhCarnage",
+  "streamer_id": "26610234",
+  "tier": "gros",
+  "viewers": 17400,
+  "views": 279,
+  "duration": 60,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/05bb6452-abf4-4873-9dc4-2311c54e7c91/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1580237951210881057",
+  "proposed_at": "2026-12-09T15:01:19Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Gameplay GTA visible : un personnage à vélo percute et se bat avec des passants, des policiers apparaissent, et un locale sort une réplique absurde sur l'amnésie. Image 6 : une personne torse nu au second plan, nudité légère et non explicite. Le clip est correct, sans chaos majeur ni réaction forte, mais il a une dose d'absurde.)"
  }
 }
