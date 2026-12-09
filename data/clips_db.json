@@ -940,28 +940,6 @@
   "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Gameplay GTA en jeu : un personnage se fait faire une cascade ou une tentative de saut spectaculaire devant une scène de festival, avec des explosions et des réactions de foule. Le son est peu clair, mais l'action visible est absurde et amusante, sans contenu problématique.)",
   "flash_fait_fr": true
  },
- "CrazyAdventurousGrouseBibleThump-OozYPdgpqtNDGgsa": {
-  "id": "CrazyAdventurousGrouseBibleThump-OozYPdgpqtNDGgsa",
-  "lang": "en",
-  "title": "BRO WAS EATING GOOD IN GTA 6 🍽️",
-  "url": "https://www.twitch.tv/tminnzy/clip/CrazyAdventurousGrouseBibleThump-OozYPdgpqtNDGgsa",
-  "created_at": "2026-11-29T21:55:13Z",
-  "streamer": "Tminnzy",
-  "streamer_id": "136192832",
-  "tier": "gros",
-  "viewers": 3474,
-  "views": 30228,
-  "duration": 30,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ec7aedcc-aee8-41a7-94bc-13ffe49b982b/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1576734898335645888",
-  "proposed_at": "2026-11-29T23:01:19Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Le clip montre un contenu sexuel explicite (image 3 : scène de sexe en cours, avec nudité) et des personnages en lingerie/nus dans une scène de jeu. Ce n'est pas adapté à une publication sur TikTok/Instagram, donc safe est false. Le clip reste un moment de réaction drôle du streamer face à la scène, mais le contenu sexuel le rend impropre à la diffusion.)",
-  "flash_fait_en": true
- },
  "MuddyHonorableStrawberryKeepo-NObjDCM7cyvb0cGu": {
   "id": "MuddyHonorableStrawberryKeepo-NObjDCM7cyvb0cGu",
   "lang": "en",
@@ -10539,5 +10517,26 @@
   "message_id": "1580313497932275906",
   "proposed_at": "2026-12-09T20:01:14Z",
   "compil": true
+ },
+ "ColorfulShakingWallabyResidentSleeper-j1u0JMXIVDC3L1Bj": {
+  "id": "ColorfulShakingWallabyResidentSleeper-j1u0JMXIVDC3L1Bj",
+  "lang": "en",
+  "title": "!giveaway | \"cosy\" gamer attempts to be good at GTA (sadly not clickbait)",
+  "url": "https://www.twitch.tv/lossayyy/clip/ColorfulShakingWallabyResidentSleeper-j1u0JMXIVDC3L1Bj",
+  "created_at": "2026-12-09T16:47:27Z",
+  "streamer": "lossayyy",
+  "streamer_id": "184660882",
+  "tier": "petit",
+  "viewers": 272,
+  "views": 27,
+  "duration": 30,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b1d71d6f-1037-452f-9ec8-526f26045231/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1580343642919280802",
+  "proposed_at": "2026-12-09T22:01:12Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Le streamer conduit un pick-up Vapid dans GTA sur une autoroute, slalome entre les cônes de chantier, roule sur une moto et frôle des voitures ; on voit surtout une conduite maladroite avec une webcam réactive, sans gros chaos mais avec une petite touche d'absurde.)"
  }
 }
