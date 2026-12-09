@@ -1,10 +1,5 @@
 [
  {
-  "quand": "2026-11-18T21:37:19Z",
-  "où": "describe",
-  "erreur": "min() iterable argument is empty"
- },
- {
   "quand": "2026-11-18T21:39:24Z",
   "où": "describe",
   "erreur": "min() iterable argument is empty"
@@ -48,5 +43,10 @@
   "quand": "2026-12-05T10:02:22Z",
   "où": "describe",
   "erreur": "int() argument must be a string, a bytes-like object or a real number, not 'NoneType'"
+ },
+ {
+  "quand": "2026-12-09T23:03:14Z",
+  "où": "describe",
+  "erreur": "pas de JSON dans la réponse : \"Je ne peux pas analyser ce clip tel quel : les images montrent une personne en maillot de bain dans le jeu, et le contexte (titre, propos entendus non identifiables) ne permet pas de savoir si c'est u\""
  }
 ]
