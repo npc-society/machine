@@ -827,27 +827,6 @@
   "compil": true,
   "compil_fait_en": true
  },
- "SilkyWrongRatSaltBae-H_5yv05SMDQTxryj": {
-  "id": "SilkyWrongRatSaltBae-H_5yv05SMDQTxryj",
-  "lang": "en",
-  "title": "Easy Fast Money Bag Glitch / Small Ammount To Test Glitch",
-  "url": "https://www.twitch.tv/everybodyh8zlee/clip/SilkyWrongRatSaltBae-H_5yv05SMDQTxryj",
-  "created_at": "2026-11-29T10:56:03Z",
-  "streamer": "everybodyh8zlee",
-  "streamer_id": "988545938",
-  "tier": "petit",
-  "viewers": 86,
-  "views": 208,
-  "duration": 48,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8c37758e-3daf-4ed1-802e-214aef5f2b0b/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "fail",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1576568755725795452",
-  "proposed_at": "2026-11-29T12:01:12Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Gameplay GTA visible : un personnage fouille le sol, ramasse un sac et ouvre son inventaire, avec un HUD d'argent. Le clip tourne autour d'un glitch de sac d'argent visiblement sans effet spectaculaire, peu d'action et aucun contexte clair dans les images, donc plutôt banal.)"
- },
  "SwissBrainyMagePraiseIt--wagbmYxyKsU1_2S": {
   "id": "SwissBrainyMagePraiseIt--wagbmYxyKsU1_2S",
   "lang": "en",
@@ -10535,5 +10514,26 @@
   "message_id": "1580162459451527169",
   "proposed_at": "2026-12-09T10:01:18Z",
   "auto_ecarte": "pas du gameplay GTA (Le streamer est face caméra dans un décor de chambre avec sapin de Noël, en tenue orange type Velma (Scooby-Doo), sans aucun gameplay de GTA visible. Il n'y a pas de nudité, mais une tenue moulante avec décolleté marqué : rien d'explicite. Aucune action notable, juste une discussion face caméra avec quelques gestes et sourires, sans contexte audio clair.)"
+ },
+ "InnocentMushyYogurtFailFish-vJq0R-dqkmIaH8vY": {
+  "id": "InnocentMushyYogurtFailFish-vJq0R-dqkmIaH8vY",
+  "lang": "en",
+  "title": "CROAKED",
+  "url": "https://www.twitch.tv/vinesauce/clip/InnocentMushyYogurtFailFish-vJq0R-dqkmIaH8vY",
+  "created_at": "2026-12-09T06:25:13Z",
+  "streamer": "Vinesauce",
+  "streamer_id": "25725272",
+  "tier": "gros",
+  "viewers": 8178,
+  "views": 165,
+  "duration": 30,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/6ff6dbc5-74db-4829-bc78-bba4d3e5e6f0/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1580177530034327643",
+  "proposed_at": "2026-12-09T11:01:10Z",
+  "auto_ecarte": "pas du gameplay GTA (Les images montrent surtout des plans d'un personnage rampant lentement dans des environnements sombres, avec des sous-titres de dialogue (« Find more flies to eat », « I was once like you... ») et une incrustation webcam du streamer. Ce n'est pas clairement du gameplay GTA identifiable, l'action est peu lisible et le clip repose sur une ambiance étrange plutôt que sur un moment marquant. Aucun contenu problématique.)"
  }
 }
