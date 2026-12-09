@@ -827,27 +827,6 @@
   "compil": true,
   "compil_fait_en": true
  },
- "DreamyResoluteGorillaRedCoat-TH28WEfI4l3FLM5C": {
-  "id": "DreamyResoluteGorillaRedCoat-TH28WEfI4l3FLM5C",
-  "lang": "en",
-  "title": "thats why women dont feel safe lol",
-  "url": "https://www.twitch.tv/nickeh30/clip/DreamyResoluteGorillaRedCoat-TH28WEfI4l3FLM5C",
-  "created_at": "2026-11-29T15:07:40Z",
-  "streamer": "NickEh30",
-  "streamer_id": "44424631",
-  "tier": "gros",
-  "viewers": 15162,
-  "views": 160,
-  "duration": 30,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a16bc4af-f774-4495-ae78-4207dc2dca93/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1576659347096862882",
-  "proposed_at": "2026-11-29T18:01:13Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le streamer, avec une hache et une bouteille d'oxygène sur le dos, accompagné de deux personnages, traverse une forêt puis se retrouve dans une situation de poursuite. Une femme se fait rattraper et tomber au sol, puis le streamer réagit avec des 'oh my god' et rit. Action lisible et réaction forte, mais le contexte exact reste un peu flou sans le son.)"
- },
  "ShakingLovelyNoodlePicoMause-hYhBLsxQVpCTLJ89": {
   "id": "ShakingLovelyNoodlePicoMause-hYhBLsxQVpCTLJ89",
   "lang": "en",
@@ -10554,5 +10533,26 @@
   "message_id": "1580237951210881057",
   "proposed_at": "2026-12-09T15:01:19Z",
   "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Gameplay GTA visible : un personnage à vélo percute et se bat avec des passants, des policiers apparaissent, et un locale sort une réplique absurde sur l'amnésie. Image 6 : une personne torse nu au second plan, nudité légère et non explicite. Le clip est correct, sans chaos majeur ni réaction forte, mais il a une dose d'absurde.)"
+ },
+ "TangentialGiftedCurlewMcaT-lA3ElC1A9yDuKxWk": {
+  "id": "TangentialGiftedCurlewMcaT-lA3ElC1A9yDuKxWk",
+  "lang": "en",
+  "title": "timeout lol",
+  "url": "https://www.twitch.tv/bebahan/clip/TangentialGiftedCurlewMcaT-lA3ElC1A9yDuKxWk",
+  "created_at": "2026-12-09T12:21:48Z",
+  "streamer": "Bebahan",
+  "streamer_id": "415447735",
+  "tier": "moyen",
+  "viewers": 1607,
+  "views": 153,
+  "duration": 21.3,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a582d304-f7e0-40a9-8f4b-b28b7b2e74d7/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1580253037124128770",
+  "proposed_at": "2026-12-09T16:01:15Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le clip montre un passage de jeu GTA 6 avec des personnages entièrement nus et du contenu sexuel explicite (images 2 à 5), ce qui le rend non publiable. Une réaction face caméra dans l'incrustation et un écran de menu complètent la séquence. Peu d'action lisible et aucun contexte clair dans la piste audio, d'où un score modeste.)"
  }
 }
