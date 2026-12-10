@@ -919,27 +919,6 @@
   "flash_fait_es": true,
   "compil_fait_es": true
  },
- "ColdNurturingYamRuleFive-_-1eHNQYflvpmskA": {
-  "id": "ColdNurturingYamRuleFive-_-1eHNQYflvpmskA",
-  "lang": "en",
-  "title": "do cops get mad at the cops? lol",
-  "url": "https://www.twitch.tv/sophieechanel/clip/ColdNurturingYamRuleFive-_-1eHNQYflvpmskA",
-  "created_at": "2026-11-30T04:05:27Z",
-  "streamer": "SophieeChanel",
-  "streamer_id": "763103799",
-  "tier": "petit",
-  "viewers": 13,
-  "views": 25,
-  "duration": 18.1,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ddda3b49-e585-41ad-babe-46b521449102/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "course",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1576855682756517959",
-  "proposed_at": "2026-11-30T07:01:16Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le clip montre un streamer qui conduit une voiture de police dans GTA sur une route au coucher du soleil, sans événement marquant ni chaos. Le commentaire audio est très peu audible (« that play this », « cop in real », « that would be »), donc le sujet 'les flics en colère contre les flics' ne ressort pas des images. Peu d'action, contenu banal sans contexte clair.)"
- },
  "ZanyApatheticOcelotNerfRedBlaster-xqPOzZp5WsSCSeuw": {
   "id": "ZanyApatheticOcelotNerfRedBlaster-xqPOzZp5WsSCSeuw",
   "lang": "fr",
@@ -10369,5 +10348,26 @@
   "channel": "1572689984186753136",
   "message_id": "1580434308181524531",
   "proposed_at": "2026-12-10T04:01:11Z"
+ },
+ "TenaciousBumblingCrabsGrammarKing-DP4IdDNei-WKM4Mb": {
+  "id": "TenaciousBumblingCrabsGrammarKing-DP4IdDNei-WKM4Mb",
+  "lang": "en",
+  "title": "Bro got sliced up!",
+  "url": "https://www.twitch.tv/bastila/clip/TenaciousBumblingCrabsGrammarKing-DP4IdDNei-WKM4Mb",
+  "created_at": "2026-12-09T23:15:20Z",
+  "streamer": "Bastila",
+  "streamer_id": "425693294",
+  "tier": "petit",
+  "viewers": 212,
+  "views": 33,
+  "duration": 30,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f51acbac-db87-486c-a3f2-10080de8ed06/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1580449329322262719",
+  "proposed_at": "2026-12-10T05:01:13Z",
+  "auto_ecarte": "pas du gameplay GTA (Le streamer réagit face caméra à une vidéo de gameplay GTA 6 (scènes de bateau, personnage découpé/blessé, dialogues de jeu sous-titrés). Il s'agit surtout de la réaction, pas du jeu joué en direct ; l'action visible est réelle mais le clip reste peu lisible sans le son.)"
  }
 }
