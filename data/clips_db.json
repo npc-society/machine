@@ -9583,7 +9583,8 @@
   "channel": "1572689952393666580",
   "message_id": "1580313444358291578",
   "proposed_at": "2026-12-09T20:01:14Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le clip montre du gameplay GTA, mais plusieurs images contiennent de la nudité explicite (personnages nus sur un ponton et dans le bateau) : contenu inadapté à une publication. Il ne se passe pas grand-chose d'autre que la navigation en bateau, et la discussion est incompréhensible sans le son.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le clip montre du gameplay GTA, mais plusieurs images contiennent de la nudité explicite (personnages nus sur un ponton et dans le bateau) : contenu inadapté à une publication. Il ne se passe pas grand-chose d'autre que la navigation en bateau, et la discussion est incompréhensible sans le son.)",
+  "flash_fait_fr": true
  },
  "FancyFurryDonutCoolStoryBro-X9u5PRo768eA7qwF": {
   "id": "FancyFurryDonutCoolStoryBro-X9u5PRo768eA7qwF",
@@ -9776,7 +9777,8 @@
   "status": "propose",
   "channel": "1572689984186753136",
   "message_id": "1580404027613773855",
-  "proposed_at": "2026-12-10T02:01:11Z"
+  "proposed_at": "2026-12-10T02:01:11Z",
+  "flash_fait_en": true
  },
  "SincereCorrectArtichokeGingerPower-4jb380PYj-K6V1em": {
   "id": "SincereCorrectArtichokeGingerPower-4jb380PYj-K6V1em",
@@ -9882,7 +9884,8 @@
   "channel": "1572689952393666580",
   "message_id": "1580434230972911657",
   "proposed_at": "2026-12-10T04:01:11Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Gameplay GTA nocturne : un personnage à moto roule sur une route avec une voiture, puis un passage en rouge indique une mort (écran « MORT », « QUOI ? »). Action courte et peu lisible sans le son, la réaction du streamer fait l'essentiel de l'intérêt.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Gameplay GTA nocturne : un personnage à moto roule sur une route avec une voiture, puis un passage en rouge indique une mort (écran « MORT », « QUOI ? »). Action courte et peu lisible sans le son, la réaction du streamer fait l'essentiel de l'intérêt.)",
+  "flash_fait_fr": true
  },
  "CrepuscularTriangularCockroachYouDontSay-kC-yiemCsxjYfqd0": {
   "id": "CrepuscularTriangularCockroachYouDontSay-kC-yiemCsxjYfqd0",
@@ -9986,7 +9989,8 @@
   "channel": "1572689984186753136",
   "message_id": "1580464430230012061",
   "proposed_at": "2026-12-10T06:01:17Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Ludwig plays GTA with a silly chaos challenge: jumping into a pool, climbing a gate and reaching a phone. Some frames show a character in revealing clothing or shirtless, so nudity-adjacent imagery is flagged, but it's in-game and not explicit.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Ludwig plays GTA with a silly chaos challenge: jumping into a pool, climbing a gate and reaching a phone. Some frames show a character in revealing clothing or shirtless, so nudity-adjacent imagery is flagged, but it's in-game and not explicit.)",
+  "flash_fait_en": true
  },
  "ScaryCarefulMangoPlanking-QcTQFzl4OobDcXy5": {
   "id": "ScaryCarefulMangoPlanking-QcTQFzl4OobDcXy5",
@@ -10112,7 +10116,8 @@
   "channel": "1572689984186753136",
   "message_id": "1580494626337587285",
   "proposed_at": "2026-12-10T08:01:16Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le streamer conduit une voiture dans GTA et consulte son téléphone pour montrer des photos, pendant que le chat le taquine sur le fait de regarder son téléphone au volant. La séquence est surtout une discussion avec le chat, avec un petit moment de conduite chaotique (une voiture rouge qui dérape et percute un véhicule sur une route de chantier) à la fin. Peu d'action claire sans le son.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le streamer conduit une voiture dans GTA et consulte son téléphone pour montrer des photos, pendant que le chat le taquine sur le fait de regarder son téléphone au volant. La séquence est surtout une discussion avec le chat, avec un petit moment de conduite chaotique (une voiture rouge qui dérape et percute un véhicule sur une route de chantier) à la fin. Peu d'action claire sans le son.)",
+  "flash_fait_en": true
  },
  "RelentlessOpenPancakeMoreCowbell-rO3vwbFk7v2IkP5x": {
   "id": "RelentlessOpenPancakeMoreCowbell-rO3vwbFk7v2IkP5x",
@@ -10343,6 +10348,7 @@
   "channel": "1572689952393666580",
   "message_id": "1580615442316267561",
   "proposed_at": "2026-12-10T16:01:21Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Conduite de voiture en ville la nuit dans GTA, sans action marquante : le joueur roule, passe des feux et croise des motards. Un overlay publicitaire Amundi apparaît et une mission est évoquée, mais rien de drôle ou de spectaculaire ne se produit. Le contexte est peu compréhensible sans le son.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Conduite de voiture en ville la nuit dans GTA, sans action marquante : le joueur roule, passe des feux et croise des motards. Un overlay publicitaire Amundi apparaît et une mission est évoquée, mais rien de drôle ou de spectaculaire ne se produit. Le contexte est peu compréhensible sans le son.)",
+  "flash_fait_fr": true
  }
 }
