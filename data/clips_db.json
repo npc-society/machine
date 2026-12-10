@@ -10368,5 +10368,26 @@
   "message_id": "1580539936195739649",
   "proposed_at": "2026-12-10T11:01:18Z",
   "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le clip montre un personnage de GTA qui marche de nuit dans un quartier residentiel, fouille une voiture puis tente de s'y introduire, avec une streameuse en incrustation qui reagit. Il ne se passe pas grand-chose d'interessant : pas de chaos ni d'exploit net, et le contexte audio (« rien de clair ») rend la blague difficile a saisir.)"
+ },
+ "StormyInspiringTrufflePartyTime-RPcD8UA5VkVkD8ca": {
+  "id": "StormyInspiringTrufflePartyTime-RPcD8UA5VkVkD8ca",
+  "lang": "en",
+  "title": "french person",
+  "url": "https://www.twitch.tv/squeex/clip/StormyInspiringTrufflePartyTime-RPcD8UA5VkVkD8ca",
+  "created_at": "2026-12-10T08:28:18Z",
+  "streamer": "Squeex",
+  "streamer_id": "35958947",
+  "tier": "gros",
+  "viewers": 11665,
+  "views": 167,
+  "duration": 60,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/bbcefecb-b547-446a-b549-79bc394bbffe/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1580570128834367519",
+  "proposed_at": "2026-12-10T13:01:18Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le clip montre du gameplay GTA (carte, puis un personnage dans une rue, puis une voiture), mais l'action reste banale et le sujet n'est pas clair sans le son : Squeex parle de cibler un Français sur la carte, de la faune et du fait de descendre vers un lieu, sans événement fort visible.)"
  }
 }
