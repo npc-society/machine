@@ -9124,7 +9124,8 @@
   "channel": "1572694526538022942",
   "message_id": "1579966255115403496",
   "proposed_at": "2026-12-08T21:01:24Z",
-  "compil": true
+  "compil": true,
+  "flash_fait_es": true
  },
  "GeniusTardyLardNotATK-qn2nKUNiruFVp9yX": {
   "id": "GeniusTardyLardNotATK-qn2nKUNiruFVp9yX",
@@ -9525,7 +9526,8 @@
   "channel": "1572689984186753136",
   "message_id": "1580102061477859401",
   "proposed_at": "2026-12-09T06:01:14Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Gameplay GTA clairement visible : un joueur fuit la police en voiture rouge sur des voies ferrées, puis la voiture finit dans l'eau après être passée sous un pont levant/une structure et tomber d'une passerelle en bois. Action absurde et spectaculaire, sans contenu problématique.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Gameplay GTA clairement visible : un joueur fuit la police en voiture rouge sur des voies ferrées, puis la voiture finit dans l'eau après être passée sous un pont levant/une structure et tomber d'une passerelle en bois. Action absurde et spectaculaire, sans contenu problématique.)",
+  "flash_fait_en": true
  },
  "IronicTrappedButterCmonBruh-wfbd1mVwGVzGd_yX": {
   "id": "IronicTrappedButterCmonBruh-wfbd1mVwGVzGd_yX",
@@ -9629,7 +9631,8 @@
   "channel": "1572694526538022942",
   "message_id": "1580117179762737263",
   "proposed_at": "2026-12-09T07:01:13Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le streamer conduit un pick-up rouge dans GTA sur une route en fin de journée, avec une webcam en incrustation. Il y a une conversation en espagnol (sous-titres « Y una chamarrita », « que Mira como », « traigo un lado », « clip en eso ») mais rien de clair ni de chaotique : pas d'accident marquant ni de réaction forte, juste une conduite tranquille avec quelques voitures croisées. Le contenu reste banal sans contexte.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le streamer conduit un pick-up rouge dans GTA sur une route en fin de journée, avec une webcam en incrustation. Il y a une conversation en espagnol (sous-titres « Y una chamarrita », « que Mira como », « traigo un lado », « clip en eso ») mais rien de clair ni de chaotique : pas d'accident marquant ni de réaction forte, juste une conduite tranquille avec quelques voitures croisées. Le contenu reste banal sans contexte.)",
+  "flash_fait_es": true
  },
  "PeppyRacyMeerkatLitty-TJ_p4MkoT7_LORc3": {
   "id": "PeppyRacyMeerkatLitty-TJ_p4MkoT7_LORc3",
@@ -10053,7 +10056,8 @@
   "channel": "1572689984186753136",
   "message_id": "1580313497932275906",
   "proposed_at": "2026-12-09T20:01:14Z",
-  "compil": true
+  "compil": true,
+  "flash_fait_en": true
  },
  "ColorfulShakingWallabyResidentSleeper-j1u0JMXIVDC3L1Bj": {
   "id": "ColorfulShakingWallabyResidentSleeper-j1u0JMXIVDC3L1Bj",
@@ -10264,7 +10268,8 @@
   "channel": "1572694526538022942",
   "message_id": "1580419166509203560",
   "proposed_at": "2026-12-10T03:01:14Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Gameplay de GTA en mode libre sin misiones : el streamer conduce un coche tuneado por la ciudad de noche, hay una conversación con el chat y un momento en que el coche termina volcado junto a un poste. Poca acción intensa, pero el accidente final y la charla del chat dan algo de gracia.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Gameplay de GTA en mode libre sin misiones : el streamer conduce un coche tuneado por la ciudad de noche, hay una conversación con el chat y un momento en que el coche termina volcado junto a un poste. Poca acción intensa, pero el accidente final y la charla del chat dan algo de gracia.)",
+  "flash_fait_es": true
  },
  "NaiveSuperMangetout4Head-p3i7fxE1u0izQQMD": {
   "id": "NaiveSuperMangetout4Head-p3i7fxE1u0izQQMD",
@@ -10451,6 +10456,7 @@
   "channel": "1572689984186753136",
   "message_id": "1580464489239674893",
   "proposed_at": "2026-12-10T06:01:17Z",
-  "compil": true
+  "compil": true,
+  "flash_fait_en": true
  }
 }
