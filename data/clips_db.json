@@ -963,27 +963,6 @@
   "proposed_at": "2026-12-01T13:01:17Z",
   "auto_ecarte": "nudité repérée, pas de facecam pour la version censurée (Gameplay GTA reconnaissable (couloir d'avion, personnages en combat, interaction au couteau, sortie de secours ouverte, plan final d'un avion Linair). Chaos visible et action claire, mais la séquence montre un personnage en sous-vêtements et une scène de violence/mise à mort assez graphique au couteau, ce qui rend le clip non safe pour une publication grand public. Le titre « ouu » et l'absence de propos clairs n'apportent pas de contexte. Score modéré.)"
  },
- "SmellyCoweringChoughCmonBruh-9M0YWjkoDMsAiFCF": {
-  "id": "SmellyCoweringChoughCmonBruh-9M0YWjkoDMsAiFCF",
-  "lang": "en",
-  "title": "Tf",
-  "url": "https://www.twitch.tv/darealboeshi/clip/SmellyCoweringChoughCmonBruh-9M0YWjkoDMsAiFCF",
-  "created_at": "2026-12-01T10:01:07Z",
-  "streamer": "darealboeshi",
-  "streamer_id": "643590557",
-  "tier": "petit",
-  "viewers": 138,
-  "views": 25,
-  "duration": 55,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/af1dad71-6148-46ea-b6ed-ea4bc8c68b10/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1577338835480739921",
-  "proposed_at": "2026-12-01T15:01:17Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le streamer joue à GTA en plongée sous-marine : il se fait attaquer par un requin, la panique monte, puis il réussit à s'en sortir avant de revenir à la carte. Les réactions verbales (« Oh shit, holy shit! ») et la tension de la scène font un clip correct, drôle par la panique, sans contenu problématique.)"
- },
  "EsteemedSolidShallotWTRuck-GDvzgs-S8UKJYe2C": {
   "id": "EsteemedSolidShallotWTRuck-GDvzgs-S8UKJYe2C",
   "lang": "en",
@@ -10114,5 +10093,28 @@
   "message_id": "1580872126813184022",
   "proposed_at": "2026-12-11T09:01:18Z",
   "auto_ecarte": "pas du gameplay GTA (Face-camera talk with a headset and decorated room, no visible GTA gameplay, nothing happening beyond a streamer speaking; the only clear subtitles are 'I'm not violent', 'I'm very peaceful', 'the law because', 'from the police', 'So otherwise I' - too little action or context to be funny or interesting on its own.)"
+ },
+ "PopularSpeedySeahorseTBTacoRight-UN6fwVnXceae4-hR": {
+  "id": "PopularSpeedySeahorseTBTacoRight-UN6fwVnXceae4-hR",
+  "lang": "en",
+  "title": "T BONE AFTERMATH",
+  "url": "https://www.twitch.tv/maccdannyyy/clip/PopularSpeedySeahorseTBTacoRight-UN6fwVnXceae4-hR",
+  "created_at": "2026-12-11T05:48:05Z",
+  "streamer": "maccdannyyy",
+  "streamer_id": "237157576",
+  "tier": "petit",
+  "viewers": 129,
+  "views": 25,
+  "duration": 30,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f0637d04-fecc-47af-b403-272a26ef7bcb/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1580887223010594868",
+  "proposed_at": "2026-12-11T10:01:19Z",
+  "rendered": [
+   "en"
+  ]
  }
 }
