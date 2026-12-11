@@ -942,27 +942,6 @@
   "flash_fait_en": true,
   "compil_fait_en": true
  },
- "WildPleasantMonkeyWutFace-K4Y2fj_RIAScCcpe": {
-  "id": "WildPleasantMonkeyWutFace-K4Y2fj_RIAScCcpe",
-  "lang": "en",
-  "title": "ouu",
-  "url": "https://www.twitch.tv/rokkstartoni/clip/WildPleasantMonkeyWutFace-K4Y2fj_RIAScCcpe",
-  "created_at": "2026-12-01T10:52:58Z",
-  "streamer": "Rokkstartoni",
-  "streamer_id": "865715769",
-  "tier": "petit",
-  "viewers": 5,
-  "views": 26,
-  "duration": 30,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/fb386177-f902-4a4e-bb12-50f025832370/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1577308664190996598",
-  "proposed_at": "2026-12-01T13:01:17Z",
-  "auto_ecarte": "nudité repérée, pas de facecam pour la version censurée (Gameplay GTA reconnaissable (couloir d'avion, personnages en combat, interaction au couteau, sortie de secours ouverte, plan final d'un avion Linair). Chaos visible et action claire, mais la séquence montre un personnage en sous-vêtements et une scène de violence/mise à mort assez graphique au couteau, ce qui rend le clip non safe pour une publication grand public. Le titre « ouu » et l'absence de propos clairs n'apportent pas de contexte. Score modéré.)"
- },
  "EsteemedSolidShallotWTRuck-GDvzgs-S8UKJYe2C": {
   "id": "EsteemedSolidShallotWTRuck-GDvzgs-S8UKJYe2C",
   "lang": "en",
@@ -10116,5 +10095,26 @@
   "rendered": [
    "en"
   ]
+ },
+ "SuspiciousDarlingRaccoonStrawBeary--_H4wKoEAEI-Uq6J": {
+  "id": "SuspiciousDarlingRaccoonStrawBeary--_H4wKoEAEI-Uq6J",
+  "lang": "en",
+  "title": "🦎 THE SCOPIDEX IS LIVE | Catch Aussie critter cards in chat: !catch !dex !battle !trade",
+  "url": "https://www.twitch.tv/scopic_tv/clip/SuspiciousDarlingRaccoonStrawBeary--_H4wKoEAEI-Uq6J",
+  "created_at": "2026-12-11T07:19:09Z",
+  "streamer": "scopic_tv",
+  "streamer_id": "125870328",
+  "tier": "petit",
+  "viewers": 8,
+  "views": 53,
+  "duration": 30,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/233b831d-79ba-45b6-8390-3e4ad2abeea6/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1580902313844023368",
+  "proposed_at": "2026-12-11T11:01:15Z",
+  "auto_ecarte": "pas du gameplay GTA (Le clip montre surtout un joueur qui conduit une voiture de nuit sur une autoroute dans ce qui semble être GTA, avec une caméra face au streamer qui discute en chat. Il n'y a pas d'action marquante : pas de chaos, d'exploit ou de réaction forte, seulement une conduite tranquille, un petit accroc de dégâts moteur et des échanges de chat peu compréhensibles sans contexte.)"
  }
 }
