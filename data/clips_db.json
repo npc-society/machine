@@ -942,27 +942,6 @@
   "flash_fait_en": true,
   "compil_fait_en": true
  },
- "VibrantFurtiveToadMikeHogu-wOM0efOPbYAsADs-": {
-  "id": "VibrantFurtiveToadMikeHogu-wOM0efOPbYAsADs-",
-  "lang": "en",
-  "title": "hell nah✌🏾",
-  "url": "https://www.twitch.tv/rokkstartoni/clip/VibrantFurtiveToadMikeHogu-wOM0efOPbYAsADs-",
-  "created_at": "2026-12-01T08:18:46Z",
-  "streamer": "Rokkstartoni",
-  "streamer_id": "865715769",
-  "tier": "petit",
-  "viewers": 5,
-  "views": 28,
-  "duration": 22.6,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/eddd4d8c-25a2-4bf4-80a2-cc0144886216/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1577308648995168339",
-  "proposed_at": "2026-12-01T13:01:17Z",
-  "auto_ecarte": "nudité repérée, pas de facecam pour la version censurée (Le clip montre le jeu GTA en vue drone autour d'un immeuble, avec un personnage torse nu près d'une piscine et une salle de sport. On voit de la nudité masculine partielle (torse nu) dans les images 4, 5 et 6. Peu d'action claire : vol de caméra à travers l'immeuble, sans événement marquant ni réaction forte, et le titre et le commentaire audio sont incompréhensibles sans contexte.)"
- },
  "WildPleasantMonkeyWutFace-K4Y2fj_RIAScCcpe": {
   "id": "WildPleasantMonkeyWutFace-K4Y2fj_RIAScCcpe",
   "lang": "en",
@@ -10114,5 +10093,26 @@
   "message_id": "1580857012395184142",
   "proposed_at": "2026-12-11T08:01:13Z",
   "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le streamer est en train de jouer a GTA sur une moto, poursuivant ou croisant des voitures dans la ville. On voit une moto violette, des voitures qui roulent et un chat de viewers, mais l'action reste banale et la discussion en face camera est difficile a suivre sans le son clair. Interet modere.)"
+ },
+ "CrepuscularAwkwardWhaleSuperVinlin-Rz9izU8msSVrC5D8": {
+  "id": "CrepuscularAwkwardWhaleSuperVinlin-Rz9izU8msSVrC5D8",
+  "lang": "en",
+  "title": "I'm not violent. I'm very peaceful",
+  "url": "https://www.twitch.tv/annajay99/clip/CrepuscularAwkwardWhaleSuperVinlin-Rz9izU8msSVrC5D8",
+  "created_at": "2026-12-11T03:02:59Z",
+  "streamer": "annajay99",
+  "streamer_id": "1445967943",
+  "tier": "petit",
+  "viewers": 145,
+  "views": 28,
+  "duration": 17.9,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/98f62718-7ee2-4d13-8434-7fb27a681e0b/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1580872126813184022",
+  "proposed_at": "2026-12-11T09:01:18Z",
+  "auto_ecarte": "pas du gameplay GTA (Face-camera talk with a headset and decorated room, no visible GTA gameplay, nothing happening beyond a streamer speaking; the only clear subtitles are 'I'm not violent', 'I'm very peaceful', 'the law because', 'from the police', 'So otherwise I' - too little action or context to be funny or interesting on its own.)"
  }
 }
