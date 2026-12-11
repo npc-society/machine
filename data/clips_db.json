@@ -9142,7 +9142,8 @@
   "channel": "1572689984186753136",
   "message_id": "1580570128834367519",
   "proposed_at": "2026-12-10T13:01:18Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le clip montre du gameplay GTA (carte, puis un personnage dans une rue, puis une voiture), mais l'action reste banale et le sujet n'est pas clair sans le son : Squeex parle de cibler un Français sur la carte, de la faune et du fait de descendre vers un lieu, sans événement fort visible.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le clip montre du gameplay GTA (carte, puis un personnage dans une rue, puis une voiture), mais l'action reste banale et le sujet n'est pas clair sans le son : Squeex parle de cibler un Français sur la carte, de la faune et du fait de descendre vers un lieu, sans événement fort visible.)",
+  "flash_fait_en": true
  },
  "NimbleArbitraryMartenFrankerZ--2k_legFNe6fM4bg": {
   "id": "NimbleArbitraryMartenFrankerZ--2k_legFNe6fM4bg",
@@ -9480,7 +9481,8 @@
   "status": "propose",
   "channel": "1572689984186753136",
   "message_id": "1580736291509764280",
-  "proposed_at": "2026-12-11T00:01:30Z"
+  "proposed_at": "2026-12-11T00:01:30Z",
+  "flash_fait_en": true
  },
  "FuriousNaiveAntDAESuppy-MACy8RXQa2jzFmag": {
   "id": "FuriousNaiveAntDAESuppy-MACy8RXQa2jzFmag",
@@ -9605,7 +9607,8 @@
   "status": "propose",
   "channel": "1572689984186753136",
   "message_id": "1580751365985276048",
-  "proposed_at": "2026-12-11T01:01:14Z"
+  "proposed_at": "2026-12-11T01:01:14Z",
+  "flash_fait_en": true
  },
  "ThirstySecretiveGnatOSfrog-WoZojsg-WAcF_6wr": {
   "id": "ThirstySecretiveGnatOSfrog-WoZojsg-WAcF_6wr",
