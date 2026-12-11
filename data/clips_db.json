@@ -942,27 +942,6 @@
   "flash_fait_en": true,
   "compil_fait_en": true
  },
- "FunnyComfortableFoxTebowing-i1-y0femcj4iFUwi": {
-  "id": "FunnyComfortableFoxTebowing-i1-y0femcj4iFUwi",
-  "lang": "en",
-  "title": "lagging",
-  "url": "https://www.twitch.tv/xop0/clip/FunnyComfortableFoxTebowing-i1-y0femcj4iFUwi",
-  "created_at": "2026-12-01T20:15:46Z",
-  "streamer": "Xop0",
-  "streamer_id": "41665974",
-  "tier": "gros",
-  "viewers": 5944,
-  "views": 160,
-  "duration": 30,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/500c4c94-0e26-4131-92fc-01b24e771eb2/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1577429463275413659",
-  "proposed_at": "2026-12-01T21:01:20Z",
-  "auto_ecarte": "pas du gameplay GTA (Le clip ne montre presque aucun gameplay : l'écran de jeu est noir la majorité du temps, avec un habillage de chat Twitch (dons, messages de viewers comme « sound but no display? », « check the cable first », « try the other port »). Le streamer, face caméra, discute du problème de signal/câble ; aucune action GTA identifiable, rien d'incompréhensible au sens dangereux mais le clip est banal et sans sujet visible.)"
- },
  "SaltySleepyArugulaHotPokket-Lqltxkd1iZTAVJXP": {
   "id": "SaltySleepyArugulaHotPokket-Lqltxkd1iZTAVJXP",
   "lang": "en",
@@ -985,47 +964,6 @@
   "rendered": [
    "en"
   ]
- },
- "CrepuscularStrongGuanacoYouDontSay-Re4_yxaffc1G_cSM": {
-  "id": "CrepuscularStrongGuanacoYouDontSay-Re4_yxaffc1G_cSM",
-  "lang": "en",
-  "title": "wrong elevator",
-  "url": "https://www.twitch.tv/nickeh30/clip/CrepuscularStrongGuanacoYouDontSay-Re4_yxaffc1G_cSM",
-  "created_at": "2026-12-01T20:51:16Z",
-  "streamer": "NickEh30",
-  "streamer_id": "44424631",
-  "tier": "gros",
-  "viewers": 15162,
-  "views": 158,
-  "duration": 30,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/cc56661d-5b40-4839-ab39-9d0cf6249f61/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1577444569660919870",
-  "proposed_at": "2026-12-01T22:01:14Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le streamer, face caméra, réagit à une séquence de jeu GTA où son personnage prend le mauvais ascenseur, avec une scène comique (le personnage semble assommer une femme dans l'ascenseur) puis une sortie du bâtiment et une escalade d'un immeuble. Gameplay réel et réaction visible, mais l'action reste modérée.)"
- },
- "AnnoyingPeppyVampireEagleEye-Fur20qj1b29wYHvC": {
-  "id": "AnnoyingPeppyVampireEagleEye-Fur20qj1b29wYHvC",
-  "lang": "en",
-  "title": "alien relationship issues",
-  "url": "https://www.twitch.tv/dahlia/clip/AnnoyingPeppyVampireEagleEye-Fur20qj1b29wYHvC",
-  "created_at": "2026-12-01T20:04:58Z",
-  "streamer": "Dahlia",
-  "streamer_id": "160561400",
-  "tier": "moyen",
-  "viewers": 343,
-  "views": 163,
-  "duration": 30,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/017b1198-d1cb-4291-a6b7-b052efee71d7/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1577444585947398195",
-  "proposed_at": "2026-12-01T22:01:14Z"
  },
  "ChillyQuaintChowderChocolateRain-zsZRBbkTJJ2_lTfy": {
   "id": "ChillyQuaintChowderChocolateRain-zsZRBbkTJJ2_lTfy",
@@ -9966,5 +9904,26 @@
   "message_id": "1581038228293558314",
   "proposed_at": "2026-12-11T20:01:13Z",
   "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Le clip montre un joueur GTA qui percute une voiture, se retrouve avec un véhicule retourné, puis une interaction avec un PNJ. Il y a une réaction chat (« holy crash », « LO ») et un moment cocasse, mais pas de propos haineux ni de contenu sensible. Action correcte sans être exceptionnelle, et la phrase du titre n'est pas clairement audible.)"
+ },
+ "RepleteGentleBananaFUNgineer-bgaLuOp4GH_gvfOO": {
+  "id": "RepleteGentleBananaFUNgineer-bgaLuOp4GH_gvfOO",
+  "lang": "en",
+  "title": "IM A REAL GAMER",
+  "url": "https://www.twitch.tv/lossayyy/clip/RepleteGentleBananaFUNgineer-bgaLuOp4GH_gvfOO",
+  "created_at": "2026-12-11T15:33:39Z",
+  "streamer": "lossayyy",
+  "streamer_id": "184660882",
+  "tier": "petit",
+  "viewers": 272,
+  "views": 26,
+  "duration": 30,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8be6088e-2f01-4f2e-bf5d-a9d65baef34f/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1581053304056848536",
+  "proposed_at": "2026-12-11T21:01:12Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le jeu GTA est bien visible : le personnage traverse des couloirs d'hôpital, parle à des infirmiers et entre dans une chambre. Il n'y a pas d'action spectaculaire ni de chaos, et le contenu audio n'est pas clair, donc l'intérêt reste limité sans le contexte du streamer.)"
  }
 }
