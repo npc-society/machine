@@ -942,27 +942,6 @@
   "flash_fait_en": true,
   "compil_fait_en": true
  },
- "MushyHelplessCodMrDestructoid-pULx7jwAnsFllnTc": {
-  "id": "MushyHelplessCodMrDestructoid-pULx7jwAnsFllnTc",
-  "lang": "en",
-  "title": "Saved this for Sophie",
-  "url": "https://www.twitch.tv/cohhcarnage/clip/MushyHelplessCodMrDestructoid-pULx7jwAnsFllnTc",
-  "created_at": "2026-12-01T02:01:37Z",
-  "streamer": "CohhCarnage",
-  "streamer_id": "26610234",
-  "tier": "gros",
-  "viewers": 17400,
-  "views": 159,
-  "duration": 19.5,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ab1145b9-5ea6-420f-8f21-bdde0da4c3fa/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1577172718548156419",
-  "proposed_at": "2026-12-01T04:01:11Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le streamer est dans GTA 6 et s'en prend visiblement à un chien dans une rue résidentielle, avec des cris 'Stop it' et une course-poursuite en ville. Ton comique et chaotique, mais peu de contexte audio clair (les sous-titres sont fragmentés), donc l'intérêt tient surtout à l'action visuelle.)"
- },
  "TalentedSaltyLorisM4xHeh-rHetXZQex8peHkr4": {
   "id": "TalentedSaltyLorisM4xHeh-rHetXZQex8peHkr4",
   "lang": "en",
@@ -10180,5 +10159,26 @@
   "message_id": "1580766432872890459",
   "proposed_at": "2026-12-11T02:01:10Z",
   "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le clip montre un personnage dans une rue nocturne de GTA qui s'approche de groupes de PNJ, puis un menu d'armes (pistole, mains nues). Les sous-titres sont trop flous pour comprendre le sujet de la conversation, et l'action reste modeste (approche, discussion, menu), sans chaos ni exploit clairement visible.)"
+ },
+ "ImportantMildCardVoteYea-S_yoxARelhV_nCez": {
+  "id": "ImportantMildCardVoteYea-S_yoxARelhV_nCez",
+  "lang": "fr",
+  "title": "Clip by inStreamly",
+  "url": "https://www.twitch.tv/tooflex_/clip/ImportantMildCardVoteYea-S_yoxARelhV_nCez",
+  "created_at": "2026-12-11T01:20:53Z",
+  "streamer": "TooFlex_",
+  "streamer_id": "130336897",
+  "tier": "petit",
+  "viewers": 56,
+  "views": 108,
+  "duration": 22,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7d873ff7-351c-4b53-b45d-301ad6cc9a23/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689952393666580",
+  "message_id": "1580781536310071389",
+  "proposed_at": "2026-12-11T03:01:17Z",
+  "auto_ecarte": "pas du gameplay GTA (Les images montrent un écran « Manette déconnectée » sur fond bleu avec des illustrations de talons et d'un verre, ainsi qu'une publicité pour des jeux Xbox. Aucune action de jeu visible, pas de gameplay GTA, et rien d'intéressant à l'écran.)"
  }
 }
