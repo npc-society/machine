@@ -9964,5 +9964,49 @@
   "message_id": "1581234521867817022",
   "proposed_at": "2026-12-12T09:01:14Z",
   "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Le clip montre bien du gameplay GTA : un personnage en bateau de nuit dans une ville portuaire, un autre personnage à terre dans l'eau, puis une course de bateau le long d'un canal. Il y a un peu d'action (un personnage semble armé, une petite bagarre ou un accident sur l'eau), mais le ton reste léger et l'action est modérée, avec un chat qui réagit et une mécanique de jeu de cartes en surimpression.)"
+ },
+ "CrackyArtisticAlligatorAllenHuhu-MI30ORSytJlXbOkT": {
+  "id": "CrackyArtisticAlligatorAllenHuhu-MI30ORSytJlXbOkT",
+  "lang": "en",
+  "title": "🦎 THE SCOPIDEX IS LIVE | Catch Aussie critter cards in chat: !catch !dex !battle !trade",
+  "url": "https://www.twitch.tv/scopic_tv/clip/CrackyArtisticAlligatorAllenHuhu-MI30ORSytJlXbOkT",
+  "created_at": "2026-12-12T07:48:03Z",
+  "streamer": "scopic_tv",
+  "streamer_id": "125870328",
+  "tier": "petit",
+  "viewers": 8,
+  "views": 61,
+  "duration": 30,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/785526e3-78e6-4dc0-a27d-7b33c5276244/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1581240422628331572",
+  "proposed_at": "2026-12-12T09:24:47Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le clip montre un streamer en train de jouer à GTA dans un contexte nocturne : affrontements avec la police, un véhicule qui brûle, un personnage qui tire puis se cache dans un arbre. Les commentaires du chat (« All you had to do was deliver a car », « Try restarting mission ») font référence à un échec de mission, mais l'action reste relativement confuse et peu lisible sans contexte.)"
+ },
+ "AgreeableInexpensivePieGingerPower-MNVYwiBc4--ZTczI": {
+  "id": "AgreeableInexpensivePieGingerPower-MNVYwiBc4--ZTczI",
+  "lang": "en",
+  "title": "how the f#ck are you alive",
+  "url": "https://www.twitch.tv/kakarot200k/clip/AgreeableInexpensivePieGingerPower-MNVYwiBc4--ZTczI",
+  "created_at": "2026-12-12T06:20:33Z",
+  "streamer": "kakarot200k",
+  "streamer_id": "1083703156",
+  "tier": "petit",
+  "viewers": 3,
+  "views": 27,
+  "duration": 24,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/424d90a5-ff91-4be2-a30e-a77ce4ee527b/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1581240438411493377",
+  "proposed_at": "2026-12-12T09:24:47Z",
+  "rendered": [
+   "en"
+  ]
  }
 }
