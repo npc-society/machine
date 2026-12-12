@@ -1031,27 +1031,6 @@
   "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le clip montre un joueur qui conduit tranquillement une voiture de sport la nuit dans GTA, sans événement marquant. Une bulle de chat et des sous-titres suggèrent une réaction face caméra, mais le contenu audio n'est pas clair et rien de spectaculaire ne se produit dans les images.)",
   "flash_fait_en": true
  },
- "PlainFrailSharkYouWHY-3IvdG5JZHj_Gfs-T": {
-  "id": "PlainFrailSharkYouWHY-3IvdG5JZHj_Gfs-T",
-  "lang": "en",
-  "title": "You know that YT chat...",
-  "url": "https://www.twitch.tv/sashagrey/clip/PlainFrailSharkYouWHY-3IvdG5JZHj_Gfs-T",
-  "created_at": "2026-12-02T12:03:27Z",
-  "streamer": "sashagrey",
-  "streamer_id": "421838340",
-  "tier": "gros",
-  "viewers": 3575,
-  "views": 152,
-  "duration": 17,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e1e36752-d739-4b43-b4aa-b6e4fda88300/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1577716340846764083",
-  "proposed_at": "2026-12-02T16:01:19Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le clip montre le jeu GTA avec un personnage masculin torse nu dans une chambre, mais il n'y a pas de contenu sexuel explicite. La streameuse réagit face caméra à un chat YouTube, ce qui donne peu d'action visible. Les sous-titres sont partiellement lisibles et évoquent la cocaïne et la religion, sans contexte clair, d'où un intérêt modéré.)"
- },
  "EagerSteamySowYouWHY-iAN8ro6nFYW61CKC": {
   "id": "EagerSteamySowYouWHY-iAN8ro6nFYW61CKC",
   "lang": "fr",
@@ -10154,5 +10133,26 @@
   "message_id": "1581279809034526856",
   "proposed_at": "2026-12-12T12:01:11Z",
   "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Gameplay de GTA où le joueur vole une voiture et échappe à la police en ville; on voit une poursuite avec 'Crimen reportado' et des étoiles de recherche, mais l'action reste assez standard et le streamer réagit peu de façon claire.)"
+ },
+ "BlushingHeartlessAlfalfaStinkyCheese-cYhHFIw0rCTMoGJ8": {
+  "id": "BlushingHeartlessAlfalfaStinkyCheese-cYhHFIw0rCTMoGJ8",
+  "lang": "en",
+  "title": "Tom's First Successful Stunt Jump",
+  "url": "https://www.twitch.tv/thekruseship/clip/BlushingHeartlessAlfalfaStinkyCheese-cYhHFIw0rCTMoGJ8",
+  "created_at": "2026-12-12T07:56:17Z",
+  "streamer": "TheKruseShip",
+  "streamer_id": "94528132",
+  "tier": "petit",
+  "viewers": 204,
+  "views": 25,
+  "duration": 21.2,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/539e92eb-403f-4d44-8f54-260a0192d0c7/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "incroyable",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1581294879357669388",
+  "proposed_at": "2026-12-12T13:01:12Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le streamer, face caméra en incrustation, conduit une moto dans GTA et réussit un saut de cascade (« Stunt Jump complete »). Il se passe peu de chose : une conduite sur route, un saut réussi, et le reste est peu lisible sans le son (les sous-titres sont incomplets). Intérêt modéré pour un scroll rapide.)"
  }
 }
