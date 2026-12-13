@@ -1031,26 +1031,6 @@
   "proposed_at": "2026-12-03T19:01:19Z",
   "auto_ecarte": "pas du gameplay GTA (Le clip montre surtout le streamer face caméra en réaction à une scène non interactive (extrait cinématique avec des policiers, une femme et un bébé, un coffee shop). Ce n'est pas du gameplay à proprement parler, et l'action reste peu lisible sans le son ni contexte, avec peu d'enjeu visible.)"
  },
- "BloodyIncredulousToadWTRuck-j7bCB7Wbm9GvTDuy": {
-  "id": "BloodyIncredulousToadWTRuck-j7bCB7Wbm9GvTDuy",
-  "lang": "en",
-  "title": "lol",
-  "url": "https://www.twitch.tv/kazzabtc/clip/BloodyIncredulousToadWTRuck-j7bCB7Wbm9GvTDuy",
-  "created_at": "2026-12-03T16:48:29Z",
-  "streamer": "KazzaBTC",
-  "streamer_id": "182702185",
-  "tier": "petit",
-  "viewers": null,
-  "views": 28,
-  "duration": 30,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/85b9fc6b-e044-4407-9f0a-db697aa79c5c/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1578124062750941287",
-  "proposed_at": "2026-12-03T19:01:19Z"
- },
  "BadSneakyGarageNerfBlueBlaster-Df7AS2BFt2A7Yz8a": {
   "id": "BadSneakyGarageNerfBlueBlaster-Df7AS2BFt2A7Yz8a",
   "lang": "en",
@@ -1072,27 +1052,6 @@
   "proposed_at": "2026-12-03T21:01:13Z",
   "auto_ecarte": "pas du gameplay GTA (Le clip montre une streameuse en incrustation face caméra et, à l'écran, un personnage shirtless qui marche dans une rue, sans action marquante ni interaction notable. Le titre « Dayum » et les sous-titres « Damn » / « God damn » suggèrent une réaction à la vue du personnage, mais le contenu visible reste banal et peu compréhensible sans contexte. Pas de gameplay clairement identifiable comme tel.)",
   "flash_fait_en": true
- },
- "BusyEvilLlamaBudBlast-2Iufekcus4wmFbEu": {
-  "id": "BusyEvilLlamaBudBlast-2Iufekcus4wmFbEu",
-  "lang": "en",
-  "title": "editors blur that",
-  "url": "https://www.twitch.tv/jynxzi/clip/BusyEvilLlamaBudBlast-2Iufekcus4wmFbEu",
-  "created_at": "2026-12-03T16:47:38Z",
-  "streamer": "Jynxzi",
-  "streamer_id": "411377640",
-  "tier": "gros",
-  "viewers": 37677,
-  "views": 156,
-  "duration": 30,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/6c2f8885-4766-4773-8da1-6e86fca4e7ee/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1578169290178166977",
-  "proposed_at": "2026-12-03T22:01:13Z",
-  "auto_ecarte": "pas du gameplay GTA (Le clip montre surtout un streamer face caméra dans le menu de la console Xbox : notifications de chat, demandes de messages, écran d'accueil. Aucune séquence de jeu GTA visible, et le titre « editors blur that » suggère un passage censuré dont on ne voit rien. Sans son ni contexte, l'intérêt est faible.)"
  },
  "SpoopyHorribleSparrowOMGScoots-03TS5Ap7EMDQtemL": {
   "id": "SpoopyHorribleSparrowOMGScoots-03TS5Ap7EMDQtemL",
@@ -3918,7 +3877,8 @@
   "channel": "1572694526538022942",
   "message_id": "1579316901396611163",
   "proposed_at": "2026-12-07T02:01:09Z",
-  "compil": true
+  "compil": true,
+  "compil_fait_es": true
  },
  "SmellyImportantMonkeyArgieB8-8F4PCAOglW3Ka4aF": {
   "id": "SmellyImportantMonkeyArgieB8-8F4PCAOglW3Ka4aF",
@@ -4660,7 +4620,8 @@
   "message_id": "1579679260640157717",
   "proposed_at": "2026-12-08T02:01:11Z",
   "compil": true,
-  "flash_fait_es": true
+  "flash_fait_es": true,
+  "compil_fait_es": true
  },
  "AssiduousHealthyNoodleWOOP-khlcznXAdbMLWA3b": {
   "id": "AssiduousHealthyNoodleWOOP-khlcznXAdbMLWA3b",
@@ -5508,7 +5469,8 @@
   "channel": "1572694526538022942",
   "message_id": "1579951095420026912",
   "proposed_at": "2026-12-08T20:01:13Z",
-  "compil": true
+  "compil": true,
+  "compil_fait_es": true
  },
  "BreakableCleanPuffinBCWarrior-r7RE-S-LN9iyrqoE": {
   "id": "BreakableCleanPuffinBCWarrior-r7RE-S-LN9iyrqoE",
@@ -5636,7 +5598,8 @@
   "message_id": "1579966255115403496",
   "proposed_at": "2026-12-08T21:01:24Z",
   "compil": true,
-  "flash_fait_es": true
+  "flash_fait_es": true,
+  "compil_fait_es": true
  },
  "GeniusTardyLardNotATK-qn2nKUNiruFVp9yX": {
   "id": "GeniusTardyLardNotATK-qn2nKUNiruFVp9yX",
@@ -6121,7 +6084,8 @@
   "channel": "1572689984186753136",
   "message_id": "1580117162591387751",
   "proposed_at": "2026-12-09T07:01:13Z",
-  "compil": true
+  "compil": true,
+  "compil_fait_en": true
  },
  "StormyColdbloodedSproutJKanStyle-YaVTW-c0B36RaXjQ": {
   "id": "StormyColdbloodedSproutJKanStyle-YaVTW-c0B36RaXjQ",
@@ -6569,7 +6533,8 @@
   "message_id": "1580313497932275906",
   "proposed_at": "2026-12-09T20:01:14Z",
   "compil": true,
-  "flash_fait_en": true
+  "flash_fait_en": true,
+  "compil_fait_en": true
  },
  "ColorfulShakingWallabyResidentSleeper-j1u0JMXIVDC3L1Bj": {
   "id": "ColorfulShakingWallabyResidentSleeper-j1u0JMXIVDC3L1Bj",
@@ -6972,7 +6937,8 @@
   "message_id": "1580464489239674893",
   "proposed_at": "2026-12-10T06:01:17Z",
   "compil": true,
-  "flash_fait_en": true
+  "flash_fait_en": true,
+  "compil_fait_en": true
  },
  "KathishMoldyPoultryKreygasm-v5vQxHhFtKn4Zp-3": {
   "id": "KathishMoldyPoultryKreygasm-v5vQxHhFtKn4Zp-3",
@@ -9425,7 +9391,8 @@
   "channel": "1572689984186753136",
   "message_id": "1581461080893296754",
   "proposed_at": "2026-12-13T00:01:16Z",
-  "compil": true
+  "compil": true,
+  "compil_fait_en": true
  },
  "FaithfulBoldOwlHeyGirl-hbw78yoGZo6DBtQP": {
   "id": "FaithfulBoldOwlHeyGirl-hbw78yoGZo6DBtQP",
@@ -9739,7 +9706,8 @@
   "channel": "1572689984186753136",
   "message_id": "1581612002655346740",
   "proposed_at": "2026-12-13T10:01:09Z",
-  "compil": true
+  "compil": true,
+  "compil_fait_en": true
  },
  "SquareSpunkyLlamaTheRinger-CRO107CjbMO9y5NY": {
   "id": "SquareSpunkyLlamaTheRinger-CRO107CjbMO9y5NY",
