@@ -1010,28 +1010,6 @@
   "flash_fait_es": true,
   "compil_fait_es": true
  },
- "SoftKitschyGarageFrankerZ-XckQYdCUTCZxF1qz": {
-  "id": "SoftKitschyGarageFrankerZ-XckQYdCUTCZxF1qz",
-  "lang": "fr",
-  "title": "JE DECOUVRE GTA6",
-  "url": "https://www.twitch.tv/momohennitv/clip/SoftKitschyGarageFrankerZ-XckQYdCUTCZxF1qz",
-  "created_at": "2026-12-03T13:51:42Z",
-  "streamer": "MomoHenniTV",
-  "streamer_id": "883516906",
-  "tier": "petit",
-  "viewers": 195,
-  "views": 29,
-  "duration": 30,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/37e50fc4-5689-4b53-adc7-f9779dfc24be/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "decouverte",
-  "status": "propose",
-  "channel": "1572689952393666580",
-  "message_id": "1578093837342089269",
-  "proposed_at": "2026-12-03T17:01:24Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le joueur marche dans une maison de GTA et ne fait rien de notable ; le streamer, en incrustation, lit un objet/livret puis parle face caméra. Peu d'action, pas de moment marquant.)",
-  "flash_fait_fr": true
- },
  "ExuberantAgileLadiesSoBayed-hpLCAOhuqCbYE8dl": {
   "id": "ExuberantAgileLadiesSoBayed-hpLCAOhuqCbYE8dl",
   "lang": "en",
@@ -9928,5 +9906,26 @@
   "message_id": "1581657292573511684",
   "proposed_at": "2026-12-13T13:01:14Z",
   "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le clip montre un personnage conduisant une voiture rouge décapotable dans une station-service de GTA, avec un visage de streamer en incrustation. L'action est très calme : la voiture avance, s'arrête aux pompes, puis le menu de refuel/repair apparaît. Rien de chaotique ni de spectaculaire, et le titre ainsi que le chat ne donnent pas de contexte clair.)"
+ },
+ "ThirstyRenownedChoughBatChest-7kqYSvADlJVkGVDR": {
+  "id": "ThirstyRenownedChoughBatChest-7kqYSvADlJVkGVDR",
+  "lang": "en",
+  "title": "GOOD VIBES 💕❤️😜GAMING🕹️🎮🔫",
+  "url": "https://www.twitch.tv/jaymommy0/clip/ThirstyRenownedChoughBatChest-7kqYSvADlJVkGVDR",
+  "created_at": "2026-12-13T09:36:11Z",
+  "streamer": "Jaymommy0",
+  "streamer_id": "1056472714",
+  "tier": "petit",
+  "viewers": 280,
+  "views": 27,
+  "duration": 30,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/de1da741-a196-4274-8215-8fe34b4e6c43/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1581672371259965471",
+  "proposed_at": "2026-12-13T14:01:10Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le clip montre le personnage en moto de nuit dans GTA, avec un dialogue de mission (recherche d'un repère des Guardias, position devant une station). Il n'y a pas d'événement marquant ni de chaos : l'action reste très calme et l'intérêt dépend surtout du contexte de mission, peu lisible sans le son.)"
  }
 }
