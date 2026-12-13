@@ -9104,7 +9104,8 @@
   "status": "propose",
   "channel": "1572689984186753136",
   "message_id": "1581430831400886476",
-  "proposed_at": "2026-12-12T22:01:09Z"
+  "proposed_at": "2026-12-12T22:01:09Z",
+  "flash_fait_en": true
  },
  "EnchantingBashfulSandpiperThisIsSparta-3jbnJZSRETvhBc0I": {
   "id": "EnchantingBashfulSandpiperThisIsSparta-3jbnJZSRETvhBc0I",
@@ -9187,7 +9188,8 @@
   "channel": "1572689984186753136",
   "message_id": "1581445896552448003",
   "proposed_at": "2026-12-12T23:01:13Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le clip montre un streamer conduisant une voiture bleue sur des autoroutes de GTA, sans incident marquant : circulation fluide, dépassements et panneaux de navigation. Pas de chaos ni d'exploit visible, et le titre « pro driver » est ironique face à une conduite tout à fait banale.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le clip montre un streamer conduisant une voiture bleue sur des autoroutes de GTA, sans incident marquant : circulation fluide, dépassements et panneaux de navigation. Pas de chaos ni d'exploit visible, et le titre « pro driver » est ironique face à une conduite tout à fait banale.)",
+  "flash_fait_en": true
  },
  "CautiousBlindingPeppermintJonCarnage-CKGqDi3sfU6vQ82E": {
   "id": "CautiousBlindingPeppermintJonCarnage-CKGqDi3sfU6vQ82E",
@@ -9289,7 +9291,8 @@
   "channel": "1572689984186753136",
   "message_id": "1581461010819190907",
   "proposed_at": "2026-12-13T00:01:16Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Le clip montre du gameplay GTA avec des personnages entièrement nus lors d'une scène de tournage sexuel explicite dans le jeu (pas de contenu réel), ce qui rend le clip non conforme pour une page grand public. Le titre 'participate?' et la scène elle-même évoquent un contenu sexuel explicite, et le streamer réagit en face caméra, mais l'action n'est pas suffisamment intéressante pour justifier sa diffusion.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Le clip montre du gameplay GTA avec des personnages entièrement nus lors d'une scène de tournage sexuel explicite dans le jeu (pas de contenu réel), ce qui rend le clip non conforme pour une page grand public. Le titre 'participate?' et la scène elle-même évoquent un contenu sexuel explicite, et le streamer réagit en face caméra, mais l'action n'est pas suffisamment intéressante pour justifier sa diffusion.)",
+  "flash_fait_en": true
  },
  "TameDistinctLEDMcaT-MItrjkwkQhR5PAQH": {
   "id": "TameDistinctLEDMcaT-MItrjkwkQhR5PAQH",
