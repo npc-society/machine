@@ -1032,28 +1032,6 @@
   "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le joueur marche dans une maison de GTA et ne fait rien de notable ; le streamer, en incrustation, lit un objet/livret puis parle face caméra. Peu d'action, pas de moment marquant.)",
   "flash_fait_fr": true
  },
- "CrowdedPhilanthropicJalapenoBudStar-qoYNSN53yIrtEU9O": {
-  "id": "CrowdedPhilanthropicJalapenoBudStar-qoYNSN53yIrtEU9O",
-  "lang": "fr",
-  "title": "『🍎DROPS🍏』PANDA ROUX DÉLINQUANTE ! // 🧡 // ❗vtafr❗peluche❗mute ❗rpn❗kofi",
-  "url": "https://www.twitch.tv/keola/clip/CrowdedPhilanthropicJalapenoBudStar-qoYNSN53yIrtEU9O",
-  "created_at": "2026-12-03T12:52:16Z",
-  "streamer": "Keola",
-  "streamer_id": "823354819",
-  "tier": "petit",
-  "viewers": 275,
-  "views": 31,
-  "duration": 60,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d845d5b9-b2dd-4c8c-9090-35fe84381f3d/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689952393666580",
-  "message_id": "1578093854739927161",
-  "proposed_at": "2026-12-03T17:01:24Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Le streamer conduit une moto dans GTA avec un passager sur la selle, traverse routes et ponts sans incident majeur ; l'action est correcte mais sans chaos marqué, et le titre évoque une « délinquante » sans que rien de spectaculaire ne se produise clairement.)",
-  "flash_fait_fr": true
- },
  "ExuberantAgileLadiesSoBayed-hpLCAOhuqCbYE8dl": {
   "id": "ExuberantAgileLadiesSoBayed-hpLCAOhuqCbYE8dl",
   "lang": "en",
@@ -9929,5 +9907,26 @@
   "channel": "1572689984186753136",
   "message_id": "1581627128594825250",
   "proposed_at": "2026-12-13T11:01:20Z"
+ },
+ "RelentlessCrackyWolverineItsBoshyTime-X2OfZjsBKQbSarmV": {
+  "id": "RelentlessCrackyWolverineItsBoshyTime-X2OfZjsBKQbSarmV",
+  "lang": "en",
+  "title": "GOOD VIBES 💕❤️😜GAMING🕹️🎮🔫",
+  "url": "https://www.twitch.tv/jaymommy0/clip/RelentlessCrackyWolverineItsBoshyTime-X2OfZjsBKQbSarmV",
+  "created_at": "2026-12-13T10:03:51Z",
+  "streamer": "Jaymommy0",
+  "streamer_id": "1056472714",
+  "tier": "petit",
+  "viewers": 280,
+  "views": 31,
+  "duration": 30,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2dfe08e5-16bc-4539-b48a-f968f5cad1b6/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1581657292573511684",
+  "proposed_at": "2026-12-13T13:01:14Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le clip montre un personnage conduisant une voiture rouge décapotable dans une station-service de GTA, avec un visage de streamer en incrustation. L'action est très calme : la voiture avance, s'arrête aux pompes, puis le menu de refuel/repair apparaît. Rien de chaotique ni de spectaculaire, et le titre ainsi que le chat ne donnent pas de contexte clair.)"
  }
 }
