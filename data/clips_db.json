@@ -1031,27 +1031,6 @@
   "proposed_at": "2026-12-03T12:01:20Z",
   "auto_ecarte": "pas du gameplay GTA (Le clip ne montre pas de gameplay de GTA : c'est une discussion face caméra avec une notification Xbox à l'écran (menu d'accueil, « idle » console). Le streamer apparaît en tenue très légère (haut dénudé, aisselles visibles) et le titre « armpit sneak ? » suggère un contenu à caractère sexuel ou suggestif, ce qui ne permet pas une publication sûre sur une page grand public. Rien d'intéressant ou d'incompréhensible sans contexte.)"
  },
- "SilkyCredulousSeahorseRuleFive-HKoY1a3TqEpy6Jux": {
-  "id": "SilkyCredulousSeahorseRuleFive-HKoY1a3TqEpy6Jux",
-  "lang": "en",
-  "title": "WOOOO |  !discord !socials",
-  "url": "https://www.twitch.tv/zarej_/clip/SilkyCredulousSeahorseRuleFive-HKoY1a3TqEpy6Jux",
-  "created_at": "2026-12-03T06:12:33Z",
-  "streamer": "Zarej_",
-  "streamer_id": "555360155",
-  "tier": "petit",
-  "viewers": 113,
-  "views": 33,
-  "duration": 30,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b3219136-6be6-4c43-9120-61f317e91ec9/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1578018336791470121",
-  "proposed_at": "2026-12-03T12:01:20Z",
-  "auto_ecarte": "contenu à risque (Gameplay GTA visible : une bagarre de rue entre plusieurs personnages, qui finit par un écran « wasted ». Action confuse et peu lisible sans le son, rien de particulièrement spectaculaire ou inédit. Tenue légère d'un personnage et violence physique à l'écran : à relire avant publication. Le streamer est face caméra dans les images 6 et 1-2 mais la partie intéressante est le jeu.)"
- },
  "ThoughtfulPlacidRedpandaPRChase-sbAKnbduJUUpdciC": {
   "id": "ThoughtfulPlacidRedpandaPRChase-sbAKnbduJUUpdciC",
   "lang": "en",
@@ -9804,5 +9783,47 @@
   "rendered": [
    "es"
   ]
+ },
+ "KindYummySharkThunBeast-38RB9QRSn9JZIny3": {
+  "id": "KindYummySharkThunBeast-38RB9QRSn9JZIny3",
+  "lang": "en",
+  "title": "ill show you",
+  "url": "https://www.twitch.tv/baku_taru/clip/KindYummySharkThunBeast-38RB9QRSn9JZIny3",
+  "created_at": "2026-12-13T01:59:12Z",
+  "streamer": "baku_taru",
+  "streamer_id": "780509594",
+  "tier": "petit",
+  "viewers": 13,
+  "views": 25,
+  "duration": 16.4,
+  "thumbnail": "",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1581566666616348746",
+  "proposed_at": "2026-12-13T07:01:11Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le streamer regarde l'écran et conduit un semi-remorque dans une ville façon GTA. Il ne se passe pas grand-chose de marquant : trajet sur autoroute, quelques véhicules croisés, pas d'accident ni d'exploit visible. Réaction calme, clip peu lisible sans le son.)"
+ },
+ "AcceptableMuddyWalletBudStar-yd1_iszExZezvcXt": {
+  "id": "AcceptableMuddyWalletBudStar-yd1_iszExZezvcXt",
+  "lang": "en",
+  "title": "halifax snaked ended stream",
+  "url": "https://www.twitch.tv/fartymcseagull/clip/AcceptableMuddyWalletBudStar-yd1_iszExZezvcXt",
+  "created_at": "2026-12-13T03:57:06Z",
+  "streamer": "fartymcseagull",
+  "streamer_id": "945155977",
+  "tier": "petit",
+  "viewers": 56,
+  "views": 26,
+  "duration": 60,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/fe55ed8d-bc52-4143-90da-8fad96222192/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1581566684697993277",
+  "proposed_at": "2026-12-13T07:01:11Z",
+  "auto_ecarte": "pas du gameplay GTA (Les images montrent une scène de nudité et de contenu sexuel dans le jeu (personnages nus dans une chambre d'hôtel), ce qui rend le clip non publiable sur une page grand public. Le reste du clip (écran de carte, menu de mission « Dubious Provenance », streamer face caméra en réaction) est peu actif et peu compréhensible sans contexte, d'où un score faible.)"
  }
 }
