@@ -1010,28 +1010,6 @@
   "flash_fait_es": true,
   "compil_fait_es": true
  },
- "ScrumptiousBelovedClipsdadOptimizePrime-FW0Q5vIZJ9E40X10": {
-  "id": "ScrumptiousBelovedClipsdadOptimizePrime-FW0Q5vIZJ9E40X10",
-  "lang": "en",
-  "title": "I Swear it wasnt there a second ago!",
-  "url": "https://www.twitch.tv/cohhcarnage/clip/ScrumptiousBelovedClipsdadOptimizePrime-FW0Q5vIZJ9E40X10",
-  "created_at": "2026-12-04T13:36:09Z",
-  "streamer": "CohhCarnage",
-  "streamer_id": "26610234",
-  "tier": "gros",
-  "viewers": 17400,
-  "views": 214,
-  "duration": 17.6,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4f931b08-b74f-4333-9a16-68d145de08f7/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1578486399206695048",
-  "proposed_at": "2026-12-04T19:01:13Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le streamer, sur une moto dans GTA, percute violemment un poteau puis chute en pleine rue. On voit la moto couchée et le personnage au sol, avec un dialogue sur des ninjas ou cambrioleurs qui semblent surgir de nulle part. Le moment est drôle mais le contexte sonore reste peu clair.)",
-  "flash_fait_en": true
- },
  "ShortHonestGuanacoItsBoshyTime-oOlVWmBtFmuvtJLu": {
   "id": "ShortHonestGuanacoItsBoshyTime-oOlVWmBtFmuvtJLu",
   "lang": "en",
@@ -10017,5 +9995,26 @@
   "message_id": "1582004599534002228",
   "proposed_at": "2026-12-14T12:01:22Z",
   "auto_ecarte": "pas du gameplay GTA (Le clip montre une vidéo de type clip musical ou sketch regardée en réaction (pas du gameplay GTA). L'image 6 contient une nudité frontale (figure masculine nue, avec des éléments visuels stylisés), donc à signaler. Peu d'action claire, sans le son le sujet est difficile à comprendre.)"
+ },
+ "WonderfulAliveYakBlargNaut-_-zDf_Q0zfx8agYS": {
+  "id": "WonderfulAliveYakBlargNaut-_-zDf_Q0zfx8agYS",
+  "lang": "en",
+  "title": "RIP Peacock",
+  "url": "https://www.twitch.tv/mimsykyu/clip/WonderfulAliveYakBlargNaut-_-zDf_Q0zfx8agYS",
+  "created_at": "2026-12-14T13:02:11Z",
+  "streamer": "Mimsykyu",
+  "streamer_id": "627507684",
+  "tier": "petit",
+  "viewers": 14,
+  "views": 25,
+  "duration": 60,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/806fc1ca-013e-4419-88f2-aab92f35ac4b/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "fail",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1582034810312859882",
+  "proposed_at": "2026-12-14T14:01:25Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le streamer, dans GTA, traîne un paon (ou le suit/le porte) dans un parking puis le paon meurt ou un fail autour de lui; l'action est lisible, avec une petite touche absurde et un fail mignon, mais peu de chaos.)"
  }
 }
