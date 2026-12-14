@@ -1010,51 +1010,6 @@
   "flash_fait_es": true,
   "compil_fait_es": true
  },
- "SmoothFancyTaroTooSpicy-Gw_xE4FtdW4RrzRx": {
-  "id": "SmoothFancyTaroTooSpicy-Gw_xE4FtdW4RrzRx",
-  "lang": "en",
-  "title": "Perfectly cut Fall",
-  "url": "https://www.twitch.tv/ryvandal/clip/SmoothFancyTaroTooSpicy-Gw_xE4FtdW4RrzRx",
-  "created_at": "2026-12-04T11:26:37Z",
-  "streamer": "Ryvandal",
-  "streamer_id": "55505921",
-  "tier": "petit",
-  "viewers": 91,
-  "views": 179,
-  "duration": 30,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/71458c8b-ebab-4f3c-9c41-5ca489eaec51/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1578395778274169037",
-  "proposed_at": "2026-12-04T13:01:10Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le clip montre du gameplay GTA : une cinématique/scène où un personnage féminin en tenue minimale (haut et sous-vêtements) est en mauvaise posture, puis une chute spectaculaire et une collision de véhicule avec un camion. La nudité est limitée à une tenue très légère, sans contenu sexuel explicite. Le streamer réagit avec amusement ; l'action (chute, carambolage) est assez drôle et chaotique, mais le contexte reste peu compréhensible sans le son.)",
-  "flash_fait_en": true
- },
- "AlertSweetMacaroniMrDestructoid-GvCLeHksGJ0ArnLj": {
-  "id": "AlertSweetMacaroniMrDestructoid-GvCLeHksGJ0ArnLj",
-  "lang": "en",
-  "title": "The top 2 most brutal death",
-  "url": "https://www.twitch.tv/ryvandal/clip/AlertSweetMacaroniMrDestructoid-GvCLeHksGJ0ArnLj",
-  "created_at": "2026-12-04T11:30:39Z",
-  "streamer": "Ryvandal",
-  "streamer_id": "55505921",
-  "tier": "petit",
-  "viewers": 91,
-  "views": 132,
-  "duration": 15.8,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4fa659e9-3080-4d46-b3c4-42491f50cf05/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "incroyable",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1578395793713528904",
-  "proposed_at": "2026-12-04T13:01:10Z",
-  "rendered": [
-   "en"
-  ]
- },
  "ScrumptiousBelovedClipsdadOptimizePrime-FW0Q5vIZJ9E40X10": {
   "id": "ScrumptiousBelovedClipsdadOptimizePrime-FW0Q5vIZJ9E40X10",
   "lang": "en",
@@ -10041,5 +9996,26 @@
   "message_id": "1581989558856458463",
   "proposed_at": "2026-12-14T11:01:34Z",
   "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Gunfight in an alley and a car lot: the streamer shoots enemies, takes cover behind a taxi, and a victim lies in the street. Chaotic and funny but mostly standard shootout footage, with no clear exploit or unusual event.)"
+ },
+ "TenderBigRingKAPOW-qKQXuVeWQGbMvECd": {
+  "id": "TenderBigRingKAPOW-qKQXuVeWQGbMvECd",
+  "lang": "en",
+  "title": "WHAT IS SHAY WATCHING LMFAO",
+  "url": "https://www.twitch.tv/badgalshay/clip/TenderBigRingKAPOW-qKQXuVeWQGbMvECd",
+  "created_at": "2026-12-14T08:07:31Z",
+  "streamer": "BadGalShay",
+  "streamer_id": "112824627",
+  "tier": "petit",
+  "viewers": 265,
+  "views": 29,
+  "duration": 57.9,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b1402a83-3853-40c4-a8b8-603007c71899/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1582004599534002228",
+  "proposed_at": "2026-12-14T12:01:22Z",
+  "auto_ecarte": "pas du gameplay GTA (Le clip montre une vidéo de type clip musical ou sketch regardée en réaction (pas du gameplay GTA). L'image 6 contient une nudité frontale (figure masculine nue, avec des éléments visuels stylisés), donc à signaler. Peu d'action claire, sans le son le sujet est difficile à comprendre.)"
  }
 }
