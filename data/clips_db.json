@@ -1010,27 +1010,6 @@
   "flash_fait_es": true,
   "compil_fait_es": true
  },
- "RelentlessTawdryBibimbapRlyTho-c3qLpvTdrr951wkF": {
-  "id": "RelentlessTawdryBibimbapRlyTho-c3qLpvTdrr951wkF",
-  "lang": "en",
-  "title": "ap",
-  "url": "https://www.twitch.tv/goddesstota/clip/RelentlessTawdryBibimbapRlyTho-c3qLpvTdrr951wkF",
-  "created_at": "2026-12-03T23:23:33Z",
-  "streamer": "GoddessTota",
-  "streamer_id": "1479620691",
-  "tier": "petit",
-  "viewers": 52,
-  "views": 32,
-  "duration": 58.3,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2fbe5477-a967-477c-80c4-85ae989eaca7/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1578229713267073187",
-  "proposed_at": "2026-12-04T02:01:13Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Scène de dialogue dans le jeu GTA : un personnage parle avec d'autres dans un local, une personne qui est en train de réagir face caméra. Peu d'action, pas de chaos visible, sujet difficile à comprendre sans le son ; le sous-titre « I mean it, honey. Tonight. All yours. » est banal et la scène reste principalement conversationnelle.)"
- },
  "SarcasticAltruisticShrimpBIRB-F5wTHHEy638n9nYo": {
   "id": "SarcasticAltruisticShrimpBIRB-F5wTHHEy638n9nYo",
   "lang": "en",
@@ -9788,5 +9767,26 @@
   "channel": "1572689984186753136",
   "message_id": "1581793198320123906",
   "proposed_at": "2026-12-13T22:01:09Z"
+ },
+ "HealthyInventiveNoodlePraiseIt-hxgvrrj5tlQg9pMn": {
+  "id": "HealthyInventiveNoodlePraiseIt-hxgvrrj5tlQg9pMn",
+  "lang": "en",
+  "title": "lololol",
+  "url": "https://www.twitch.tv/vei/clip/HealthyInventiveNoodlePraiseIt-hxgvrrj5tlQg9pMn",
+  "created_at": "2026-12-13T18:55:39Z",
+  "streamer": "vei",
+  "streamer_id": "97245742",
+  "tier": "gros",
+  "viewers": 9449,
+  "views": 204,
+  "duration": 30,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d4ea4ac9-7b8f-41ad-bb27-88fcf594224a/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1581823408092483785",
+  "proposed_at": "2026-12-14T00:01:19Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Gameplay GTA : le personnage escalade un toit puis tombe dans une piscine, suivi d'un écran 'wasted' dans une ambiance rouge. Le chat fait des blagues (bucket d'eau, crocodile, 'jump no balls'). Action courte et lisible, humour de chat plutôt que chaos marqué.)"
  }
 }
