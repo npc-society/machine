@@ -1121,50 +1121,6 @@
   "proposed_at": "2026-12-05T11:01:14Z",
   "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le streamer joue à GTA et une voiture bleue fait une série de tonneaux et de chutes spectaculaires dans la ville et sur un pont. Le titre du clip « DO A BARREL ROLL » colle à l'action, et la réaction amusée du joueur ajoute du rythme. Rien de choquant ni de nuisible.)"
  },
- "ColorfulDarkYogurt4Head-nDJAveGH96LRC4Di": {
-  "id": "ColorfulDarkYogurt4Head-nDJAveGH96LRC4Di",
-  "lang": "en",
-  "title": "OH OK",
-  "url": "https://www.twitch.tv/twaimzzz/clip/ColorfulDarkYogurt4Head-nDJAveGH96LRC4Di",
-  "created_at": "2026-12-05T07:07:15Z",
-  "streamer": "twaimzzz",
-  "streamer_id": "702432427",
-  "tier": "moyen",
-  "viewers": 2013,
-  "views": 152,
-  "duration": 60,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d0f37d98-08bf-4012-8b11-961acfcb0ba4/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1578758166282240122",
-  "proposed_at": "2026-12-05T13:01:10Z",
-  "rendered": [
-   "en"
-  ]
- },
- "IcyJollyAniseLeeroyJenkins-Ad9uYobWdx-rTtd0": {
-  "id": "IcyJollyAniseLeeroyJenkins-Ad9uYobWdx-rTtd0",
-  "lang": "en",
-  "title": "Late Night Vibes & GTA 6 🌴 |  !discord !socials",
-  "url": "https://www.twitch.tv/zarej_/clip/IcyJollyAniseLeeroyJenkins-Ad9uYobWdx-rTtd0",
-  "created_at": "2026-12-05T07:48:51Z",
-  "streamer": "Zarej_",
-  "streamer_id": "555360155",
-  "tier": "petit",
-  "viewers": 113,
-  "views": 39,
-  "duration": 30,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f5967106-2eb2-4dd1-b6ee-fa981348f0d5/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1578758181579137127",
-  "proposed_at": "2026-12-05T13:01:10Z",
-  "auto_ecarte": "pas du gameplay GTA (Le clip montre une plage et des gens dans l'eau filmés en vidéo (probablement une vidéo de réaction ou un extrait IRL), avec le streamer en webcam qui réagit. Aucun gameplay GTA visible, pas de nudité ni de contenu problématique, et l'action est peu claire : quelques personnes dans les vagues, un oiseau, puis une réaction surprise sans événement net.)"
- },
  "ObservantFriendlyDragonflyTBTacoLeft-med0X354WtI0uMBu": {
   "id": "ObservantFriendlyDragonflyTBTacoLeft-med0X354WtI0uMBu",
   "lang": "en",
@@ -10166,5 +10122,26 @@
   "message_id": "1582276369079869531",
   "proposed_at": "2026-12-15T06:01:16Z",
   "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Gameplay GTA classique : deux personnages se promènent dans un centre commercial, entrent dans une boutique de vêtements de sport et regardent des maillots. Discussion et déambulation sans événement marquant ; l'action reste banale et le sous-titre ne permet pas de la rendre drôle sans contexte.)"
+ },
+ "CarelessCloudySrirachaPeoplesChamp-r0--S0aamq0V-IEU": {
+  "id": "CarelessCloudySrirachaPeoplesChamp-r0--S0aamq0V-IEU",
+  "lang": "en",
+  "title": "I think i walked into the wrong house",
+  "url": "https://www.twitch.tv/top5jew/clip/CarelessCloudySrirachaPeoplesChamp-r0--S0aamq0V-IEU",
+  "created_at": "2026-12-15T05:24:12Z",
+  "streamer": "top5jew",
+  "streamer_id": "1619443161",
+  "tier": "petit",
+  "viewers": null,
+  "views": 25,
+  "duration": 30,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8ed0f9b1-d765-4138-b654-3b48c866711a/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1582306582509781066",
+  "proposed_at": "2026-12-15T08:01:18Z",
+  "auto_ecarte": "nudité repérée, pas de facecam pour la version censurée (Gameplay GTA visible (personnage armé dans une maison, dialogue en sous-titres). Les images montrent des personnages féminins en lingerie/nudité partielle dans le jeu, ce qui pose problème pour une diffusion sur une page grand public. Le contenu sexuel n'est pas explicite, mais l'ensemble reste inadapté à une publication sans modération. Le clip a un côté absurde (« wrong house ») qui peut intéresser, mais le contexte visuel est trop limite pour un post standard.)"
  }
 }
