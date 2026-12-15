@@ -1010,27 +1010,6 @@
   "flash_fait_es": true,
   "compil_fait_es": true
  },
- "AntsyDifferentPizzaPoooound-Q55b2rO_EQsKR4lu": {
-  "id": "AntsyDifferentPizzaPoooound-Q55b2rO_EQsKR4lu",
-  "lang": "en",
-  "title": "Burned Out",
-  "url": "https://www.twitch.tv/zaxx386/clip/AntsyDifferentPizzaPoooound-Q55b2rO_EQsKR4lu",
-  "created_at": "2026-12-05T05:56:50Z",
-  "streamer": "zaxx386",
-  "streamer_id": "176397435",
-  "tier": "petit",
-  "viewers": 95,
-  "views": 32,
-  "duration": 52.9,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8af4f4af-9c2a-4e68-ab5d-f21d418567e2/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1578682700599009354",
-  "proposed_at": "2026-12-05T08:01:21Z",
-  "auto_ecarte": "pas du gameplay GTA (Les images montrent une webcam du streamer face caméra devant un fond fixe, avec une illustration de clowns en arrière-plan (écran de bureau). Aucun gameplay de GTA visible, aucune action ni événement marquant : le contexte reste impossible à comprendre sans le son, qui n'est pas clair.)"
- },
  "AcceptableHappyInternNerfRedBlaster-HYE5E5jNwBUJvcZA": {
   "id": "AcceptableHappyInternNerfRedBlaster-HYE5E5jNwBUJvcZA",
   "lang": "en",
@@ -1162,28 +1141,6 @@
   "compil": true,
   "flash_fait_en": true,
   "compil_fait_en": true
- },
- "WildYummyHerdWutFace-ukg95D7hC-yXDbHc": {
-  "id": "WildYummyHerdWutFace-ukg95D7hC-yXDbHc",
-  "lang": "es",
-  "title": "ya se la saco padexx",
-  "url": "https://www.twitch.tv/padexxx_/clip/WildYummyHerdWutFace-ukg95D7hC-yXDbHc",
-  "created_at": "2026-12-05T05:55:00Z",
-  "streamer": "Padexxx_",
-  "streamer_id": "484728763",
-  "tier": "petit",
-  "viewers": 139,
-  "views": 29,
-  "duration": 17.6,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/80b589d7-9e89-401b-b2a5-a25a6ce7e1c5/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572694526538022942",
-  "message_id": "1578712920077107356",
-  "proposed_at": "2026-12-05T10:01:10Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le clip montre des scènes de nudité/contenu sexuel explicite dans le jeu (personnages dénudés en contexte sexuel), ce qui le rend inadapté à une publication. Le clip est peu lisible sans son, et le titre Twitch à caractère sexuel renforce le problème. Intérêt narratif faible.)",
-  "flash_fait_es": true
  },
  "ObedientHilariousSmoothieSpicyBoy-rwBX1vEVh2Lj40sV": {
   "id": "ObedientHilariousSmoothieSpicyBoy-rwBX1vEVh2Lj40sV",
@@ -10251,5 +10208,26 @@
   "message_id": "1582261304532541441",
   "proposed_at": "2026-12-15T05:01:15Z",
   "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Escena de GTA en un bar: el personaje baila con una mujer, hay pareja abrazada y un pool, pero la acción es muy tranquila, sin caos ni momento destacable. Los comentarios del chat son ilegibles sin contexto y no aportan nada claro al clip.)"
+ },
+ "OilySuspiciousPterodactylMcaT-LLK3uqNyGY2U0LUD": {
+  "id": "OilySuspiciousPterodactylMcaT-LLK3uqNyGY2U0LUD",
+  "lang": "es",
+  "title": "habla como quackity",
+  "url": "https://www.twitch.tv/roier/clip/OilySuspiciousPterodactylMcaT-LLK3uqNyGY2U0LUD",
+  "created_at": "2026-12-15T01:21:14Z",
+  "streamer": "Roier",
+  "streamer_id": "54748186",
+  "tier": "gros",
+  "viewers": 6492,
+  "views": 176,
+  "duration": 60,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7ea23317-0c27-4c50-92e0-84d3bc4c8a26/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572694526538022942",
+  "message_id": "1582276369079869531",
+  "proposed_at": "2026-12-15T06:01:16Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Gameplay GTA classique : deux personnages se promènent dans un centre commercial, entrent dans une boutique de vêtements de sport et regardent des maillots. Discussion et déambulation sans événement marquant ; l'action reste banale et le sous-titre ne permet pas de la rendre drôle sans contexte.)"
  }
 }
