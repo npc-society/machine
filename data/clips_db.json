@@ -9109,7 +9109,8 @@
   "channel": "1572689984186753136",
   "message_id": "1581944173265944651",
   "proposed_at": "2026-12-14T08:01:14Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le streamer fuslie joue à GTA : on le voit tenter de nager dans un canal et se faire tirer dessus, puis l'écran affiche « wasted ». Le titre et les réactions du chat (« this is great », « swim ») donnent du rythme, mais l'action reste assez simple.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le streamer fuslie joue à GTA : on le voit tenter de nager dans un canal et se faire tirer dessus, puis l'écran affiche « wasted ». Le titre et les réactions du chat (« this is great », « swim ») donnent du rythme, mais l'action reste assez simple.)",
+  "flash_fait_en": true
  },
  "HelpfulTriangularDragonfruitUWot-wMkxlWnxuNAuwLip": {
   "id": "HelpfulTriangularDragonfruitUWot-wMkxlWnxuNAuwLip",
@@ -9149,7 +9150,8 @@
   "status": "propose",
   "channel": "1572689984186753136",
   "message_id": "1581944204895064165",
-  "proposed_at": "2026-12-14T08:01:14Z"
+  "proposed_at": "2026-12-14T08:01:14Z",
+  "flash_fait_en": true
  },
  "JollyPuzzledRhinocerosCeilingCat--Ex7rMNb-ojonc7b": {
   "id": "JollyPuzzledRhinocerosCeilingCat--Ex7rMNb-ojonc7b",
@@ -9574,7 +9576,8 @@
   "proposed_at": "2026-12-14T21:01:13Z",
   "rendered": [
    "en"
-  ]
+  ],
+  "flash_fait_en": true
  },
  "DaintyAgitatedDonutTwitchRaid-4aoGPvhAEbd2Et-X": {
   "id": "DaintyAgitatedDonutTwitchRaid-4aoGPvhAEbd2Et-X",
