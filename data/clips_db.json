@@ -1056,28 +1056,6 @@
   "flash_fait_en": true,
   "compil_fait_en": true
  },
- "HonestRudeBasenjiPJSugar-NAw_P0dwLDCMOh1E": {
-  "id": "HonestRudeBasenjiPJSugar-NAw_P0dwLDCMOh1E",
-  "lang": "fr",
-  "title": "trotinette volante",
-  "url": "https://www.twitch.tv/adbar36/clip/HonestRudeBasenjiPJSugar-NAw_P0dwLDCMOh1E",
-  "created_at": "2026-12-05T20:26:44Z",
-  "streamer": "adbar36",
-  "streamer_id": "596287813",
-  "tier": "petit",
-  "viewers": 9,
-  "views": 25,
-  "duration": 60,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a0f65e12-9457-454c-bf95-e50f46eb0e67/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689952393666580",
-  "message_id": "1578924276210475092",
-  "proposed_at": "2026-12-06T00:01:11Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Le streamer se déplace en trottinette électrique dans un environnement GTA, poursuivi par une voiture de police, avec un petit délire autour de la trottinette. Action correcte et drôle, sans chaos majeur.)",
-  "flash_fait_fr": true
- },
  "ViscousPunchyGarlicTheRinger-T3Eg6y_lfqvuXmch": {
   "id": "ViscousPunchyGarlicTheRinger-T3Eg6y_lfqvuXmch",
   "lang": "en",
@@ -1160,27 +1138,6 @@
   "channel": "1572689984186753136",
   "message_id": "1578954484355305557",
   "proposed_at": "2026-12-06T02:01:08Z"
- },
- "SuaveCreativeAlpacaAMPEnergy-AMadxm1G2jo4ybbw": {
-  "id": "SuaveCreativeAlpacaAMPEnergy-AMadxm1G2jo4ybbw",
-  "lang": "es",
-  "title": "carrerón",
-  "url": "https://www.twitch.tv/illojuan/clip/SuaveCreativeAlpacaAMPEnergy-AMadxm1G2jo4ybbw",
-  "created_at": "2026-12-05T20:54:24Z",
-  "streamer": "IlloJuan",
-  "streamer_id": "90075649",
-  "tier": "gros",
-  "viewers": 380461,
-  "views": 161,
-  "duration": 44.9,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/aaff014a-f239-4725-a940-7e23d1eb1145/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572694526538022942",
-  "message_id": "1578954500109107202",
-  "proposed_at": "2026-12-06T02:01:08Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Carrera nocturna en GTA sobre una autopista; el streamer conduce un coche negro con franjas y hay tráfico, un coche verde y un momento de contacto/adelantamiento cerca de un cartel de 'Buckskin Wetlands Refuge'. Hay algo de acción y tensión, pero sin un desenlace espectacular claro y el audio es poco comprensible.)"
  },
  "ImpossibleFamousLasagnaPMSTwin-fJVBgEqpJvTcFEtJ": {
   "id": "ImpossibleFamousLasagnaPMSTwin-fJVBgEqpJvTcFEtJ",
@@ -10045,5 +10002,26 @@
   "message_id": "1582457577256521920",
   "proposed_at": "2026-12-15T18:01:18Z",
   "auto_ecarte": "pas du gameplay GTA (Le clip montre une streameuse face caméra dans un cadre de stream avec un fond flou (écran de carte GTA en arrière-plan, mais pas de gameplay réel visible). Elle chante « Happy Birthday » à un viewer ou à elle-même : moment sympathique mais peu d'action, incompréhensible sans le son et sans contexte.)"
+ },
+ "AmorphousTemperedQueleaTheThing-DaKcVbGgMlSiFKG6": {
+  "id": "AmorphousTemperedQueleaTheThing-DaKcVbGgMlSiFKG6",
+  "lang": "en",
+  "title": "Arthur Morgan Chihuahua",
+  "url": "https://www.twitch.tv/sepidofpersia/clip/AmorphousTemperedQueleaTheThing-DaKcVbGgMlSiFKG6",
+  "created_at": "2026-12-15T18:30:33Z",
+  "streamer": "sepidofpersia",
+  "streamer_id": "938961742",
+  "tier": "petit",
+  "viewers": 56,
+  "views": 27,
+  "duration": 59,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/99357c8f-932e-4180-a5e3-c23de4da7507/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1582502885571170369",
+  "proposed_at": "2026-12-15T21:01:18Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Le joueur, dans GTA (RDR2 visuellement), chevauche puis fait tourner un chihuahua sur un ponton, puis une autre image le montre avec un chien et un PNJ au saloon. Action légère et absurde, mais peu de chaos réel ; l'intérêt repose surtout sur le côté comique du chien et de la réaction du streamer.)"
  }
 }
