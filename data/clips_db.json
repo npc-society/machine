@@ -1056,27 +1056,6 @@
   "flash_fait_en": true,
   "compil_fait_en": true
  },
- "HotCharmingBillSwiftRage-PXmeY-lEhHcMK1HQ": {
-  "id": "HotCharmingBillSwiftRage-PXmeY-lEhHcMK1HQ",
-  "lang": "en",
-  "title": "bigfoot is a troll",
-  "url": "https://www.twitch.tv/missmikkaa/clip/HotCharmingBillSwiftRage-PXmeY-lEhHcMK1HQ",
-  "created_at": "2026-12-05T22:46:34Z",
-  "streamer": "MissMikkaa",
-  "streamer_id": "48201326",
-  "tier": "gros",
-  "viewers": 12310,
-  "views": 170,
-  "duration": 20.1,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/09bf5f76-6510-4332-b59f-7562030b61c0/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1578954454911295631",
-  "proposed_at": "2026-12-06T02:01:08Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le streamer se promène sur un ponton dans le jeu GTA, puis utilise des jumelles et découvre une créature (Bigfoot) qui surgit près de l'eau, ce qui provoque sa réaction de surprise (« Oh holy fuck! »). Le titre et la réaction donnent un moment drôle, mais l'action reste assez courte et simple.)"
- },
  "TardyIntelligentPlumberDendiFace-2-5fnm2KieJzkx0z": {
   "id": "TardyIntelligentPlumberDendiFace-2-5fnm2KieJzkx0z",
   "lang": "en",
@@ -10023,5 +10002,26 @@
   "message_id": "1582517973275381893",
   "proposed_at": "2026-12-15T22:01:19Z",
   "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Gameplay GTA : un joueur sort d'un camion-benne, un personnage en robe jaune se fait pousser puis court, et la scène se termine par une tentative de coup de pied volant. Le chaos est léger mais le rebond comique est visible.)"
+ },
+ "ProductiveDeliciousNuggetsWoofer-IiOjDXTgirRc5zI8": {
+  "id": "ProductiveDeliciousNuggetsWoofer-IiOjDXTgirRc5zI8",
+  "lang": "en",
+  "title": "GTA 6 Live 🔴 | Strip Dance Jason & Lu Teaser",
+  "url": "https://www.twitch.tv/kwesiblackslegacy/clip/ProductiveDeliciousNuggetsWoofer-IiOjDXTgirRc5zI8",
+  "created_at": "2026-12-15T21:25:06Z",
+  "streamer": "Kwesiblackslegacy",
+  "streamer_id": "980912403",
+  "tier": "petit",
+  "viewers": 2,
+  "views": 31,
+  "duration": 32.2,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c1e52e10-3583-4586-bd7a-c57d7c35ac15/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1582533104923312229",
+  "proposed_at": "2026-12-15T23:01:23Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 2/10 (Les images montrent du contenu sexuel explicite et de la nudité (scène de strip-tease dans le jeu avec interactions sexuelles suggérées, avec une mention de pourboires), ce qui n'est pas sûr pour une publication. Le clip est par ailleurs peu lisible sans son et sans contexte.)"
  }
 }
