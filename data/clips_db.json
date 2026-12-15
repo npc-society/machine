@@ -1119,27 +1119,6 @@
   "proposed_at": "2026-12-05T22:01:04Z",
   "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le jeu GTA est visible, mais la scène montre une femme en lingerie dans un contexte de strip-club virtuel, ce qui relève d'un contenu sexuel. Le titre et les messages du chat (« we want feet ») renvoient à une dynamique de fétichisme sexuel en direct. Le clip est peu intéressant sans son ni contexte, et son contenu sexuel ne convient pas à une publication sur la page.)"
  },
- "HonestRepleteBottleTwitchRaid-x0sKvZI10SqfpQvp": {
-  "id": "HonestRepleteBottleTwitchRaid-x0sKvZI10SqfpQvp",
-  "lang": "en",
-  "title": "Trucked.",
-  "url": "https://www.twitch.tv/raunchy/clip/HonestRepleteBottleTwitchRaid-x0sKvZI10SqfpQvp",
-  "created_at": "2026-12-05T17:53:30Z",
-  "streamer": "Raunchy",
-  "streamer_id": "64772673",
-  "tier": "petit",
-  "viewers": 125,
-  "views": 25,
-  "duration": 46.1,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7cc172eb-2134-486a-abce-1f11055d479c/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1578909174992080999",
-  "proposed_at": "2026-12-05T23:01:11Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Gameplay d'un jeu d'horreur en monde ouvert : le personnage est pourchassé dans des hautes herbes sombres par une créature, avec des cris 'Run! We're the prey!' et 'Get back to the truck! Go!'. Action tendue et un peu comique grâce au ton paniqué, mais peu de chaos visible et le clip reste court et sombre.)"
- },
  "HonestRudeBasenjiPJSugar-NAw_P0dwLDCMOh1E": {
   "id": "HonestRudeBasenjiPJSugar-NAw_P0dwLDCMOh1E",
   "lang": "fr",
@@ -10150,5 +10129,26 @@
   "message_id": "1582427413298810972",
   "proposed_at": "2026-12-15T16:01:19Z",
   "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Gameplay GTA visible : un personnage court puis tombe lourdement sur le bitume, près d'une clôture grillagée, avant de se relever et de faire de l'équilibre sur ce qui ressemble à un scooter électrique. Le clip est amusant mais assez court et sans grande réaction, le titre « i'm not okay » suggère une situation absurde plutôt qu'un vrai chaos.)"
+ },
+ "StormyQuaintPeafowlStrawBeary-SpvNhV8FxVrOL_vZ": {
+  "id": "StormyQuaintPeafowlStrawBeary-SpvNhV8FxVrOL_vZ",
+  "lang": "en",
+  "title": "Iza Sings “Happy Birthday to You” to Me on My Birthday",
+  "url": "https://www.twitch.tv/i_am_izanami/clip/StormyQuaintPeafowlStrawBeary-SpvNhV8FxVrOL_vZ",
+  "created_at": "2026-12-15T14:46:41Z",
+  "streamer": "I_Am_Izanami",
+  "streamer_id": "1388441120",
+  "tier": "petit",
+  "viewers": 50,
+  "views": 62,
+  "duration": 30,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/200f7a3f-9a63-4730-a295-6a149a83c37d/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1582457577256521920",
+  "proposed_at": "2026-12-15T18:01:18Z",
+  "auto_ecarte": "pas du gameplay GTA (Le clip montre une streameuse face caméra dans un cadre de stream avec un fond flou (écran de carte GTA en arrière-plan, mais pas de gameplay réel visible). Elle chante « Happy Birthday » à un viewer ou à elle-même : moment sympathique mais peu d'action, incompréhensible sans le son et sans contexte.)"
  }
 }
