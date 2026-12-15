@@ -1053,27 +1053,6 @@
   "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Gameplay de GTA visible : un personnage ouvre la portière d'une voiture rouge, un autre marche dans la rue, puis une bagarre au sol avec une femme qui plaque un homme. Le titre évoque une tentative d'atraco, et on voit un vol de véhicule (la voiture passe à l'action), avec un streamer qui réagit en face caméra. Action correcte mais sans contexte clair pour qui n'entend pas le son.)",
   "flash_fait_es": true
  },
- "SleepyRelentlessBottleCurseLit-vArNsxiEG5IdyHm_": {
-  "id": "SleepyRelentlessBottleCurseLit-vArNsxiEG5IdyHm_",
-  "lang": "en",
-  "title": "sweet guys!",
-  "url": "https://www.twitch.tv/shylily/clip/SleepyRelentlessBottleCurseLit-vArNsxiEG5IdyHm_",
-  "created_at": "2026-12-04T23:32:15Z",
-  "streamer": "Shylily",
-  "streamer_id": "100901794",
-  "tier": "gros",
-  "viewers": 5030,
-  "views": 152,
-  "duration": 30,
-  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/192b3414-f4c3-4ea6-a6c2-97170e8cd28f/landscape/thumb/thumb-0000000000-480x272.jpg",
-  "game": "Grand Theft Auto VI",
-  "category": "drole",
-  "status": "propose",
-  "channel": "1572689984186753136",
-  "message_id": "1578607187444502599",
-  "proposed_at": "2026-12-05T03:01:11Z",
-  "auto_ecarte": "nudité repérée, pas de facecam pour la version censurée (Le clip montre le jeu GTA mais l'écran est dominé par des personnages masculins entièrement nus ou en sous-vêtements minimes dans une scène de club à caractère sexuel explicite (danseurs, billets glissés, 'Make it Rain'). Contenu sexuel visible, donc non publiable en l'état. Action peu lisible et peu intéressante sans le son.)"
- },
  "SillyFunFloofNerfRedBlaster-5y-wjbzUR1L9rOJ3": {
   "id": "SillyFunFloofNerfRedBlaster-5y-wjbzUR1L9rOJ3",
   "lang": "en",
@@ -10150,5 +10129,47 @@
   "rendered": [
    "en"
   ]
+ },
+ "BombasticMotionlessHabaneroRuleFive-OSwtJQlcGIWjt0WW": {
+  "id": "BombasticMotionlessHabaneroRuleFive-OSwtJQlcGIWjt0WW",
+  "lang": "en",
+  "title": "10/10 book in GTA 6",
+  "url": "https://www.twitch.tv/theanna/clip/BombasticMotionlessHabaneroRuleFive-OSwtJQlcGIWjt0WW",
+  "created_at": "2026-12-14T19:05:23Z",
+  "streamer": "TheAnna",
+  "streamer_id": "65000554",
+  "tier": "petit",
+  "viewers": 35,
+  "views": 26,
+  "duration": 60,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/56bda8ab-7c35-4069-abf8-330972cf9b02/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1582185823997001809",
+  "proposed_at": "2026-12-15T00:01:25Z",
+  "auto_ecarte": "pas du gameplay GTA (Le streamer lit un livre (une page affichée à l'écran) tout en réagissant face caméra ; aucune action de jeu GTA visible, seulement une lecture calme avec quelques réactions. Peu de chose se passe, et le clip est incompréhensible sans le titre.)"
+ },
+ "HeartlessJollyAlmondTF2John-S_CRMFy59sguNWRH": {
+  "id": "HeartlessJollyAlmondTF2John-S_CRMFy59sguNWRH",
+  "lang": "en",
+  "title": "foiled by the foliage",
+  "url": "https://www.twitch.tv/glenjrobinson/clip/HeartlessJollyAlmondTF2John-S_CRMFy59sguNWRH",
+  "created_at": "2026-12-14T20:47:28Z",
+  "streamer": "GlenJRobinson",
+  "streamer_id": "225145230",
+  "tier": "petit",
+  "viewers": 171,
+  "views": 25,
+  "duration": 47.7,
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/768f5982-9cbf-4209-a5bf-59e478c1dff1/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "game": "Grand Theft Auto VI",
+  "category": "drole",
+  "status": "propose",
+  "channel": "1572689984186753136",
+  "message_id": "1582185843093934231",
+  "proposed_at": "2026-12-15T00:01:25Z",
+  "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Le clip montre un joueur qui conduit un pick-up dans GTA, avec un chat qui réagit à un accident de voiture dans la végétation. C'est correct mais sans grand chaos, l'action reste modeste et le contexte du chat (remarques sur un 'murder' et une tête écrasée) donne un peu d'humour.)"
  }
 }
