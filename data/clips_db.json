@@ -9031,7 +9031,8 @@
   "proposed_at": "2026-12-14T22:01:21Z",
   "rendered": [
    "en"
-  ]
+  ],
+  "flash_fait_en": true
  },
  "BombasticMotionlessHabaneroRuleFive-OSwtJQlcGIWjt0WW": {
   "id": "BombasticMotionlessHabaneroRuleFive-OSwtJQlcGIWjt0WW",
@@ -9240,7 +9241,8 @@
   "channel": "1572694526538022942",
   "message_id": "1582231083796271235",
   "proposed_at": "2026-12-15T03:01:16Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Gameplay de GTA visible : un personnage vole des billets dans une banque en plein braquage, avec des gardes qui arrivent et une grenade. Le clip est léger et drôle, avec des répliques en espagnol qui accompagnent l'action.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Gameplay de GTA visible : un personnage vole des billets dans une banque en plein braquage, avec des gardes qui arrivent et une grenade. Le clip est léger et drôle, avec des répliques en espagnol qui accompagnent l'action.)",
+  "flash_fait_es": true
  },
  "BlushingChillyHyenaRlyTho-9uGJa-jMocS8zk4N": {
   "id": "BlushingChillyHyenaRlyTho-9uGJa-jMocS8zk4N",
@@ -9727,7 +9729,8 @@
   "channel": "1572689984186753136",
   "message_id": "1582563335256154264",
   "proposed_at": "2026-12-16T01:01:28Z",
-  "compil": true
+  "compil": true,
+  "flash_fait_en": true
  },
  "DrabArborealSkirretPanicVis-IcVHZIL88qupT9me": {
   "id": "DrabArborealSkirretPanicVis-IcVHZIL88qupT9me",
@@ -9832,7 +9835,8 @@
   "channel": "1572694526538022942",
   "message_id": "1582608612352860252",
   "proposed_at": "2026-12-16T04:01:19Z",
-  "auto_ecarte": "pas du gameplay GTA (Le clip montre surtout un streamer face caméra qui réagit, un écran de menu de Xbox avec la bannière GTA VI, puis des images fixes d'artwork du jeu et un écran d'attente. Il n'y a pas de gameplay réel, l'action est quasi nulle et le contexte est peu compréhensible sans le son.)"
+  "auto_ecarte": "pas du gameplay GTA (Le clip montre surtout un streamer face caméra qui réagit, un écran de menu de Xbox avec la bannière GTA VI, puis des images fixes d'artwork du jeu et un écran d'attente. Il n'y a pas de gameplay réel, l'action est quasi nulle et le contexte est peu compréhensible sans le son.)",
+  "flash_fait_es": true
  },
  "SavoryTemperedEndiveSaltBae-FBpCbOuWjAH_YkiX": {
   "id": "SavoryTemperedEndiveSaltBae-FBpCbOuWjAH_YkiX",
@@ -9958,7 +9962,8 @@
   "channel": "1572694526538022942",
   "message_id": "1582638799589212231",
   "proposed_at": "2026-12-16T06:01:18Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Gameplay de GTA visible, mais le clip est surtout une discussion avec un PNJ résident dans la rue et un chat qui réclame une cigarette ; peu d'action ni de chaos, et le sous-titre est peu compréhensible sans contexte.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Gameplay de GTA visible, mais le clip est surtout une discussion avec un PNJ résident dans la rue et un chat qui réclame une cigarette ; peu d'action ni de chaos, et le sous-titre est peu compréhensible sans contexte.)",
+  "flash_fait_es": true
  },
  "HilariousTubularChinchillaPanicBasket-y8OjSlJmPYmFkkR_": {
   "id": "HilariousTubularChinchillaPanicBasket-y8OjSlJmPYmFkkR_",
@@ -9979,7 +9984,8 @@
   "channel": "1572689984186753136",
   "message_id": "1582653889801625724",
   "proposed_at": "2026-12-16T07:01:26Z",
-  "auto_ecarte": "pas du gameplay GTA (Le streamer réagit face caméra à ce qui semble être le générique de fin ou un écran de crédits de GTA, avec des listes de noms de l'équipe de développement (Audio Development Support, Game Design, Missions, World & Content). Aucun gameplay réel n'est montré, le contenu est peu spectaculaire et sans contexte audio clair, donc peu intéressant pour un scroll.)"
+  "auto_ecarte": "pas du gameplay GTA (Le streamer réagit face caméra à ce qui semble être le générique de fin ou un écran de crédits de GTA, avec des listes de noms de l'équipe de développement (Audio Development Support, Game Design, Missions, World & Content). Aucun gameplay réel n'est montré, le contenu est peu spectaculaire et sans contexte audio clair, donc peu intéressant pour un scroll.)",
+  "flash_fait_en": true
  },
  "ArbitraryKnottyNostrilCoolStoryBro-MRe7ToqGxOzjRm1J": {
   "id": "ArbitraryKnottyNostrilCoolStoryBro-MRe7ToqGxOzjRm1J",
