@@ -8592,7 +8592,8 @@
   "channel": "1572689952393666580",
   "message_id": "1582623659162476698",
   "proposed_at": "2026-12-16T05:01:15Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le streamer est dans un bateau qui se dirige vers des mangroves et s'y échoue. Le clip est surtout une discussion face caméra avec peu d'action, et le son n'est pas clair, donc l'intérêt est limité sans contexte.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le streamer est dans un bateau qui se dirige vers des mangroves et s'y échoue. Le clip est surtout une discussion face caméra avec peu d'action, et le son n'est pas clair, donc l'intérêt est limité sans contexte.)",
+  "flash_fait_fr": true
  },
  "AssiduousAthleticPassionfruitImGlitch-JwGvP1IsfDNJzhGt": {
   "id": "AssiduousAthleticPassionfruitImGlitch-JwGvP1IsfDNJzhGt",
@@ -9015,7 +9016,8 @@
   "channel": "1572689952393666580",
   "message_id": "1582835082572337249",
   "proposed_at": "2026-12-16T19:01:26Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le clip montre du gameplay GTA : un braquage de bijouterie qui tourne mal, une fusillade avec la police, puis une course-poursuite en voiture avec collision et un bus en travers de la route. Il se passe une vraie escalade de chaos, mais sans moment vraiment exceptionnel ou réaction forte.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le clip montre du gameplay GTA : un braquage de bijouterie qui tourne mal, une fusillade avec la police, puis une course-poursuite en voiture avec collision et un bus en travers de la route. Il se passe une vraie escalade de chaos, mais sans moment vraiment exceptionnel ou réaction forte.)",
+  "flash_fait_fr": true
  },
  "RelentlessToughPangolinFunRun-5P9wxw-YJkzoc4AL": {
   "id": "RelentlessToughPangolinFunRun-5P9wxw-YJkzoc4AL",
@@ -9140,7 +9142,8 @@
   "status": "propose",
   "channel": "1572689984186753136",
   "message_id": "1582910607840125033",
-  "proposed_at": "2026-12-17T00:01:24Z"
+  "proposed_at": "2026-12-17T00:01:24Z",
+  "flash_fait_en": true
  },
  "EnchantingWanderingDootDancingBaby-7kQ7-OVVb1MhFZWz": {
   "id": "EnchantingWanderingDootDancingBaby-7kQ7-OVVb1MhFZWz",
@@ -9224,7 +9227,8 @@
   "proposed_at": "2026-12-17T00:01:24Z",
   "rendered": [
    "es"
-  ]
+  ],
+  "flash_fait_es": true
  },
  "TsundereBoringEagleKippa-XGWvgbWgxYhHN-kV": {
   "id": "TsundereBoringEagleKippa-XGWvgbWgxYhHN-kV",
@@ -9307,7 +9311,8 @@
   "channel": "1572689984186753136",
   "message_id": "1582940735223636029",
   "proposed_at": "2026-12-17T02:01:11Z",
-  "auto_ecarte": "pas du gameplay GTA (Le streamer parle face caméra dans un décor d'intérieur, avec un chat Twitch défilant en permanence. On ne voit aucun gameplay GTA, seulement une discussion sans action visible ni propos clair, donc le clip est peu intéressant sans le son.)"
+  "auto_ecarte": "pas du gameplay GTA (Le streamer parle face caméra dans un décor d'intérieur, avec un chat Twitch défilant en permanence. On ne voit aucun gameplay GTA, seulement une discussion sans action visible ni propos clair, donc le clip est peu intéressant sans le son.)",
+  "flash_fait_en": true
  },
  "HonestLachrymoseKalePicoMause-KmUEEMHsYPAGBZ3i": {
   "id": "HonestLachrymoseKalePicoMause-KmUEEMHsYPAGBZ3i",
@@ -9536,7 +9541,8 @@
   "channel": "1572694526538022942",
   "message_id": "1582986114300383263",
   "proposed_at": "2026-12-17T05:01:26Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le jeu GTA est bien visible, mais l'action est quasi nulle : un véhicule garé devant un magasin, le streamer discute en face caméra avec le chat et parle de touches et de phares. Aucun événement marquant, peu compréhensible sans le son.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le jeu GTA est bien visible, mais l'action est quasi nulle : un véhicule garé devant un magasin, le streamer discute en face caméra avec le chat et parle de touches et de phares. Aucun événement marquant, peu compréhensible sans le son.)",
+  "flash_fait_es": true
  },
  "BashfulFrozenSageArsonNoSexy-ZPmT9rJUtAe3GV-s": {
   "id": "BashfulFrozenSageArsonNoSexy-ZPmT9rJUtAe3GV-s",
@@ -9557,7 +9563,8 @@
   "channel": "1572689984186753136",
   "message_id": "1583001155879837839",
   "proposed_at": "2026-12-17T06:01:21Z",
-  "auto_ecarte": "pas du gameplay GTA (Plusieurs personnes assises dans un salon gaming, réagissant en rire face caméra. Aucun gameplay GTA visible, pas d'action identifiable, et le contenu n'est pas compréhensible sans le son.)"
+  "auto_ecarte": "pas du gameplay GTA (Plusieurs personnes assises dans un salon gaming, réagissant en rire face caméra. Aucun gameplay GTA visible, pas d'action identifiable, et le contenu n'est pas compréhensible sans le son.)",
+  "flash_fait_en": true
  },
  "SpineyShortHorseradishVoteYea-H-8NJUtkOiI-2lYX": {
   "id": "SpineyShortHorseradishVoteYea-H-8NJUtkOiI-2lYX",
@@ -9619,7 +9626,8 @@
   "channel": "1572694526538022942",
   "message_id": "1583001200725336180",
   "proposed_at": "2026-12-17T06:01:21Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Escena de GTA con dos personajes en un interior oscuro: un hombre con gorra y otro con camisa de camuflaje. Se oyen diálogos sobre levantarse y 'ya lo...', pero el sentido no queda claro sin el audio completo, y el clip no muestra una acción llamativa. Sin contexto, es bastante banal.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Escena de GTA con dos personajes en un interior oscuro: un hombre con gorra y otro con camisa de camuflaje. Se oyen diálogos sobre levantarse y 'ya lo...', pero el sentido no queda claro sin el audio completo, y el clip no muestra una acción llamativa. Sin contexto, es bastante banal.)",
+  "flash_fait_es": true
  },
  "GeniusAmusedRatTebowing-y-vzxkwwbriAZw5h": {
   "id": "GeniusAmusedRatTebowing-y-vzxkwwbriAZw5h",
@@ -9913,7 +9921,8 @@
   "channel": "1572689952393666580",
   "message_id": "1583167258287673587",
   "proposed_at": "2026-12-17T17:01:19Z",
-  "auto_ecarte": "nudité repérée, pas de facecam pour la version censurée (Gameplay GTA visible (conduite dans la ville, poursuite de véhicules), mais le personnage féminin affiché à l'écran est dénudé (haut très découvert) sur plusieurs images, ce qui impose un signalement de nudité. Action peu marquante : un joueur en incrustation suit et interpelle un véhicule, sans chaos ni exploit notable, et le son n'est pas compréhensible.)"
+  "auto_ecarte": "nudité repérée, pas de facecam pour la version censurée (Gameplay GTA visible (conduite dans la ville, poursuite de véhicules), mais le personnage féminin affiché à l'écran est dénudé (haut très découvert) sur plusieurs images, ce qui impose un signalement de nudité. Action peu marquante : un joueur en incrustation suit et interpelle un véhicule, sans chaos ni exploit notable, et le son n'est pas compréhensible.)",
+  "flash_fait_fr": true
  },
  "StrongWittyTruffleHumbleLife-nNSLPvT9k5gQ9gM4": {
   "id": "StrongWittyTruffleHumbleLife-nNSLPvT9k5gQ9gM4",
