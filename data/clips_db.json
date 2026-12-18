@@ -8146,7 +8146,8 @@
   "channel": "1572694526538022942",
   "message_id": "1582955894709420096",
   "proposed_at": "2026-12-17T03:01:16Z",
-  "auto_ecarte": "nudité repérée, pas de facecam pour la version censurée (Le clip montre un personnage de GTA entièrement nu ou partiellement dénudé dans une scène à caractère sexuel suggéré (décor de club, tableau érotique rouge, personnage masculin nu). Le contenu n'est pas adapté à une publication grand public et le rythme reste peu dynamique, sans action marquante ni réaction forte.)"
+  "auto_ecarte": "nudité repérée, pas de facecam pour la version censurée (Le clip montre un personnage de GTA entièrement nu ou partiellement dénudé dans une scène à caractère sexuel suggéré (décor de club, tableau érotique rouge, personnage masculin nu). Le contenu n'est pas adapté à une publication grand public et le rythme reste peu dynamique, sans action marquante ni réaction forte.)",
+  "flash_fait_es": true
  },
  "ArtsyCoweringFishPRChase-baOQwtYM5ScoYQFx": {
   "id": "ArtsyCoweringFishPRChase-baOQwtYM5ScoYQFx",
@@ -9200,7 +9201,8 @@
   "channel": "1572689984186753136",
   "message_id": "1583303241217605723",
   "proposed_at": "2026-12-18T02:01:37Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Gameplay GTA en conduite de nuit avec une voiture customisée : on voit une voiture décorée qui roule en ville, un bus à proximité, puis un saut/une rampe évoqués (« as I ramped », « there's the shifter ») et une indication 'Stunt Jumps 14/130'. Action modérée, rien de vraiment spectaculaire visible dans les images, et le contexte oral est peu clair. Le titre « That was a Knock! » suggère un moment drôle qu'on ne voit pas nettement.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Gameplay GTA en conduite de nuit avec une voiture customisée : on voit une voiture décorée qui roule en ville, un bus à proximité, puis un saut/une rampe évoqués (« as I ramped », « there's the shifter ») et une indication 'Stunt Jumps 14/130'. Action modérée, rien de vraiment spectaculaire visible dans les images, et le contexte oral est peu clair. Le titre « That was a Knock! » suggère un moment drôle qu'on ne voit pas nettement.)",
+  "flash_fait_en": true
  },
  "FurtiveDarlingStingrayRaccAttack-BBZr0WBgNR2QXc69": {
   "id": "FurtiveDarlingStingrayRaccAttack-BBZr0WBgNR2QXc69",
@@ -9327,7 +9329,8 @@
   "channel": "1572694526538022942",
   "message_id": "1583318363529285825",
   "proposed_at": "2026-12-18T03:01:40Z",
-  "compil": true
+  "compil": true,
+  "flash_fait_es": true
  },
  "PleasantSuaveCoffeeWholeWheat-1-giJVBLP-96UBiI": {
   "id": "PleasantSuaveCoffeeWholeWheat-1-giJVBLP-96UBiI",
@@ -9473,7 +9476,8 @@
   "channel": "1572694526538022942",
   "message_id": "1583363587282444421",
   "proposed_at": "2026-12-18T06:01:17Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Gameplay de GTA avec un personnage en costume qui tire dans un hall (VICE CIVIC CENTER), fusillade et un PNJ ensanglentado dans un ascensor. Action correcta con algo de caos, pero sin contexto claro de qué pasa exactamente.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Gameplay de GTA avec un personnage en costume qui tire dans un hall (VICE CIVIC CENTER), fusillade et un PNJ ensanglentado dans un ascensor. Action correcta con algo de caos, pero sin contexto claro de qué pasa exactamente.)",
+  "flash_fait_es": true
  },
  "EntertainingSwissGrouseNotLikeThis-XpW8W_FuDkvaZtIG": {
   "id": "EntertainingSwissGrouseNotLikeThis-XpW8W_FuDkvaZtIG",
@@ -9578,7 +9582,8 @@
   "status": "propose",
   "channel": "1572689984186753136",
   "message_id": "1583393785595957330",
-  "proposed_at": "2026-12-18T08:01:23Z"
+  "proposed_at": "2026-12-18T08:01:23Z",
+  "flash_fait_en": true
  },
  "AdventurousFamousClintmullinsNomNom-pDj3Wt5ZV_sueImY": {
   "id": "AdventurousFamousClintmullinsNomNom-pDj3Wt5ZV_sueImY",
@@ -9894,7 +9899,8 @@
   "channel": "1572689984186753136",
   "message_id": "1583514577889394689",
   "proposed_at": "2026-12-18T16:01:29Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le clip montre le jeu GTA (sélection de vêtements dans une boutique), mais les images 1 et 2 présentent un contenu à caractère sexuel suggestif (personnage en mini-jupe très courte, cadrage centré sur les jambes et le bas du corps) et le titre (« did he just 'come on' me? ») fait référence à une avance sexuelle, ce qui n'est pas adapté à une publication. Il ne se passe pas grand-chose d'autre : shopping de vêtements et réactions face caméra, sans chaos ni exploit notable.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Le clip montre le jeu GTA (sélection de vêtements dans une boutique), mais les images 1 et 2 présentent un contenu à caractère sexuel suggestif (personnage en mini-jupe très courte, cadrage centré sur les jambes et le bas du corps) et le titre (« did he just 'come on' me? ») fait référence à une avance sexuelle, ce qui n'est pas adapté à une publication. Il ne se passe pas grand-chose d'autre : shopping de vêtements et réactions face caméra, sans chaos ni exploit notable.)",
+  "flash_fait_en": true
  },
  "TawdryCrackyClipsmomMVGame-cVTcb36PFN0bieCA": {
   "id": "TawdryCrackyClipsmomMVGame-cVTcb36PFN0bieCA",
