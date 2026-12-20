@@ -5882,7 +5882,8 @@
   "message_id": "1582563335256154264",
   "proposed_at": "2026-12-16T01:01:28Z",
   "compil": true,
-  "flash_fait_en": true
+  "flash_fait_en": true,
+  "compil_fait_en": true
  },
  "DrabArborealSkirretPanicVis-IcVHZIL88qupT9me": {
   "id": "DrabArborealSkirretPanicVis-IcVHZIL88qupT9me",
@@ -8357,7 +8358,8 @@
   "message_id": "1583393833893498963",
   "proposed_at": "2026-12-18T08:01:23Z",
   "compil": true,
-  "flash_fait_en": true
+  "flash_fait_en": true,
+  "compil_fait_en": true
  },
  "ColdbloodedSpookyHummingbirdSwiftRage-BieocPPSBjJI0sJB": {
   "id": "ColdbloodedSpookyHummingbirdSwiftRage-BieocPPSBjJI0sJB",
@@ -8882,7 +8884,8 @@
   "channel": "1572689984186753136",
   "message_id": "1584089986813136910",
   "proposed_at": "2026-12-20T06:07:44Z",
-  "compil": true
+  "compil": true,
+  "compil_fait_en": true
  },
  "PricklyLittleAntelopeHumbleLife-QcDtgD6LlB6m4bfm": {
   "id": "PricklyLittleAntelopeHumbleLife-QcDtgD6LlB6m4bfm",
