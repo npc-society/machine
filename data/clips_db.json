@@ -8760,7 +8760,8 @@
   "channel": "1572689984186753136",
   "message_id": "1583967356219039746",
   "proposed_at": "2026-12-19T22:00:37Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le streamer conduit un pick-up dans GTA, s'arrête brusquement, un personnage se retrouve étalé sur la route puis court après le véhicule. Le chat se moque de l'absence de freins. Action claire et un peu absurde, sans contenu problématique.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le streamer conduit un pick-up dans GTA, s'arrête brusquement, un personnage se retrouve étalé sur la route puis court après le véhicule. Le chat se moque de l'absence de freins. Action claire et un peu absurde, sans contenu problématique.)",
+  "flash_fait_en": true
  },
  "SpeedyDirtyHorseradishBudBlast-HIO8vESmdaAI1LOL": {
   "id": "SpeedyDirtyHorseradishBudBlast-HIO8vESmdaAI1LOL",
@@ -8781,7 +8782,8 @@
   "channel": "1572689984186753136",
   "message_id": "1583967371562065941",
   "proposed_at": "2026-12-19T22:00:37Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Le streamer enchaîne des trajets en trottinette électrique dans GTA, passe devant une Porsche décapotable, puis descend de la trottinette pour interagir avec le véhicule. Action légère et lisible, sans réaction forte ni chaos marqué.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Le streamer enchaîne des trajets en trottinette électrique dans GTA, passe devant une Porsche décapotable, puis descend de la trottinette pour interagir avec le véhicule. Action légère et lisible, sans réaction forte ni chaos marqué.)",
+  "flash_fait_en": true
  },
  "VainSeductiveKangarooFreakinStinkin-sAmyQ_IaQBNDJItn": {
   "id": "VainSeductiveKangarooFreakinStinkin-sAmyQ_IaQBNDJItn",
@@ -8885,7 +8887,8 @@
   "message_id": "1584089986813136910",
   "proposed_at": "2026-12-20T06:07:44Z",
   "compil": true,
-  "compil_fait_en": true
+  "compil_fait_en": true,
+  "flash_fait_en": true
  },
  "PricklyLittleAntelopeHumbleLife-QcDtgD6LlB6m4bfm": {
   "id": "PricklyLittleAntelopeHumbleLife-QcDtgD6LlB6m4bfm",
