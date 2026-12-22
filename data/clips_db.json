@@ -7677,7 +7677,8 @@
   "status": "propose",
   "channel": "1572689984186753136",
   "message_id": "1584467488312266836",
-  "proposed_at": "2026-12-21T07:07:50Z"
+  "proposed_at": "2026-12-21T07:07:50Z",
+  "flash_fait_en": true
  },
  "ObliviousConcernedPineappleCopyThis-oMMewQMkk2Jz8D-R": {
   "id": "ObliviousConcernedPineappleCopyThis-oMMewQMkk2Jz8D-R",
@@ -7698,7 +7699,8 @@
   "channel": "1572689984186753136",
   "message_id": "1584618723812053245",
   "proposed_at": "2026-12-21T17:08:55Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Gameplay GTA : le personnage braque une voiture avec une femme au volant, la scène dégénère, puis le joueur tire sur une passante qui s'enfuit. Ton comique avec la voix off « don't rob an old lady », mais l'action reste assez courte et peu lisible sans le son.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Gameplay GTA : le personnage braque une voiture avec une femme au volant, la scène dégénère, puis le joueur tire sur une passante qui s'enfuit. Ton comique avec la voix off « don't rob an old lady », mais l'action reste assez courte et peu lisible sans le son.)",
+  "flash_fait_en": true
  },
  "HeadstrongCrypticLousePupper-XHAbaRujVvVGGfNQ": {
   "id": "HeadstrongCrypticLousePupper-XHAbaRujVvVGGfNQ",
@@ -7719,6 +7721,7 @@
   "channel": "1572689984186753136",
   "message_id": "1584618739473850452",
   "proposed_at": "2026-12-21T17:08:55Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Gameplay GTA en mode infiltration/furtif : le personnage se cache derrière des conteneurs et des caisses, avec un dialogue tournant autour d'un bruit suspect (« what that noise? », « I don't know »). Il se passe peu d'action spectaculaire, et le clip reste assez banal sans le son complet ; un PNJ en tenue rouge passe brièvement, sans véritable événement.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Gameplay GTA en mode infiltration/furtif : le personnage se cache derrière des conteneurs et des caisses, avec un dialogue tournant autour d'un bruit suspect (« what that noise? », « I don't know »). Il se passe peu d'action spectaculaire, et le clip reste assez banal sans le son complet ; un PNJ en tenue rouge passe brièvement, sans véritable événement.)",
+  "flash_fait_en": true
  }
 }
