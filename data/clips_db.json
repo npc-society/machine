@@ -6580,7 +6580,8 @@
   "status": "propose",
   "channel": "1572689984186753136",
   "message_id": "1585191841798684845",
-  "proposed_at": "2026-12-23T07:06:17Z"
+  "proposed_at": "2026-12-23T07:06:17Z",
+  "flash_fait_en": true
  },
  "BoredSpicyCheesecakeEleGiggle-YpgujETb_NVTczOk": {
   "id": "BoredSpicyCheesecakeEleGiggle-YpgujETb_NVTczOk",
@@ -6601,7 +6602,8 @@
   "channel": "1572689984186753136",
   "message_id": "1585191858836086858",
   "proposed_at": "2026-12-23T07:06:17Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Gameplay of a Roblox-style football game (the on-screen HUD and 'CAUGHT!' scoreboard suggest a sports sim, not GTA). Mostly running around, a player gets tackled/caught, a short sequence of characters milling about. Little clear action and no audible content, so it's hard to follow without context.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Gameplay of a Roblox-style football game (the on-screen HUD and 'CAUGHT!' scoreboard suggest a sports sim, not GTA). Mostly running around, a player gets tackled/caught, a short sequence of characters milling about. Little clear action and no audible content, so it's hard to follow without context.)",
+  "flash_fait_en": true
  },
  "WanderingTiredPoxYee-JezML5zwFH1wUY2C": {
   "id": "WanderingTiredPoxYee-JezML5zwFH1wUY2C",
@@ -6621,6 +6623,7 @@
   "status": "propose",
   "channel": "1572689984186753136",
   "message_id": "1585191873658621985",
-  "proposed_at": "2026-12-23T07:06:17Z"
+  "proposed_at": "2026-12-23T07:06:17Z",
+  "flash_fait_en": true
  }
 }
