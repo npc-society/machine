@@ -5417,7 +5417,8 @@
   "channel": "1572689984186753136",
   "message_id": "1585191828037050531",
   "proposed_at": "2026-12-23T07:06:17Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Gameplay GTA visible : un personnage en t-shirt rose, accompagné d'une autre joueuse, prend une trottinette électrique, roule dans la rue, puis tombe lourdement sur le trottoir (\"faceplant\"). Pas de nudité ni de contenu problématique ; l'humour vient de la chute et de la réaction du chat.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Gameplay GTA visible : un personnage en t-shirt rose, accompagné d'une autre joueuse, prend une trottinette électrique, roule dans la rue, puis tombe lourdement sur le trottoir (\"faceplant\"). Pas de nudité ni de contenu problématique ; l'humour vient de la chute et de la réaction du chat.)",
+  "flash_fait_en": true
  },
  "EnticingSmellyBadgerBatChest-B1LiCU9gWoTzJZfs": {
   "id": "EnticingSmellyBadgerBatChest-B1LiCU9gWoTzJZfs",
@@ -5502,7 +5503,8 @@
   "channel": "1572689984186753136",
   "message_id": "1585557516354584638",
   "proposed_at": "2026-12-24T07:19:24Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Gameplay GTA : un personnage torse nu en pantalon rouge monte sur un rebord de toit en compagnie d'autres personnages, puis tombe et glisse le long d'un mur avant de se retrouver au sol dans la rue. Action légère et un peu absurde, mais peu intense et sans contexte clair, le son n'étant pas compréhensible.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 4/10 (Gameplay GTA : un personnage torse nu en pantalon rouge monte sur un rebord de toit en compagnie d'autres personnages, puis tombe et glisse le long d'un mur avant de se retrouver au sol dans la rue. Action légère et un peu absurde, mais peu intense et sans contexte clair, le son n'étant pas compréhensible.)",
+  "flash_fait_en": true
  },
  "GiftedZealousSkirretCorgiDerp-lBvPRAAfbvqZZXxZ": {
   "id": "GiftedZealousSkirretCorgiDerp-lBvPRAAfbvqZZXxZ",
@@ -5523,6 +5525,7 @@
   "channel": "1572689984186753136",
   "message_id": "1585557531307151484",
   "proposed_at": "2026-12-24T07:19:24Z",
-  "auto_ecarte": "contenu à risque (Le clip montre du gameplay GTA (personnage à l'extérieur d'un immeuble, puis dans une cage d'escalier avec un PNJ en costume), mais le streamer a ajouté un sous-titre à caractère sexuel explicite (« Hey, babe, wanna do something? big dick at? ») et les images 1 et 2 contiennent des propos sexuels reproduits à l'écran. Le contenu n'est pas exploitable tel quel pour une page grand public. L'action reste peu lisible et le clip dépend d'un dialogue incompréhensible sans contexte, d'où un score faible.)"
+  "auto_ecarte": "contenu à risque (Le clip montre du gameplay GTA (personnage à l'extérieur d'un immeuble, puis dans une cage d'escalier avec un PNJ en costume), mais le streamer a ajouté un sous-titre à caractère sexuel explicite (« Hey, babe, wanna do something? big dick at? ») et les images 1 et 2 contiennent des propos sexuels reproduits à l'écran. Le contenu n'est pas exploitable tel quel pour une page grand public. L'action reste peu lisible et le clip dépend d'un dialogue incompréhensible sans contexte, d'où un score faible.)",
+  "flash_fait_en": true
  }
 }
