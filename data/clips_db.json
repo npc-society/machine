@@ -3468,7 +3468,8 @@
   "status": "propose",
   "channel": "1572689984186753136",
   "message_id": "1586459712172597310",
-  "proposed_at": "2026-12-26T19:04:20Z"
+  "proposed_at": "2026-12-26T19:04:20Z",
+  "flash_fait_en": true
  },
  "ThankfulGlamorousPorcupineStinkyCheese-mG6z5SN26KFLhwS9": {
   "id": "ThankfulGlamorousPorcupineStinkyCheese-mG6z5SN26KFLhwS9",
@@ -3551,7 +3552,8 @@
   "channel": "1572689984186753136",
   "message_id": "1586571293413871697",
   "proposed_at": "2026-12-27T02:27:41Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le clip montre une poursuite policière sur un pont dans GTA : le joueur percute des voitures de police, un véhicule explose, puis l'écran affiche « wasted ». Le streamer réagit en face caméra avec des messages chat tournés en dérision. Action réelle et chaotique, mais le contexte reste limité sans le son.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 6/10 (Le clip montre une poursuite policière sur un pont dans GTA : le joueur percute des voitures de police, un véhicule explose, puis l'écran affiche « wasted ». Le streamer réagit en face caméra avec des messages chat tournés en dérision. Action réelle et chaotique, mais le contexte reste limité sans le son.)",
+  "flash_fait_en": true
  },
  "BlightedSmilingCheetahBloodTrail-8IpU8pMsWtI34hV8": {
   "id": "BlightedSmilingCheetahBloodTrail-8IpU8pMsWtI34hV8",
@@ -3593,7 +3595,8 @@
   "channel": "1572689984186753136",
   "message_id": "1586675483913883750",
   "proposed_at": "2026-12-27T09:21:47Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Gameplay GTA-like sur serveur 5ive (roleplay) : un personnage est pris pour cible, un autre personnage sort une arme et tire, et le chat réagit fortement (« COME HEREEE », « OH MY GOD »). Action et chaos présents, mais la séquence reste assez courte et peu lisible sans contexte.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 5/10 (Gameplay GTA-like sur serveur 5ive (roleplay) : un personnage est pris pour cible, un autre personnage sort une arme et tire, et le chat réagit fortement (« COME HEREEE », « OH MY GOD »). Action et chaos présents, mais la séquence reste assez courte et peu lisible sans contexte.)",
+  "flash_fait_en": true
  },
  "FreezingSullenWheelHassaanChop-tUK5vDaoy7VIDqce": {
   "id": "FreezingSullenWheelHassaanChop-tUK5vDaoy7VIDqce",
