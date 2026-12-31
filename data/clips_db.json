@@ -2098,7 +2098,8 @@
   "status": "propose",
   "channel": "1572689984186753136",
   "message_id": "1587914496913965137",
-  "proposed_at": "2026-12-30T19:25:00Z"
+  "proposed_at": "2026-12-30T19:25:00Z",
+  "flash_fait_en": true
  },
  "DirtySpineyShrewYouDontSay-Ka15n1iJXAaw6Hlt": {
   "id": "DirtySpineyShrewYouDontSay-Ka15n1iJXAaw6Hlt",
@@ -2140,7 +2141,8 @@
   "channel": "1572689984186753136",
   "message_id": "1588317770419019877",
   "proposed_at": "2026-12-31T22:07:41Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le clip est du gameplay GTA avec un incrustation webcam. Les images 4 à 6 montrent une scène sexuelle explicite dans un véhicule : une personne sur les genoux d'une autre au volant, avec le sous-titre « Get... off me! » puis « Fuck... Get... out! ». Ce contenu sexuel explicite rend le clip non publiable. Le reste (route, voiture qui roule) est banal et peu intelligible sans contexte.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le clip est du gameplay GTA avec un incrustation webcam. Les images 4 à 6 montrent une scène sexuelle explicite dans un véhicule : une personne sur les genoux d'une autre au volant, avec le sous-titre « Get... off me! » puis « Fuck... Get... out! ». Ce contenu sexuel explicite rend le clip non publiable. Le reste (route, voiture qui roule) est banal et peu intelligible sans contexte.)",
+  "flash_fait_en": true
  },
  "AgitatedRenownedYamFloof-Rg8_MO-4WaWR650P": {
   "id": "AgitatedRenownedYamFloof-Rg8_MO-4WaWR650P",
@@ -2161,6 +2163,7 @@
   "channel": "1572689984186753136",
   "message_id": "1588317787640565935",
   "proposed_at": "2026-12-31T22:07:41Z",
-  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le personnage de GTA 6 essaie une robe slip satin dans une boutique et se tient debout, sans action marquante ; le streamer réagit face caméra sans grand moment fort. Le clip est très peu d'action, sans sens clair sans le contexte du titre.)"
+  "auto_ecarte": "pas assez drôle/intéressant : 3/10 (Le personnage de GTA 6 essaie une robe slip satin dans une boutique et se tient debout, sans action marquante ; le streamer réagit face caméra sans grand moment fort. Le clip est très peu d'action, sans sens clair sans le contexte du titre.)",
+  "flash_fait_en": true
  }
 }
